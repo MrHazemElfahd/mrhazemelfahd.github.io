@@ -214,3 +214,33 @@ a.phone:hover{color:var(--gold)}
 }
 .dl-ask a{color:var(--navy);font-weight:700;text-decoration:none;white-space:nowrap}
 .dl-ask a:hover{color:var(--gold)}
+
+/* ---------- portrait (hero + contact) ---------- */
+.hero .inner{max-width:1120px}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1fr) 330px;gap:54px;align-items:center;text-align:right}
+.hero-copy h1{font-size:64px}
+.hero-copy .rule{margin:22px 0 18px}
+.hero-copy .bio{margin:24px 0 0;max-width:none}
+.hero-copy .pills,.hero-copy .cta{justify-content:flex-start}
+.hero-photo{
+  margin:0;padding:10px;background:#fff;border:1px solid var(--gold-soft);border-radius:22px;
+  box-shadow:0 20px 44px rgba(15,42,68,.14);
+}
+.hero-photo img{display:block;width:100%;height:auto;border-radius:14px}
+.contact-grid{display:grid;grid-template-columns:300px minmax(0,1fr);gap:34px;align-items:center}
+.contact-photo{
+  margin:0;padding:9px;background:#fff;border:1px solid var(--gold-soft);border-radius:20px;
+  box-shadow:0 16px 34px rgba(15,42,68,.10);
+}
+.contact-photo img{display:block;width:100%;height:auto;border-radius:13px}
+@media (max-width:980px){
+  .hero-grid{grid-template-columns:1fr;gap:26px}
+  .hero-photo{order:-1;width:212px;margin:0 auto;padding:7px;border-radius:18px}
+  .hero-copy h1{font-size:42px}
+  .hero-copy{text-align:center}
+  .hero-copy .rule{margin:18px auto 16px}
+  .hero-copy .bio{margin:20px auto 0}
+  .hero-copy .pills,.hero-copy .cta{justify-content:center}
+  .contact-grid{grid-template-columns:1fr;gap:22px}
+  .contact-photo{max-width:232px;margin:0 auto}
+}
