@@ -17,7 +17,7 @@
   function lessons() {
     var out = [];
     DATA.units.forEach(function (u, ui) {
-      u.lessons.forEach(function (l) { out.push({ u: ui, unit: u, l: l }); });
+      u.lessons.forEach(function (l, li) { out.push({ u: ui, unit: u, l: l }); });
     });
     return out;
   }
@@ -41,12 +41,12 @@
 
     DATA.units.forEach(function (u, ui) {
       h += '<div class="unit"><div class="unit-head"><span class="n">وحدة ' + AI(ui + 1) + "</span><h2>" + esc(u.title.replace(/^الوحدة [^:]+:\s*/, "")) + "</h2></div>";
-      u.lessons.forEach(function (l) {
+      u.lessons.forEach(function (l, li) {
         var p = prog(l.id), n = (l.q || []).length;
         var cls = "lesson" + (n ? (p && p.best / n >= 0.6 ? " done" : "") : " soon");
         var meta = n ? (p ? "أفضل نتيجة " + AI(p.best) + " من " + AI(n) : AI(n) + " أسئلة · ابدأ الآن") : "الأسئلة بتتجهز";
         h += '<button class="' + cls + '" data-lesson="' + l.id + '">' +
-          '<span class="ic">' + (p && n && p.best / n >= 0.6 ? "✓" : AI(ui + 1)) + "</span>" +
+          '<span class="ic">' + (p && n && p.best / n >= 0.6 ? "✓" : AI(li + 1)) + "</span>" +
           '<span class="tx"><b>' + esc(l.title) + "</b><small>" + meta + (l.pages ? " · ص " + esc(l.pages) : "") + "</small></span>" +
           '<span class="go">' + (n ? "‹" : "") + "</span></button>";
       });
@@ -63,7 +63,7 @@
   /* ---------- quiz ---------- */
   function findLesson(id) {
     var r = null;
-    DATA.units.forEach(function (u) { u.lessons.forEach(function (l) { if (l.id === id) r = l; }); });
+    DATA.units.forEach(function (u) { u.lessons.forEach(function (l, li) { if (l.id === id) r = l; }); });
     return r;
   }
   function startQuiz(id) {
@@ -185,7 +185,7 @@
 
   fetch("data/prep1.json").then(function (r) { return r.json(); }).then(function (d) {
     DATA = d;
-    document.getElementById("brandSub").textContent = d.grade.subject + " · " + d.grade.name.replace("الصف ", "");
+    document.getElementById("brandSub").textContent = d.grade.subject + " · " + (d.grade.short || d.grade.name);
     render();
   }).catch(function () {
     view.innerHTML = '<div class="empty">مش قادر أحمّل بيانات التطبيق. افتح الصفحة والنت شغال مرة واحدة، وبعدها هيشتغل من غير نت.</div>';
