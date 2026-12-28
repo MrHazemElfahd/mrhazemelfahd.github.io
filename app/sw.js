@@ -1,5 +1,5 @@
-var C = "elfahd-app-v1";
-var SHELL = ["./", "index.html", "app.css", "app.js", "manifest.webmanifest", "data/prep1.json", "icons/icon-192.png", "icons/icon-512.png"];
+var C = "elfahd-app-v2";
+var SHELL = ["./", "index.html", "app.css", "app.js", "manifest.webmanifest", "data/prep1.json", "icons/icon-192.png", "icons/icon-512.png", "../fonts.css", "../fonts/noto-kufi-arabic-700-arabic.woff2", "../fonts/noto-sans-arabic-400-arabic.woff2", "../fonts/noto-sans-arabic-600-arabic.woff2"];
 self.addEventListener("install", function (e) {
   e.waitUntil(caches.open(C).then(function (c) { return c.addAll(SHELL); }).then(function () { return self.skipWaiting(); }));
 });
