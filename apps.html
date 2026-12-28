@@ -19,6 +19,19 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@400;500;700&family=Noto+Sans+Arabic:wght@300;400;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
+<style>
+.app-card{display:flex;align-items:center;gap:14px;background:#fff;border:1px solid #e7e2d6;border-radius:16px;padding:14px;flex-wrap:wrap}
+.app-card img{border-radius:14px;flex:0 0 auto;box-shadow:0 4px 14px rgba(15,42,68,.14)}
+.app-tx{flex:1;min-width:150px;display:flex;flex-direction:column;gap:3px}
+.app-tx b{font-family:"Noto Kufi Arabic",sans-serif;font-size:15px;color:#0f2a44}
+.app-tx span{font-size:12px;color:#7c7568}
+.app-tag{display:inline-block;background:#f4efe3;color:#b38b2e;border-radius:999px;padding:2px 9px;font-size:10.5px;width:fit-content;margin-top:2px}
+.app-open{margin-inline-start:auto}
+.app-steps{margin-top:14px;background:#faf8f3;border:1px dashed #e7e2d6;border-radius:14px;padding:14px;display:flex;flex-direction:column;gap:7px}
+.app-steps b{font-size:13px;color:#0f2a44}
+.app-steps span{font-size:12px;color:#6f6a5f;line-height:1.8}
+@media(max-width:520px){.app-open{width:100%;margin:6px 0 0;text-align:center}}
+</style>
 </head>
 <body>
 
@@ -42,27 +55,37 @@
   <div class="inner">
     <div class="crumbs"><a href="index.html">الرئيسية</a> / التطبيقات</div>
     <h1>التطبيقات</h1>
-    <p>تطبيقات المراجعة والاختبارات على الموبايل — أندرويد وiOS.</p>
+    <p>تطبيق الفهد للاختبارات والمراجعة — يشتغل على الموبايل من المتصفح، ويتثبّت على الشاشة زي أي تطبيق.</p>
   </div>
 </section>
 
 <main class="container wrap">
 
   <div class="panel">
-    <h2>تطبيقات المراجعة</h2>
-    <p class="hint">كل تطبيق بيتحط هنا بلينك التحميل المباشر ووصف قصير لمحتواه.</p>
-    <div class="placeholder">
-      <b>التطبيقات هتتنزل هنا</b>
-      أول ما التطبيقات تجهز، هتلاقي لكل واحد كارت بلينك التحميل ووصف لمحتواه — أندرويد وiOS.
+    <h2>تطبيق الفهد</h2>
+    <p class="hint">اختبارات على كل درس من المذكرة، وملفاتك للتحميل، وتقدمك محفوظ على جهازك — ويشتغل من غير نت بعد أول فتحة.</p>
+    <div class="app-card">
+      <img src="app/icons/icon-192.png" alt="تطبيق الفهد" width="64" height="64" loading="lazy">
+      <div class="app-tx">
+        <b>تطبيق الفهد — أولى إعدادي</b>
+        <span>الدراسات الاجتماعية · الترم الأول</span>
+        <span class="app-tag">نسخة أولى</span>
+      </div>
+      <a class="btn primary app-open" href="app/">افتح التطبيق</a>
+    </div>
+    <div class="app-steps">
+      <b>إزاي تثبّته على الشاشة؟</b>
+      <span>على الأندرويد: افتح اللينك من كروم ← دوس على النقط الثلاثة ← «تثبيت التطبيق» أو «إضافة إلى الشاشة الرئيسية».</span>
+      <span>على الآيفون: افتح اللينك من سفاري ← دوس على زرار المشاركة ← «إضافة إلى الشاشة الرئيسية».</span>
     </div>
   </div>
 
   <div class="panel">
     <h2>إيه اللي هتلاقيه في التطبيقات</h2>
-    <p class="hint">اختبارات قصيرة على كل درس، وأسئلة بنمط الامتحان، ومراجعة سريعة قبل الحصة.</p>
+    <p class="hint">اختبارات قصيرة على كل درس من المذكرة، بتصحيح فوري وشرح للإجابة، ونتيجة في آخر الاختبار.</p>
     <div class="placeholder">
-      <b>قريبًا</b>
-      التفاصيل هتتنشر مع أول تطبيق.
+      <b>بيتوسّع صف صف</b>
+      النسخة الحالية للصف الأول الإعدادي — باقي الصفوف بتتضاف بنفس الطريقة.
     </div>
   </div>
 
