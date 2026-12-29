@@ -354,3 +354,7 @@ table.tt{width:100%;border-collapse:collapse;background:#fff;font-size:16px}
 #lb img{max-width:min(94vw,780px);max-height:88vh;border-radius:8px;box-shadow:0 24px 70px rgba(0,0,0,.55)}
 #lb .lb-x{position:absolute;top:10px;inset-inline-end:16px;color:#fff;font-size:32px;line-height:1;text-decoration:none;opacity:.85}
 @media(max-width:520px){.pv-shot .lbl-l{display:none}.pv-shot .lbl-s{display:inline}.pv-strip{gap:7px;padding:12px 12px 2px}.pv-shot span{font-size:10px;padding:2px 7px;inset-inline-start:5px;bottom:5px}}
+
+/* ---- contact page photo ---- */
+.contact-photo{margin:16px 0 22px}
+.contact-photo figcaption span{display:block;font-weight:400;font-size:13px;color:#7b8794;margin-top:4px}
