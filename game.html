@@ -29,13 +29,14 @@
 .progress{height:12px;background:#e3eff2;border-radius:999px;overflow:hidden;margin:14px auto 4px;max-width:520px}
 .progress i{display:block;height:100%;width:0;background:linear-gradient(90deg,#0b5563,#e87722);border-radius:999px;transition:width .45s ease}
 .progress-lbl{text-align:center;color:#567;font-size:15px;margin-bottom:6px}
-#board{display:grid;gap:9px;margin:14px auto;max-width:520px;perspective:900px}
+#board{display:grid;gap:7px;margin:14px auto;max-width:560px;perspective:900px}
 .mem-card{aspect-ratio:1;border:none;background:transparent;cursor:pointer;font-family:inherit;padding:0;-webkit-tap-highlight-color:transparent}
 .mem-inner{position:relative;display:block;width:100%;height:100%;transform-style:preserve-3d;transition:transform .45s cubic-bezier(.4,.1,.3,1.2)}
 .mem-card.open .mem-inner{transform:rotateY(180deg)}
 .mem-face{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;border-radius:16px;backface-visibility:hidden;-webkit-backface-visibility:hidden}
 .mem-back{background:linear-gradient(145deg,#0e6b7a,#083f4a);border:2px solid #e87722;color:#ffb26b;font-weight:700;box-shadow:0 6px 14px rgba(8,63,74,.25),inset 0 0 0 4px rgba(255,255,255,.08)}
 .mem-back small{display:block;font-size:12px;color:#fff;opacity:.85}
+.mem-back img{width:76%;height:76%;object-fit:contain;pointer-events:none;user-select:none;-webkit-user-drag:none}
 .mem-front{background:#fff;border:2px solid #cfe3e8;transform:rotateY(180deg);box-shadow:0 6px 14px rgba(11,85,99,.10)}
 .mem-card.done{cursor:default}
 .mem-card.done .mem-front{background:linear-gradient(145deg,#fff3e8,#ffe3cc);border-color:#e87722;box-shadow:0 0 0 2px rgba(232,119,34,.35),0 8px 18px rgba(232,119,34,.22)}
@@ -46,7 +47,7 @@
 .lock-box{display:none;text-align:center;background:linear-gradient(145deg,#0b5563,#083f4a);color:#fff;border-radius:20px;padding:30px 18px;margin:18px auto;max-width:520px;box-shadow:0 14px 30px rgba(8,63,74,.28)}
 .lock-box h2{margin:0 0 10px;font-size:26px}
 .lock-box .count{font-size:36px;font-weight:700;color:#ffb26b;direction:ltr}
-@media (max-width:480px){.game-wrap{padding:16px 10px 22px;border-radius:18px}.controls button{font-size:15px;padding:8px 13px}.stats{font-size:15.5px}.mem-face{border-radius:12px}}
+@media (max-width:480px){.game-wrap{padding:16px 10px 22px;border-radius:18px}.controls button{font-size:15px;padding:8px 13px}.stats{font-size:15.5px}.mem-face{border-radius:9px}.controls button{font-size:14px;padding:7px 11px}}
 </style></style>
 </head>
 <body>
@@ -111,16 +112,16 @@
   </div>
 </footer>
 <script>
-var ICONS=['🦅','🌍','📚','🏆','🧠','⭐','🗺️','✏️','🌙','☀️','🐆','🎯','🍎','🚀','🎸','⚽','🌸','🦁','🐢','🍇','🎲','🔑','💎','🌈'];
+var ICONS=['🦅','🌍','📚','🏆','🧠','⭐','🗺️','✏️','🌙','☀️','🐆','🎯','🍎','🚀','🎸','⚽','🌸','🦁','🐢','🍇','🎲','🔑','💎','🌈','🍓','🐬','🎈','🍕','🚗','🎩','🍀','🐙','🎻','🍦','🦋','🚁','🍩','🐼','🎺','🌵'];
 var LEVELS=[
- {name:'المستوى ١ — تسخين',cols:3,rows:2,time:0,tries:0},
- {name:'المستوى ٢ — سهل',cols:4,rows:3,time:0,tries:0},
- {name:'المستوى ٣ — متوسط',cols:4,rows:4,time:0,tries:0},
- {name:'المستوى ٤ — بدأ الجد',cols:5,rows:4,time:180,tries:0},
- {name:'المستوى ٥ — صعب',cols:6,rows:4,time:150,tries:40},
- {name:'المستوى ٦ — صعب جدًا',cols:6,rows:5,time:120,tries:45},
- {name:'المستوى ٧ — وحش الذاكرة',cols:8,rows:5,time:100,tries:50},
- {name:'المستوى ٨ — شبه مستحيل 🔥',cols:8,rows:6,time:90,tries:55}
+ {name:'المستوى ١ — تسخين',cols:4,rows:3,time:0,tries:0},
+ {name:'المستوى ٢ — سهل',cols:5,rows:4,time:0,tries:0},
+ {name:'المستوى ٣ — متوسط',cols:6,rows:4,time:0,tries:0},
+ {name:'المستوى ٤ — بدأ الجد',cols:6,rows:5,time:240,tries:0},
+ {name:'المستوى ٥ — صعب',cols:8,rows:5,time:210,tries:55},
+ {name:'المستوى ٦ — صعب جدًا',cols:8,rows:6,time:180,tries:60},
+ {name:'المستوى ٧ — وحش الذاكرة',cols:10,rows:6,time:150,tries:70},
+ {name:'المستوى ٨ — شبه مستحيل 🔥',cols:10,rows:8,time:120,tries:80}
 ];
 var level=0,mode=1,open=[],matched=0,tries=0,score=0,p=[0,0],turn=0,seconds=0,timer=null,lock=false,over=false;
 var unlocked=1;
@@ -224,13 +225,13 @@ function start(){
   var cards=ICONS.slice(0,pairs).concat(ICONS.slice(0,pairs));
   for(var i=cards.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=cards[i];cards[i]=cards[j];cards[j]=t}
   board.style.gridTemplateColumns='repeat('+lv.cols+',1fr)';
-  board.style.gap=lv.cols>=8?'5px':'8px';
+  board.style.gap=lv.cols>=10?'4px':(lv.cols>=8?'5px':'7px');
   board.innerHTML='';
   cards.forEach(function(v){
     var b=document.createElement('button');
     b.className='mem-card';b.dataset.v=v;
-    var fs=lv.cols>=8?'20px':(lv.cols>=6?'25px':'34px');
-    b.innerHTML='<span class="mem-inner"><span class="mem-face mem-back" style="font-size:'+fs+'">🦅</span><span class="mem-face mem-front" style="font-size:'+fs+'">'+v+'</span></span>';
+    var fs=lv.cols>=10?'16px':(lv.cols>=8?'19px':(lv.cols>=6?'23px':'30px'));
+    b.innerHTML='<span class="mem-inner"><span class="mem-face mem-back"><img src="favicon.png" alt="منصة الفهد" draggable="false"></span><span class="mem-face mem-front" style="font-size:'+fs+'">'+v+'</span></span>';
     b.setAttribute('aria-label','كارت مقلوب');
     b.onclick=function(){flip(b)};
     board.appendChild(b);
@@ -258,7 +259,7 @@ function flip(b){
       a.classList.remove('open');c.classList.remove('open');
       if(mode===2)turn=1-turn;
       lock=false;upd();
-    },L().cols>=8?550:750);
+    },L().cols>=8?500:700);
     upd();
   }
   if(L().tries&&tries>=L().tries&&matched<L().cols*L().rows/2){
