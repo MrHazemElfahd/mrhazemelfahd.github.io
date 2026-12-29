@@ -36,20 +36,10 @@ nav a.active{color:#fff;border-bottom-color:#e8762c}
 .page-head{background:linear-gradient(180deg,#0b5563,#0e6675);border-bottom:0}
 .page-head h1{color:#fff}.page-head p{color:#dff0f3}
 .crumbs{color:#bcd9de}.crumbs a{color:#ffb27a}
-.panel,.card,.dl-group{background:#fff;border:1px solid var(--line);border-radius:16px;box-shadow:0 6px 18px rgba(11,85,99,.07)}
+.panel,.card,.dl-group{background:#fff;border:1px solid #d9dee1}
 .sec-head h2,.panel h2,.grade-tt-title,.exfig figcaption b{color:#0b5563}
 .hint,.sec-head p,.panel .hint{color:var(--muted)}
 .stamp{border-color:#f6c9a8!important;color:#b85a1e!important;background:#fff4ea!important}
-.tt-wrap{border:2px solid #0b5563;border-radius:14px;box-shadow:0 6px 18px rgba(11,85,99,.08)}
-.tt-head{background:#0b5563}.tt-head span{color:#ffd9bd}
-.tt th{background:#e6f2f4;color:#0b5563}
-.tt th,.tt td{border-color:#d7e3e6}
-.tt td.stage{background:#f2f8f9;color:#0b5563}
-.tt td.grade{color:#173f47}
-.tt-foot{background:#f7fbfb;color:#5a6b72;border-top-color:#d7e3e6}
-.tt tr.mine td{background:#fff1e6!important;color:#8a4416!important;box-shadow:inset 0 0 0 1px #f6c9a8}
-.exfig{border-color:var(--line);box-shadow:0 4px 14px rgba(11,85,99,.06)}
-.exfig figcaption{background:#f2f8f9;border-bottom-color:var(--line)}
 .dl-group-head{background:#e6f2f4}
 .dl-ico{background:#fff4ea!important;border-color:#f6c9a8!important;color:#b85a1e!important}
 .dl-src a{color:#d96a24!important}
@@ -70,7 +60,6 @@ h1,h2,h3,.brand-txt b,.mark,nav a,.tt-head b,.tt th,.grade-tt-title,.exfig figca
 nav a{font-size:18px}
 .mark{font-size:17px!important;font-weight:700}
 .tt{font-size:17.5px!important;line-height:1.8}
-.tt th{font-size:17px!important}
 .tt-head b{font-size:23px!important;line-height:1.6}
 .tt-head span{font-size:16px!important}
 .grade-tt-title{font-size:21px!important;line-height:1.7}
@@ -86,19 +75,14 @@ footer{font-size:17px;line-height:1.9}
  .sec-head h2,.panel h2{font-size:25px}
  nav a{font-size:16px}
  .tt{font-size:15.5px!important;line-height:1.75}
- .tt th{font-size:15.5px!important}
- .tt th,.tt td{padding:9px 6px}
- html,body{overflow-x:hidden;max-width:100%}
+   html,body{overflow-x:hidden;max-width:100%}
  .inner,.container{max-width:100%;padding-left:14px;padding-right:14px;box-sizing:border-box}
  .topbar .inner{flex-wrap:wrap;gap:6px 10px}
  nav{display:flex;flex-wrap:wrap;gap:2px 12px}
  nav a{font-size:15.5px;padding:4px 0}
  .brand-txt b{font-size:19px}
- .tt-wrap{overflow-x:auto}
- .tt{min-width:0;width:100%;table-layout:fixed;font-size:13.5px!important;line-height:1.65}
- .tt th{font-size:13.5px!important}
- .tt th,.tt td{padding:8px 3px;overflow-wrap:break-word;white-space:normal!important}
- .tt td.date{white-space:normal;word-break:break-word}
+  .tt{min-width:0;width:100%;table-layout:fixed;font-size:13.5px!important;line-height:1.65}
+   .tt td.date{white-space:normal;word-break:break-word}
  img{max-width:100%;height:auto}
 }
 </style>
@@ -176,24 +160,6 @@ footer{font-size:17px;line-height:1.9}
   </div>
 </section>
 
-<style>
-  .tt-wrap{background:#fff;border:1px solid var(--line);border-top:5px solid var(--navy);border-radius:18px;overflow:hidden;margin-top:26px;box-shadow:0 10px 28px rgba(11,85,99,.08)}
-  .tt-head{background:linear-gradient(180deg,#0b5563,#0e6675);color:#fff;text-align:center;padding:20px 18px}
-  .tt-head b{display:block;font-family:'Noto Kufi Arabic',sans-serif;font-size:19px;letter-spacing:.2px}
-  .tt-head span{display:block;font-size:13px;color:#dff0f3;margin-top:6px}
-  .tt{width:100%;border-collapse:separate;border-spacing:0;font-size:14.5px}
-  .tt th,.tt td{border-bottom:1px solid #e3ecee;padding:13px 12px;text-align:center;vertical-align:middle;line-height:1.7}
-  .tt thead th{background:#0b5563;color:#fff;font-family:'Amiri','Traditional Arabic',serif;font-size:15px;font-weight:700;border-bottom:3px solid #e8762c}
-  .tt tbody tr:nth-child(even) td{background:#f4f9fa}
-  .tt tbody tr:hover td{background:#eef6f7}
-  .tt tbody tr:last-child td{border-bottom:0}
-  .tt td.stage{font-weight:700;color:var(--navy);white-space:nowrap}
-  .tt td.grade{font-weight:600;color:#26405c}
-  .tt td.date{white-space:nowrap;font-variant-numeric:tabular-nums}
-  .tt-foot{border-top:1px solid #e3ecee;background:#fff7f0;padding:13px 16px;font-size:13px;color:#5a6b72;text-align:center;line-height:1.8}
-  @media(max-width:700px){.tt{font-size:13px;min-width:520px}.tt th,.tt td{padding:10px 8px}.tt-head b{font-size:17px}}
-</style>
-
 <section class="container wrap" style="padding-top:0">
   <div class="tt-wrap">
     <div class="tt-head">
@@ -248,16 +214,6 @@ footer{font-size:17px;line-height:1.9}
   </div>
 </section>
 
-<style>
-  .exfig{margin:0 0 26px;border:1px solid var(--line);border-top:5px solid #e8762c;border-radius:18px;overflow:hidden;background:#fff;box-shadow:0 8px 22px rgba(11,85,99,.07)}
-  .exfig:last-child{margin-bottom:0}
-  .exfig figcaption{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;align-items:center;padding:14px 18px;background:#f4f9fa;border-bottom:1px solid var(--line)}
-  .exfig figcaption b{font-family:'Noto Kufi Arabic',sans-serif;color:var(--navy);font-size:15px}
-  .exfig figcaption span{font-size:12.5px;color:var(--muted)}
-  .exfig img{display:block;width:100%;height:auto}
-</style>
-
-
 <section class="container wrap" style="padding-top:0">
   <div class="panel">
     <div class="sec-head" style="margin-bottom:14px">
@@ -290,14 +246,6 @@ footer{font-size:17px;line-height:1.9}
   </div>
 </section>
 
-
-<style>
-  .grade-tt-title{font-family:'Amiri','Traditional Arabic',serif;color:var(--navy);font-size:21px;margin:28px 0 12px;padding-inline-start:12px;border-inline-start:5px solid #e8762c}
-  .grade-tt-title:first-of-type{margin-top:6px}
-  .grade-tt-title span{font-size:12.5px;color:var(--muted);font-weight:400}
-  .tt-scroll{overflow-x:auto;border:1px solid var(--line);border-radius:16px;background:#fff;box-shadow:0 6px 18px rgba(11,85,99,.05);-webkit-overflow-scrolling:touch}
-  .tt tbody tr.mine td{background:#fff1e6!important;font-weight:700;color:#8a3d08;box-shadow:inset 0 1px 0 #f6c9a8,inset 0 -1px 0 #f6c9a8}
-</style>
 
 <section class="container wrap" style="padding-top:0">
   <div class="panel">
