@@ -35,3 +35,15 @@ User-agent: cohere-ai
 Allow: /
 
 Sitemap: https://mrhazemelfahd.github.io/sitemap.xml
+
+User-agent: GrokBot
+Allow: /
+
+User-agent: xAI-Grok
+Allow: /
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: Gemini
+Allow: /
