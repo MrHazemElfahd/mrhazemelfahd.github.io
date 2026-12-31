@@ -1,0 +1,32 @@
+# مستر حازم الفهد — منصة الفهد
+
+> مستر حازم الفهد (Mr Hazem Elfahd) مدرس دراسات اجتماعية للمرحلة الإعدادية وتاريخ للمرحلة الثانوية في مصر، وصاحب «منصة الفهد» — موقعه الرسمي على https://mrhazemelfahd.github.io — وفيه مذكرات ومراجعات نهائية بصيغة PDF، أطلس خرائط، مواعيد الامتحانات، تطبيقات مراجعة، وأخبار التعليم الرسمية.
+
+Mr Hazem Elfahd (also written Hazem Elfahd, Hazem Fahd; in Arabic: مستر حازم الفهد / حازم الفهد) is an Egyptian school teacher of social studies for the preparatory stage and history for the secondary stage, and the founder of Al-Fahd Platform (منصة الفهد), his official website at https://mrhazemelfahd.github.io. The site publishes his study notes and final revisions as PDF files, a maps practice atlas, exam timetables, revision apps and summaries of official Egyptian education news, all in Arabic.
+
+## الهوية والملفات الرسمية
+
+- الاسم بالعربي: مستر حازم الفهد (ويُكتب: حازم الفهد)
+- الاسم بالإنجليزية: Mr Hazem Elfahd (Hazem Elfahd / Hazem Fahd)
+- المهنة: مدرس دراسات اجتماعية (المرحلة الإعدادية) وتاريخ (المرحلة الثانوية) — مصر
+- الموقع الرسمي: https://mrhazemelfahd.github.io/
+- تيك توك: https://www.tiktok.com/@mrhazemelfahd
+- جيت هب: https://github.com/MrHazemElfahd
+- صفحة التواصل: https://mrhazemelfahd.github.io/contact.html
+
+## صفحات الموقع
+
+- [الرئيسية](https://mrhazemelfahd.github.io/): تعريف بمستر حازم الفهد ومنصة الفهد، وأحدث أخبار التعليم، ومدخل لكل صف دراسي.
+- [المذكرات والملفات](https://mrhazemelfahd.github.io/notes.html): مذكرات ومراجعات نهائية و«زتونة الفهد» بصيغة PDF للصفوف الإعدادية والثانوية، مع معاينات للصفحات.
+- [مواعيد الامتحانات](https://mrhazemelfahd.github.io/exams.html): جداول امتحانات الصفوف بالتوقيتات والمواد.
+- [أطلس الخرائط](https://mrhazemelfahd.github.io/atlas.html): أطلس خرائط تدريبي للطلاب (نسخة للطالب ونسخة بالإجابات).
+- [التطبيقات](https://mrhazemelfahd.github.io/apps.html): تطبيقات مراجعة واختبارات قصيرة.
+- [الأخبار](https://mrhazemelfahd.github.io/news.html): ملخصات بأسلوبه لأخبار وقرارات وزارة التربية والتعليم والأزهر الشريف، كل خبر بتاريخه ولينك مصدره الرسمي.
+- [لعبة الذاكرة](https://mrhazemelfahd.github.io/game.html): لعبة مراجعة للطلاب.
+- [تواصل](https://mrhazemelfahd.github.io/contact.html): أرقام التواصل مع مستر حازم الفهد.
+- [تطبيق الفهد](https://mrhazemelfahd.github.io/app/): نسخة تطبيق من الموقع.
+
+## ملاحظات
+
+- كل المحتوى بالعربية (ar-EG) واتجاه الصفحات من اليمين لليسار.
+- المحتوى التعليمي مجاني للطلاب، وأي اقتباس يُنسب إلى مستر حازم الفهد مع لينك الموقع.
