@@ -1,10 +1,6 @@
-# robots.txt — mrhazemelfahd.github.io (Mr Hazem Elfahd / منصة الفهد)
-# Every crawler is welcome here, including search engines and AI assistants.
-
 User-agent: *
 Allow: /
 
-# OpenAI / ChatGPT
 User-agent: GPTBot
 Allow: /
 
@@ -12,54 +8,6 @@ User-agent: OAI-SearchBot
 Allow: /
 
 User-agent: ChatGPT-User
-Allow: /
-
-# Anthropic / Claude
-User-agent: ClaudeBot
-Allow: /
-
-User-agent: Claude-User
-Allow: /
-
-User-agent: Claude-SearchBot
-Allow: /
-
-User-agent: anthropic-ai
-Allow: /
-
-# Perplexity
-User-agent: PerplexityBot
-Allow: /
-
-User-agent: Perplexity-User
-Allow: /
-
-# Google (Gemini and AI surfaces)
-User-agent: Google-Extended
-Allow: /
-
-# Microsoft / Bing (the index ChatGPT search leans on)
-User-agent: Bingbot
-Allow: /
-
-# Apple
-User-agent: Applebot
-Allow: /
-
-User-agent: Applebot-Extended
-Allow: /
-
-# Other AI crawlers
-User-agent: CCBot
-Allow: /
-
-User-agent: Amazonbot
-Allow: /
-
-User-agent: meta-externalagent
-Allow: /
-
-User-agent: DuckAssistBot
 Allow: /
 
 Sitemap: https://mrhazemelfahd.github.io/sitemap.xml
