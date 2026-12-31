@@ -35,6 +35,13 @@
 .hero-photo figcaption{font-family:'Amiri','Traditional Arabic',serif;margin-top:14px;line-height:1.5}
 .hero-photo figcaption b{display:block;font-size:26px;color:#0b5563}
 .hero-photo figcaption span{display:block;font-size:17px;color:#5b6b70}
+/* Education news strip */
+.news-strip{display:grid;grid-template-columns:repeat(auto-fit,minmax(258px,1fr));gap:16px}
+.news-mini{display:block;background:#fff;border:1px solid var(--line);border-radius:16px;padding:20px 22px;text-decoration:none;transition:box-shadow .18s ease,transform .18s ease}
+.news-mini:hover{box-shadow:0 14px 30px rgba(11,85,99,.09);transform:translateY(-2px)}
+.news-mini .nm-date{display:block;width:fit-content;font-size:12px;color:#9a4a12;background:#fff7f0;border:1px solid var(--gold-soft);border-radius:999px;padding:4px 11px;margin-bottom:12px}
+.news-mini b{display:block;font-size:16px;color:var(--navy);line-height:1.65;margin-bottom:8px}
+.news-mini .nm-txt{display:block;font-size:13.5px;color:var(--muted);line-height:1.85}
 </style>
 <script type="application/ld+json">
 {
@@ -91,7 +98,7 @@
       <div class="mark">الفهد</div>
       <div class="brand-txt"><b>مستر حازم الفهد</b><span>منصة الفهد</span></div>
     </a>
-    <nav><a href="index.html" class="active">الرئيسية</a><a href="notes.html">المذكرات والملفات</a><a href="apps.html">التطبيقات</a><a href="exams.html">مواعيد الامتحانات</a><a href="atlas.html">أطلس الخرائط</a><a href="game.html">لعبة الذاكرة</a><a href="contact.html">تواصل</a></nav>
+    <nav><a href="index.html" class="active">الرئيسية</a><a href="notes.html">المذكرات والملفات</a><a href="apps.html">التطبيقات</a><a href="exams.html">مواعيد الامتحانات</a><a href="atlas.html">أطلس الخرائط</a><a href="news.html">الأخبار</a><a href="game.html">لعبة الذاكرة</a><a href="contact.html">تواصل</a></nav>
   </div>
 </header>
 <section class="hero">
@@ -127,6 +134,29 @@
       <article class="news-card"><span class="news-tag">تحميل</span><h3>المراجعات النهائية و«زتونة الفهد»</h3><p>المراجعة النهائية و«زتونة الفهد» جاهزين للتحميل لكل صف من صفحة المذكرات والملفات.</p><a class="go" href="notes.html">حمّل ملفات صفك ←</a></article>
       <article class="news-card"><span class="news-tag">جديد</span><h3>لعبة الذاكرة</h3><p>لعبة تشغيل مخ وتقوية ذاكرة بمستويات متدرجة ووقت لعب يومي محدود، بعيد عن المنهج.</p><a class="go" href="game.html">العب دلوقتي ←</a></article>
       <article class="news-card"><span class="news-tag">مواعيد</span><h3>جداول الامتحانات بالتوقيتات</h3><p>كل مادة بيومها وتوقيتها من الساعة كذا إلى الساعة كذا، ومادة المستر مميزة في الجدول.</p><a class="go" href="exams.html">شوف الجداول ←</a></article>
+    </div>
+  </section>
+
+  <section class="wrap" id="edu-news">
+    <div class="sec-head"><div><h2>آخر الأخبار والقرارات</h2>
+    <p>أحدث اللي نزل من وزارة التربية والتعليم والأزهر الشريف — بنحدثها أول بأول.</p></div>
+    <a class="more" href="news.html">كل الأخبار ←</a></div>
+    <div class="news-strip">
+      <a class="news-mini" href="news.html">
+        <span class="nm-date">٣١ ديسمبر ٢٠٢٦ · الأزهر الشريف</span>
+        <b>حصاد قطاع المعاهد الأزهرية ٢٠٢٦: تعديلات قانون المعلمين و٥٦ معهدًا جديدًا</b>
+        <span class="nm-txt">تعديلات القانون ١٠٣ لدعم استقرار المعلمين أخدت الموافقة النهائية، واتفتح ٥٦ معهدًا، و٣٦٢ معهدًا أخدوا الاعتماد.</span>
+      </a>
+      <a class="news-mini" href="news.html">
+        <span class="nm-date">٣٠ ديسمبر ٢٠٢٦ · الأزهر الشريف</span>
+        <b>حصاد التعليم الأزهري ٢٠٢٦: اعتماد ٩٨٪ من المعاهد وافتتاح ٥٦ معهدًا</b>
+        <span class="nm-txt">٩٨٪ من المعاهد اللي تقدمت للجودة أخدت الاعتماد، واتفتح ٥٦ معهدًا، والتجربة اليابانية اتطبقت في ٤ معاهد.</span>
+      </a>
+      <a class="news-mini" href="news.html">
+        <span class="nm-date">٢٨ ديسمبر ٢٠٢٦ · الأزهر الشريف</span>
+        <b>انطلاق الاختبارات الشفهية لمسابقة الإيفاد ٢٠٢٧/٢٠٢٨</b>
+        <span class="nm-txt">وكيل الأزهر تفقد لجان الاختبارات الشفهية للمتقدمين للمسابقة العامة للإيفاد بقاعة مؤتمرات الأزهر بمدينة نصر.</span>
+      </a>
     </div>
   </section>
 
@@ -272,7 +302,7 @@
       <p class="copy">© ٢٠٢٦ مستر حازم الفهد — جميع الحقوق محفوظة</p>
     </div>
     <div class="flinks">
-      <a href="index.html">الرئيسية</a><a href="notes.html">المذكرات والملفات</a><a href="apps.html">التطبيقات</a><a href="exams.html">مواعيد الامتحانات</a><a href="atlas.html">أطلس الخرائط</a><a href="game.html">لعبة الذاكرة</a><a href="contact.html">تواصل</a>
+      <a href="index.html">الرئيسية</a><a href="notes.html">المذكرات والملفات</a><a href="apps.html">التطبيقات</a><a href="exams.html">مواعيد الامتحانات</a><a href="atlas.html">أطلس الخرائط</a><a href="news.html">الأخبار</a><a href="game.html">لعبة الذاكرة</a><a href="contact.html">تواصل</a>
     </div>
   </div>
 </footer>
