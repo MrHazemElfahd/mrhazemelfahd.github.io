@@ -1,65 +1,37 @@
-# robots.txt — https://mrhazemelfahd.github.io
-# Mr Hazem Elfahd / مستر حازم الفهد — منصة الفهد
-# Every crawler is welcome here, search engines and AI assistants alike.
-# The wildcard group allows everyone; the named groups below are the tokens
-# each provider documents itself, listed so the intent is explicit.
-
 User-agent: *
-Content-Signal: search=yes, ai-input=yes
 Allow: /
 
-# OpenAI — ChatGPT (https://developers.openai.com/api/docs/bots)
-# OAI-SearchBot: ChatGPT search. GPTBot: model training.
-# ChatGPT-User: fetches a page when a user asks (user-initiated).
-User-agent: OAI-SearchBot
-Allow: /
 User-agent: GPTBot
 Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
 User-agent: ChatGPT-User
 Allow: /
 
-# Anthropic — Claude (https://support.claude.com/en/articles/8896518)
 User-agent: ClaudeBot
 Allow: /
-User-agent: Claude-User
-Allow: /
-User-agent: Claude-SearchBot
+
+User-agent: anthropic-ai
 Allow: /
 
-# Google — Search and Gemini
-# (https://developers.google.com/crawling/docs/crawlers-fetchers/google-common-crawlers)
-# Google-Extended has no user agent of its own; it is a robots.txt control token.
-User-agent: Googlebot
-Allow: /
-User-agent: Google-Extended
-Allow: /
-User-agent: Google-CloudVertexBot
-Allow: /
-
-# Microsoft — Bing and Copilot
-# (https://www.bing.com/webmasters/help/which-crawlers-does-bing-use-8c184ec0)
-User-agent: Bingbot
-Allow: /
-
-# Perplexity (https://docs.perplexity.ai/docs/resources/perplexity-crawlers)
 User-agent: PerplexityBot
 Allow: /
-User-agent: Perplexity-User
+
+User-agent: Google-Extended
 Allow: /
 
-# Brave Search, used by several assistants
-# (https://search.brave.com/help/brave-search-crawler)
-User-agent: BraveSearchBot
+User-agent: Meta-ExternalAgent
 Allow: /
 
-# Apple — Siri, Spotlight, Apple Intelligence (https://support.apple.com/en-us/119829)
-User-agent: Applebot
-Allow: /
-User-agent: Applebot-Extended
-Allow: /
-
-# Common Crawl — open corpus used by many models (https://commoncrawl.org/ccbot)
 User-agent: CCBot
+Allow: /
+
+User-agent: Bytespider
+Allow: /
+
+User-agent: cohere-ai
 Allow: /
 
 Sitemap: https://mrhazemelfahd.github.io/sitemap.xml
