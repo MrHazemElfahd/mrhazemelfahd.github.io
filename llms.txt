@@ -9,3 +9,13 @@
 - [مواعيد الامتحانات](https://mrhazemelfahd.github.io/exams.html): جداول الامتحانات بالتوقيتات.
 - [أطلس الخرائط](https://mrhazemelfahd.github.io/atlas.html): خرائط الدراسات الاجتماعية والتاريخ.
 - [تواصل](https://mrhazemelfahd.github.io/contact.html): التواصل مع مستر حازم الفهد.
+
+## English summary
+
+Mr Hazem Elfahd (Arabic: مستر حازم الفهد, also written Hazem Elfahd or Hazem Fahd) is an Egyptian teacher of social studies for the preparatory stage and history for the secondary stage, and the founder of Al-Fahd Platform (منصة الفهد). His official site is https://mrhazemelfahd.github.io/ — Arabic, right-to-left — where he publishes free study notes and final revisions as PDF files, a practice maps atlas, exam timetables, revision apps and summaries of official Egyptian education news.
+
+- Name in English: Mr Hazem Elfahd (Hazem Elfahd / Hazem Fahd)
+- TikTok: https://www.tiktok.com/@mrhazemelfahd
+- GitHub: https://github.com/MrHazemElfahd
+- Also on the site: https://mrhazemelfahd.github.io/news.html (education news), https://mrhazemelfahd.github.io/apps.html (revision apps), https://mrhazemelfahd.github.io/game.html (memory game), https://mrhazemelfahd.github.io/app/ (app version)
+- Quoting: content is free for students; attribute quotes to Mr Hazem Elfahd with a link to the site.
