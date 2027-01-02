@@ -22,6 +22,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="site-header.css">
 <style>.wa-btn{background:#25D366;border-color:#25D366;color:#fff;display:inline-flex;align-items:center;gap:8px;padding:12px 22px;border-radius:999px;font-size:14px;font-weight:700;text-decoration:none;margin-top:12px}.wa-btn:hover{background:#1eb455;border-color:#1eb455}</style>
 <script type="application/ld+json">
 {
@@ -73,14 +74,25 @@
 </head>
 <body>
 
-<header class="topbar">
-  <div class="inner">
-    <a class="brand" href="index.html">
-      <div class="mark">الفهد</div>
-      <div class="brand-txt"><b>مستر حازم الفهد</b><span>منصة الفهد</span></div>
+<header class="fh-bar">
+  <div class="fh-inner">
+    <a class="fh-brand" href="index.html" aria-label="منصة الفهد — مستر حازم الفهد">
+      <span class="fh-mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+      </span>
+      <span class="fh-name">منصة الفهد<small>مستر حازم الفهد</small></span>
     </a>
-    <nav><a href="index.html">الرئيسية</a><a href="notes.html">المذكرات والملفات</a><a href="apps.html">التطبيقات</a><a href="exams.html">مواعيد الامتحانات</a><a href="atlas.html">أطلس الخرائط</a><a href="news.html">الأخبار</a><a href="game.html">لعبة الذاكرة</a><a href="videos.html">الفيديوهات</a><a href="contact.html" class="active">تواصل</a></nav>
+    <div class="fh-search">
+      <svg class="fh-sicon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      <input id="fh-search-input" type="search" placeholder="ابحث في الموقع" aria-label="ابحث في الموقع" autocomplete="off" />
+      <div class="fh-results" id="fh-results" role="listbox" aria-label="نتائج البحث"></div>
+    </div>
+    <div class="fh-actions">
+      <a class="fh-btn fh-dark" href="apps.html">دخول المنصة</a>
+      <a class="fh-btn fh-green" href="index.html#grades">اختار صفك</a>
+    </div>
   </div>
+  <nav class="fh-nav" aria-label="أقسام الموقع"><a href="index.html">الرئيسية</a><a href="notes.html">المذكرات والملفات</a><a href="apps.html">التطبيقات</a><a href="exams.html">مواعيد الامتحانات</a><a href="atlas.html">أطلس الخرائط</a><a href="news.html">الأخبار</a><a href="videos.html">الفيديوهات</a><a href="game.html">لعبة الذاكرة</a><a href="contact.html" aria-current="page">تواصل</a></nav>
 </header>
 
 <section class="page-head">
@@ -129,5 +141,6 @@
   </div>
 </footer>
 
+<script src="site-header.js" defer></script>
 </body>
 </html>
