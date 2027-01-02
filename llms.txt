@@ -8,6 +8,7 @@
 - [المذكرات والملفات](https://mrhazemelfahd.github.io/notes.html): مذكرات ومراجعات نهائية و«زتونة الفهد» للتحميل.
 - [مواعيد الامتحانات](https://mrhazemelfahd.github.io/exams.html): جداول الامتحانات بالتوقيتات.
 - [أطلس الخرائط](https://mrhazemelfahd.github.io/atlas.html): خرائط الدراسات الاجتماعية والتاريخ.
+- [الفيديوهات](https://mrhazemelfahd.github.io/videos.html): فيديوهات قصص تاريخية والفيديوهات بتشتغل جوه الصفحة.
 - [تواصل](https://mrhazemelfahd.github.io/contact.html): التواصل مع مستر حازم الفهد.
 
 ## English summary
@@ -19,5 +20,5 @@ Mr Hazem Elfahd (Arabic: مستر حازم الفهد, also written Hazem Elfahd
 - GitHub: https://github.com/MrHazemElfahd
 - YouTube: https://www.youtube.com/@mrhazemelfahd6602
 - Facebook: https://www.facebook.com/mrhazem.elfahd
-- Also on the site: https://mrhazemelfahd.github.io/news.html (education news), https://mrhazemelfahd.github.io/apps.html (revision apps), https://mrhazemelfahd.github.io/game.html (memory game), https://mrhazemelfahd.github.io/app/ (app version)
+- Also on the site: https://mrhazemelfahd.github.io/news.html (education news), https://mrhazemelfahd.github.io/apps.html (revision apps), https://mrhazemelfahd.github.io/game.html (memory game), https://mrhazemelfahd.github.io/videos.html (videos, embedded), https://mrhazemelfahd.github.io/app/ (app version)
 - Quoting: content is free for students; attribute quotes to Mr Hazem Elfahd with a link to the site.
