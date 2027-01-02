@@ -6,20 +6,20 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: https://i.ytimg.com https://www.google-analytics.com https://www.googletagmanager.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com; connect-src 'self' https://www.google-analytics.com https://region1.google-analytics.com https://www.googletagmanager.com; frame-src https://www.youtube.com https://www.youtube-nocookie.com; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>الفيديوهات | مستر حازم الفهد — منصة الفهد</title>
-<meta name="description" content="كل فيديوهات مستر حازم الفهد في مكان واحد: قصص تاريخية من المنهج، والفيديو بيشتغل هنا على طول جوه منصة الفهد.">
-<meta name="keywords" content="فيديوهات مستر حازم الفهد, منصة الفهد فيديوهات, قصص تاريخية, أبو سمبل, حجر رشيد, توت عنخ آمون">
+<meta name="description" content="كل فيديوهات مستر حازم الفهد في مكان واحد، ومع كل فيديو قصص تاريخية مكتوبة بالكامل: معبد أبو سمبل وحجر رشيد، شرح كامل تقدر تقراه على منصة الفهد.">
+<meta name="keywords" content="فيديوهات مستر حازم الفهد, منصة الفهد فيديوهات, قصص تاريخية, معبد أبو سمبل, حجر رشيد, توت عنخ آمون, الهيروغليفية">
 <meta name="author" content="مستر حازم الفهد">
 <link rel="canonical" href="https://mrhazemelfahd.github.io/videos.html">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="ar_EG">
 <meta property="og:site_name" content="منصة الفهد — مستر حازم الفهد">
 <meta property="og:title" content="الفيديوهات | مستر حازم الفهد — منصة الفهد">
-<meta property="og:description" content="كل فيديوهات مستر حازم الفهد في مكان واحد: قصص تاريخية من المنهج، والفيديو بيشتغل هنا على طول جوه منصة الفهد.">
+<meta property="og:description" content="كل فيديوهات مستر حازم الفهد في مكان واحد، ومع كل فيديو قصته التاريخية مكتوبة بالكامل.">
 <meta property="og:image" content="https://mrhazemelfahd.github.io/files/hazem-elfahd.jpg">
 <meta property="og:url" content="https://mrhazemelfahd.github.io/videos.html">
 <meta name="twitter:card" content="summary">
 <meta name="twitter:title" content="الفيديوهات | مستر حازم الفهد — منصة الفهد">
-<meta name="twitter:description" content="كل فيديوهات مستر حازم الفهد في مكان واحد: قصص تاريخية من المنهج، والفيديو بيشتغل هنا على طول جوه منصة الفهد.">
+<meta name="twitter:description" content="كل فيديوهات مستر حازم الفهد في مكان واحد، ومع كل فيديو قصته التاريخية مكتوبة بالكامل.">
 <meta name="theme-color" content="#0b5563">
 
 <link rel="icon" href="favicon.png" type="image/png">
@@ -29,27 +29,42 @@
 <link rel="stylesheet" href="styles.css">
 <link rel="stylesheet" href="site-header.css">
 <style>
-.vid-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(255px,1fr));gap:22px;margin-top:22px}
-.vid-card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:14px 14px 18px;display:flex;flex-direction:column}
+.story + .story{margin-top:46px;padding-top:38px;border-top:1px solid var(--line)}
+.story-top{display:grid;grid-template-columns:290px 1fr;gap:30px;align-items:start}
 .vid-frame{position:relative;aspect-ratio:9/16;border-radius:14px;overflow:hidden;background:#083f49;border:1px solid #0e6b7a}
 .vid-frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
-.vid-card h3{font-size:19px;color:var(--navy);margin:16px 4px 6px}
-.vid-card p{font-size:14.5px;color:var(--muted);line-height:1.85;margin:0 4px}
-.vid-card .vlink{margin:12px 4px 0;font-size:13px;color:var(--gold);font-weight:600;text-decoration:none}
-.vid-card .vlink:hover{text-decoration:underline}
-.vid-soon{background:linear-gradient(180deg,#fff7f0,#fff);border:1px dashed var(--gold-soft)}
-.vid-soon .soon-box{aspect-ratio:9/16;border-radius:14px;background:linear-gradient(160deg,#0b5563,#083f49);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;text-align:center;padding:22px;color:#fff}
-.vid-soon .soon-box b{font-family:'Amiri','Traditional Arabic',serif;font-size:23px;color:#ffb26b}
-.vid-soon .soon-box span{font-size:14.5px;color:#cfe4e8;line-height:1.9}
-.vid-soon .soon-box .badge{background:var(--gold);color:#fff;font-size:12.5px;font-weight:700;padding:5px 14px;border-radius:999px}
-.vids-cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+.story h3{font-size:27px;color:var(--navy);margin-bottom:14px}
+.story-lead{font-size:17.5px;color:#3d5a61;line-height:2.05;margin-bottom:14px}
+.story .vlink{font-size:13.5px;color:var(--gold);font-weight:600;text-decoration:none}
+.story .vlink:hover{text-decoration:underline}
+.story-text{margin-top:26px;max-width:830px}
+.story-text p{font-size:17px;line-height:2.15;color:#2c4147;margin-bottom:16px}
+.story-text h4{font-size:20px;color:var(--navy);margin:26px 0 10px}
+.story-text h4:first-child{margin-top:0}
+.story-src{margin-top:26px;font-size:13.5px;color:var(--muted);border-top:1px dashed #d7e5e8;padding-top:14px;line-height:2}
+.story-src a{color:var(--gold);text-decoration:none}
+.story-src a:hover{text-decoration:underline}
+.soon-box{aspect-ratio:9/16;border-radius:14px;background:linear-gradient(160deg,#0b5563,#083f49);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;text-align:center;padding:24px;color:#fff}
+.soon-box b{font-family:'Amiri','Traditional Arabic',serif;font-size:24px;color:#ffb26b}
+.soon-box span{font-size:14.5px;color:#cfe4e8;line-height:1.95}
+.soon-box .badge{background:var(--gold);color:#fff;font-size:12.5px;font-weight:700;padding:5px 14px;border-radius:999px}
+.vids-cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
 .vlist{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px;margin-top:20px}
 .vrow{display:flex;align-items:center;gap:14px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:10px 14px 10px 10px;text-decoration:none;transition:box-shadow .18s ease,transform .18s ease}
 .vrow:hover{box-shadow:0 12px 26px rgba(11,85,99,.09);transform:translateY(-2px)}
 .vrow img{width:104px;height:58px;object-fit:cover;border-radius:9px;flex:0 0 auto;background:#e6f2f4}
 .vrow .vtxt{font-size:15.5px;color:var(--navy);line-height:1.6}
 .vrow .vtxt small{display:block;font-size:12.5px;color:var(--muted);margin-top:4px}
-@media (max-width:600px){.vid-grid{grid-template-columns:1fr;gap:18px}.vrow img{width:88px;height:50px}}
+@media (max-width:760px){
+  .story-top{grid-template-columns:1fr;gap:20px}
+  .story-top .story-vid{max-width:300px;margin:0 auto;width:100%}
+  .story h3{font-size:23px;text-align:center}
+  .story-lead{text-align:center;font-size:16.5px}
+  .story-text p{font-size:16.5px;line-height:2.05}
+  .story-text h4{font-size:18.5px}
+  .story .vlink{display:block;text-align:center}
+  .vrow img{width:88px;height:50px}
+}
 </style>
 <script type="application/ld+json">
 {
@@ -111,7 +126,7 @@
   <div class="inner">
     <div class="crumbs"><a href="index.html">الرئيسية</a> / الفيديوهات</div>
     <h1>الفيديوهات</h1>
-    <p>كل فيديو بنزّله على يوتيوب وتيك توك هتلاقيه هنا، وبيشتغل جوه الصفحة على طول. آخر كل فيديو بنقول «القصة كاملة على منصة الفهد» — ودي الصفحة اللي بتجمعهم.</p>
+    <p>كل فيديو بنزّله على يوتيوب وتيك توك هتلاقيه هنا وبيشتغل جوه الصفحة. وآخر كل فيديو بنقول «القصة كاملة على منصة الفهد»، فتحت كل فيديو هتلاقي القصة كاملة مكتوبة، تقراها براحتك وتفهمها من غير ما تسيب الصفحة.</p>
   </div>
 </section>
 
@@ -121,40 +136,116 @@
     <div class="sec-head">
       <div>
         <h2>قصص تاريخية</h2>
-        <p>قصص من التاريخ والمنهج، كل واحدة في فيديو قصير.</p>
+        <p>كل قصة في فيديو قصير، وتحته القصة كاملة مكتوبة.</p>
       </div>
       <a class="more" href="https://www.youtube.com/@mrhazemelfahd6602" target="_blank" rel="noopener">القناة على يوتيوب ←</a>
     </div>
 
-    <div class="vid-grid">
-      <article class="vid-card">
-        <div class="vid-frame">
-          <iframe src="https://www.youtube-nocookie.com/embed/T6OMQgdjZW4" title="معبد أبو سمبل — مستر حازم الفهد" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    <article class="story" id="abu-simbel">
+      <div class="story-top">
+        <div class="story-vid">
+          <div class="vid-frame">
+            <iframe src="https://www.youtube-nocookie.com/embed/T6OMQgdjZW4" title="معبد أبو سمبل — مستر حازم الفهد" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+          </div>
         </div>
-        <h3>معبد أبو سمبل</h3>
-        <p>كان هيغرق، فاتقطّع حتت واتبنى تاني في مكان تاني.</p>
-        <a class="vlink" href="https://www.youtube.com/shorts/T6OMQgdjZW4" target="_blank" rel="noopener">اتفرج عليه على يوتيوب ←</a>
-      </article>
+        <div class="story-intro">
+          <h3>معبد أبو سمبل: المعبد اللي كان هيغرق</h3>
+          <p class="story-lead">معبد محفور في الصخر من أكتر من ٣٢٠٠ سنة، وقف على وشك إنه يغرق تحت مية بحيرة السد. الحكاية مش حكاية معبد بس، دي حكاية بلد كاملة وقفت مع بعض عشان تنقذه.</p>
+          <a class="vlink" href="https://www.youtube.com/shorts/T6OMQgdjZW4" target="_blank" rel="noopener">اتفرج على الفيديو على يوتيوب ←</a>
+        </div>
+      </div>
 
-      <article class="vid-card">
-        <div class="vid-frame">
-          <iframe src="https://www.youtube-nocookie.com/embed/Ymzu94owYcM" title="حجر رشيد — مستر حازم الفهد" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-        </div>
-        <h3>حجر رشيد</h3>
-        <p>حجر واحد فكّ لغز عمره ١٤٠٠ سنة، وإزاي عرفنا نقرأ الهيروغليفية.</p>
-        <a class="vlink" href="https://www.youtube.com/shorts/Ymzu94owYcM" target="_blank" rel="noopener">اتفرج عليه على يوتيوب ←</a>
-      </article>
+      <div class="story-text">
+        <h4>المعبد ده أصلاً إيه؟</h4>
+        <p>رمسيس التاني، واحد من أقوى ملوك مصر القديمة، بنى المعبد ده في الصخر في بلاد النوبة في القرن الـ١٣ قبل الميلاد. الواجهة أربع تماثيل ضخمة ليه هو شخصياً، الواحد فيهم حوالي ٢١ متر، محفورين في الجبل نفسه مش مبنيين بالطوب. وبين رجليهم وعلى جنبهم تماثيل أصغر لمراته الملكة نفرتاري ولأولاده، عشان اللي يعدّي من هنا يفهم إن المعبد ده مش للملك لوحده.</p>
+        <p>وجوه الجبل أوض ورا أوض، حوائطها مليانة نقوش ورسومات عن معاركه وانتصاراته. المعبد كان بيقول للعالم وقتها: أنا هنا، في آخر الجنوب، ودي قوتي.</p>
 
-      <article class="vid-card vid-soon">
-        <div class="soon-box">
-          <span class="badge">قريب</span>
-          <b>توت عنخ آمون</b>
-          <span>الفيديو الجديد بينزل النهاردة ٧ مساءً على يوتيوب وتيك توك، وهيتحط هنا أول ما ينزل.</span>
+        <h4>المشكلة اللي مكنش ليها حل سهل</h4>
+        <p>بعد آلاف السنين، وفي الخمسينيات، مصر كانت بتخطط للسد العالي عشان الزراعة والكهربا. السد غيّر حياة مصر كلها، لكن وراه كان مستني حاجة تانية: بحيرة ناصر، بحيرة صناعية ضخمة، هتغطي المية بتاعتها المنطقة كلها.</p>
+        <p>والمعابد اللي على ضفة النيل كانت في الطريق. يعني معبد رمسيس التاني، اللي عاش أكتر من ٣٢٠٠ سنة، كان على وشك إنه يختفي تحت المية في كام سنة.</p>
+
+        <h4>القرار: نفكّكه ونبنيه تاني</h4>
+        <p>في ١٩٥٩، مصر والسودان طلبوا من اليونسكو المساعدة عشان ينقذوا معالم النوبة. وفي ٨ مارس ١٩٦٠، اليونسكو أعلنت حملة دولية لإنقاذ آثار النوبة. خبرا من كل حتة: مهندسين وهيدرولوجيين وآثاريين ومعماريين، وفكّروا في حل جريء جداً: المعبد يتفكك حتت، يتنقل، ويتركب تاني في مكان أعلى.</p>
+        <p>حاجة كده زي ما تكون بتفك لعبة تركيب وتعيد بناءها من الأول، بس اللعبة دي معمولة من صخر عمره آلاف السنين، ومفيش نسخة تانية منها لو حصلها حاجة.</p>
+
+        <h4>التقطيع</h4>
+        <p>في نوفمبر ١٩٦٣ بدأوا يقطعوا. مناشير سلكية، بلوكة بلوكة، بحساب دقيق عشان الصخر ميتشرخش. أكتر من ألف بلوكة، كل واحدة فيهم بتوزن حوالي ٣٠ طن. كل بلوكة اترقمت، واتشالت تتخزن، وكل واحدة كان ليها مكان معروف هترجع له بالظبط.</p>
+
+        <h4>المكان الجديد</h4>
+        <p>بنوا للمعبد جبل صناعي جديد، أعلى من مكانه القديم بحوالي ٦٥ متر وبعيد عن النهر بحوالي ٢٠٠ متر، ورجعوا ركّبوه من جديد. وفي ٢٢ سبتمبر ١٩٦٨، المعبد اتفتح في مكانه الجديد، والتماثيل الأربعة وقفت تاني بنفس طولها، ٢١ متر، وبنفس الشكل.</p>
+        <p>النهاردة اللي بيزور أبو سمبل بيقف قدام نفس التماثيل بنفس الوضع، لكن الجبل اللي حواليها مش الجبل الأصلي. ده جبل اتبنى مخصوص عشان يستقبلهم.</p>
+
+        <h4>ومش معبد واحد بس</h4>
+        <p>حملة النوبة من ١٩٦٠ لـ١٩٨٠ ما أنقذتش أبو سمبل لوحده. ٢٢ معبد ومجموعة أثرية اتنقلوا، و٤٠ بعثة فنية من خمس قارات اشتغلوا فيها، والتكلفة وصلت ٨٠ مليون دولار، نصها تقريباً تبرعات من حوالي ٥٠ دولة.</p>
+
+        <h4>وليه الحكاية دي تهمك؟</h4>
+        <p>عشان دي أول مرة في التاريخ يقول فيها العالم إن فيه حاجات أغلى من إنها تفضل في بلد لوحدها، وإن تراث أي مكان هو تراث البشرية كلها. من الحملة دي اتولدت فكرة اتفاقية التراث العالمي، واليونسكو سجّلت معالم النوبة كتراث عالمي سنة ١٩٧٩.</p>
+        <p>وعشان تفتكر كمان إن التقدم والتراث مش لازم يكونوا أعداء. مصر بنت السد، وفي نفس الوقت أنقذت المعبد. القرار مكانش سهل، بس اتعمل.</p>
+      </div>
+
+      <p class="story-src">المصادر: <a href="https://whc.unesco.org/en/story-abu-simbel/" target="_blank" rel="noopener nofollow">اليونسكو، المركز العالمي للتراث: Working Together: Abu Simbel</a> · <a href="https://whc.unesco.org/en/list/88/" target="_blank" rel="noopener nofollow">اليونسكو: معالم النوبة من أبو سمبل إلى فيلة</a></p>
+    </article>
+
+    <article class="story" id="rosetta">
+      <div class="story-top">
+        <div class="story-vid">
+          <div class="vid-frame">
+            <iframe src="https://www.youtube-nocookie.com/embed/Ymzu94owYcM" title="حجر رشيد — مستر حازم الفهد" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+          </div>
         </div>
-        <h3>توت عنخ آمون</h3>
-        <p>الحلقة الجديدة من سلسلة القصص التاريخية.</p>
-      </article>
-    </div>
+        <div class="story-intro">
+          <h3>حجر رشيد: الحجر اللي فكّ لغز ١٤٠٠ سنة</h3>
+          <p class="story-lead">حجر أسود مكسور، عليه نفس الكلام مكتوب تلات مرات بتلات خطوط مختلفة. الحجر ده هو اللي خلّى مصر تتكلم تاني بعد ١٤٠٠ سنة سكوت.</p>
+          <a class="vlink" href="https://www.youtube.com/shorts/Ymzu94owYcM" target="_blank" rel="noopener">اتفرج على الفيديو على يوتيوب ←</a>
+        </div>
+      </div>
+
+      <div class="story-text">
+        <h4>عليه إيه بالظبط؟</h4>
+        <p>الحجر اتحفر عليه قرار من كهنة مدينة منف سنة ١٩٦ قبل الميلاد، بيتكلم عن الملك بطليموس الخامس وعن الهدايا اللي قدّمها للمعابد. المهم مش القرار نفسه، المهم إنه مكتوب تلات مرات بنفس المعنى: فوق بالهيروغليفية ١٤ سطر، في الوسط بالديموطيقي ٣٢ سطر، وتحت باليوناني ٥٤ سطر.</p>
+        <p>وليه ده مهم؟ لأن اليوناني كان لسه بيتقرا عادي. فأول ما تلاقي نص يوناني وجنبه نص هيروغليفي بيقول نفس الكلام، تبقى لاقيت المفتاح.</p>
+
+        <h4>مين لقاه وفين؟</h4>
+        <p>في أغسطس ١٧٩٩، أيام الحملة الفرنسية على مصر، ضابط فرنسي اسمه بيير بوشار كان بيحفر في حصن قديم اسمه حصن جوليان، قريب من مدينة رشيد. لقى الحجر هناك. الحجر معمول من حجر الجرانوديوريت، ومكسور من زمان، يعني اللي وصلنا منه مش الحجر كامل.</p>
+
+        <h4>وليه كان لغز صعب؟</h4>
+        <p>الهيروغليفية مش صور بسيطة زي ما ناس كتير فاكرة. المصريين كانوا بيكتبوا أسماء الملوك جوه شكل بيضاوي اسمه خرطوشة، والناس افتكرت زمان إن كل علامة معناها كلمة أو فكرة. الحقيقة إن الهيروغليفية خليط: علامات ليها صوت حرف، وعلامات ليها صوت مقطع، وعلامات بتقول لك الكلمة دي عن إيه من غير ما تتقرا أصلاً.</p>
+        <p>الإنجليزي توماس يونج كان أول واحد قال إن الخراطيش فيها أسماء ملوك، واكتشف كمان اتجاه القراءة، من ناحية الطيور والحيوانات، لأن العلامات دي كانت بتتجه ناحية بداية السطر.</p>
+
+        <h4>شامبليون ١٨٢٢</h4>
+        <p>الفرنسي جان فرانسوا شامبليون كمّل من نقطة يونج، وقارن النصوص بعضها ببعض، وفي ١٨٢٢ أعلن الاكتشاف اللي غيّر علم المصريات كله: الهيروغليفية نظام كتابة كامل، فيه حروف أبجدية ومقاطع وعلامات معنى. من اللحظة دي، أي نص مصري قديم بقى ممكن يتقرا.</p>
+        <p>ومن يومها، اللي كان رسومات على حيطة بقى كلام: أسماء ملوك، وحكايات حروب، وحسابات يومية، وصلوات.</p>
+
+        <h4>حكاية الـ١٤٠٠ سنة</h4>
+        <p>الهيروغليفية فضلت مستخدمة لحد أواخر القرن الرابع الميلادي. آخر نقش معروف بيها اتحفر في معبد فيلة في ٢٤ أغسطس سنة ٣٩٤ ميلادية. بعد كده محدش عرف يقراها. يعني من سنة ٣٩٤ لسنة ١٨٢٢، حوالي ١٤٠٠ سنة، كان في كلام مكتوب ومحدش في الدنيا يعرف يقراه.</p>
+
+        <h4>فين الحجر دلوقتي؟</h4>
+        <p>الحجر في المتحف البريطاني في لندن من سنة ١٨٠٢، بعد ما الفرنسيين سلّموا مصر سنة ١٨٠١.</p>
+
+        <h4>الخلاصة</h4>
+        <p>قيمة حجر رشيد مش إنه حجر غالي، قيمته إنه خلّى حضارة كاملة ترجع تتكلم. ومعاها درس بسيط: الحاجة اللي شكلها مستحيل تتفك، لو جبت لها المفتاح الصح، بتتفك.</p>
+      </div>
+
+      <p class="story-src">المصادر: <a href="https://www.britishmuseum.org/collection/object/Y_EA24" target="_blank" rel="noopener nofollow">المتحف البريطاني، بطاقة حجر رشيد</a> · <a href="https://www.britannica.com/topic/Rosetta-Stone" target="_blank" rel="noopener nofollow">موسوعة بريتانيكا: Rosetta Stone</a></p>
+    </article>
+
+    <article class="story" id="tut">
+      <div class="story-top">
+        <div class="story-vid">
+          <div class="soon-box">
+            <span class="badge">قريب</span>
+            <b>توت عنخ آمون</b>
+            <span>الفيديو الجديد بينزل النهاردة ٧ مساءً على يوتيوب وتيك توك.</span>
+          </div>
+        </div>
+        <div class="story-intro">
+          <h3>توت عنخ آمون</h3>
+          <p class="story-lead">الحلقة الجديدة من سلسلة القصص التاريخية.</p>
+          <p class="story-lead">القصة المكتوبة الكاملة بتتحط هنا تحت الفيديو أول ما ينزل، بنفس الشكل اللي فوق: الفيديو، وتحته الحكاية كلها مكتوبة.</p>
+          <a class="vlink" href="https://www.youtube.com/@mrhazemelfahd6602" target="_blank" rel="noopener">القناة على يوتيوب ←</a>
+        </div>
+      </div>
+    </article>
 
     <div class="vids-cta">
       <a class="btn primary" href="https://www.youtube.com/@mrhazemelfahd6602?sub_confirmation=1" target="_blank" rel="noopener">اشترك في القناة على يوتيوب</a>
@@ -164,7 +255,7 @@
 
   <div class="panel">
     <h2>فيديوهات تانية على القناة</h2>
-    <p class="hint">دروس وفيديوهات من القناة برضه — دوس على أي واحد يفتحلك على يوتيوب.</p>
+    <p class="hint">دروس وفيديوهات من القناة برضه، دوس على أي واحد يفتحلك على يوتيوب.</p>
     <div class="vlist">
       <a class="vrow" href="https://www.youtube.com/watch?v=sdhDGUarUa8" target="_blank" rel="noopener">
         <img src="https://i.ytimg.com/vi/sdhDGUarUa8/hqdefault.jpg" alt="الدراسات الاجتماعية الصف الثاني الإعدادي — مولد النبي" loading="lazy" width="104" height="58">
