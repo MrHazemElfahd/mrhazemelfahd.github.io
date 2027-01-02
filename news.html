@@ -21,9 +21,8 @@
 <link rel="icon" type="image/png" sizes="512x512" href="/icon-512.png">
 <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
 <link rel="manifest" href="/manifest.webmanifest">
-<link rel="stylesheet" href="fonts.css">
-<link rel="stylesheet" href="styles.css">
 <link rel="stylesheet" href="site-header.css">
+<link rel="stylesheet" href="site-theme.css">
 <style>
 .news-meta{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:18px;font-size:13px;color:var(--muted)}
 .news-updated{background:#fff7f0;border:1px solid var(--gold-soft);color:#9a4a12;padding:6px 14px;border-radius:999px;font-size:12.5px}
@@ -75,29 +74,34 @@
   gtag('js', new Date());
   gtag('config', 'G-DK5MCGM2L4', {client_storage:'none', anonymize_ip:true});
 </script>
+<link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
 </head>
 <body>
 
-<header class="fh-bar">
-  <div class="fh-inner">
-    <a class="fh-brand" href="index.html" aria-label="منصة الفهد — مستر حازم الفهد">
-      <span class="fh-mark" aria-hidden="true">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
-      </span>
-      <span class="fh-name">منصة الفهد<small>مستر حازم الفهد</small></span>
-    </a>
-    <div class="fh-search">
-      <svg class="fh-sicon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
-      <input id="fh-search-input" type="search" placeholder="ابحث في الموقع" aria-label="ابحث في الموقع" autocomplete="off" />
-      <div class="fh-results" id="fh-results" role="listbox" aria-label="نتائج البحث"></div>
-    </div>
-    <div class="fh-actions">
-      <a class="fh-btn fh-dark" href="apps.html">دخول المنصة</a>
-      <a class="fh-btn fh-green" href="index.html#grades">اختار صفك</a>
-    </div>
+<header class="topbar">
+  <a class="brand" href="#top" aria-label="منصة الفهد — مستر حازم الفهد">
+    <span class="brand-mark" aria-hidden="true">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+    </span>
+    <span class="brand-name">منصة الفهد<small>مستر حازم الفهد</small></span>
+  </a>
+
+  <div class="search">
+    <svg class="s-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+    <input id="site-search" type="search" placeholder="ابحث في الموقع" aria-label="ابحث في الموقع" autocomplete="off" />
+    <div class="search-results" id="search-results" role="listbox" aria-label="نتائج البحث"></div>
   </div>
-  <nav class="fh-nav" aria-label="أقسام الموقع"><a href="index.html">الرئيسية</a><a href="notes.html">المذكرات والملفات</a><a href="apps.html">التطبيقات</a><a href="exams.html">مواعيد الامتحانات</a><a href="atlas.html">أطلس الخرائط</a><a href="news.html" aria-current="page">الأخبار</a><a href="videos.html">الفيديوهات</a><a href="game.html">لعبة الذاكرة</a><a href="contact.html">تواصل</a></nav>
+
+  <div class="top-btns">
+    <a class="btn btn-dark" href="apps.html">دخول المنصة</a>
+    <a class="btn btn-orange" href="#grades">اختار صفك</a>
+  </div>
 </header>
+<nav class="quick-nav" aria-label="أقسام الموقع">
+  <a href="#news">الأخبار</a><a href="#ad-video">الفيديوهات</a><a href="game.html">الألعاب</a>
+  <a href="notes.html">المذكرات والملفات</a><a href="atlas.html">أطلس الخرائط</a>
+  <a href="exams.html">مواعيد الامتحانات</a><a href="apps.html">التطبيقات</a><a href="contact.html">تواصل</a>
+</nav>
 
 <section class="page-head">
   <div class="inner">
@@ -289,19 +293,56 @@
 </main>
 
 <footer>
-  <div class="inner">
-    <div>
-      <div class="fname">مستر حازم الفهد — منصة الفهد</div>
-      <p>دراسات اجتماعية للمرحلة الإعدادية · تاريخ للمرحلة الثانوية</p>
-      <p class="copy">© ٢٠٢٦ مستر حازم الفهد — جميع الحقوق محفوظة</p>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="f-brand">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+          </span>
+          <span class="f-name">منصة الفهد</span>
+        </div>
+        <p>مستر حازم الفهد — دراسات اجتماعية للمرحلة الإعدادية، وتاريخ للمرحلة الثانوية فقط. شرح ومذكرات ومراجعات وأسئلة، كل صفك في مكان واحد.</p>
+      </div>
+
+      <nav aria-label="صفحات الموقع">
+        <h3>الصفحات</h3>
+        <ul>
+          <li><a href="#top">الرئيسية</a></li>
+          <li><a href="#news">أخبار منصة الفهد</a></li>
+          <li><a href="#grades">اختار صفك</a></li>
+          <li><a href="#reviews">المراجعات وزتونة الفهد</a></li>
+          <li><a href="#quiz">سؤال اليوم</a></li>
+          <li><a href="#faq">أسئلة بتتكرر</a></li>
+          <li><a href="notes.html">المذكرات والمراجعات</a></li>
+          <li><a href="exams.html">جداول الامتحانات</a></li>
+          <li><a href="atlas.html">أطلس الفهد للخرائط</a></li>
+          <li><a href="game.html">لعبة الذاكرة</a></li>
+          <li><a href="apps.html">تطبيق منصة الفهد</a></li>
+          <li><a href="about.html">من هو مستر حازم الفهد؟</a></li>
+        </ul>
+      </nav>
+
+      <nav aria-label="روابط التواصل">
+        <h3>التواصل</h3>
+        <ul>
+          <li><a href="https://wa.me/201023819558" target="_blank" rel="noopener">واتساب — مستر حازم الفهد</a></li>
+          <li><a href="contact.html">صفحة التواصل</a></li>
+          <li><a href="https://www.facebook.com/mrhazem.elfahd" target="_blank" rel="noopener">فيسبوك — مستر حازم الفهد</a></li>
+          <li><a href="exams.html">جداول الامتحانات</a></li>
+        </ul>
+      </nav>
     </div>
-    <div class="flinks">
-      <a href="index.html">الرئيسية</a><a href="notes.html">المذكرات والملفات</a><a href="apps.html">التطبيقات</a><a href="exams.html">مواعيد الامتحانات</a><a href="atlas.html">أطلس الخرائط</a><a href="news.html">آخر الأخبار</a><a href="game.html">لعبة الذاكرة</a><a href="videos.html">الفيديوهات</a><a href="contact.html">تواصل</a><a href="about.html">عن الموقع</a>
+
+    <div class="footer-bottom">
+      <span>منصة الفهد — مستر حازم الفهد · دراسات إعدادي وتاريخ ثانوي</span>
+      <span>الموقع الرسمي لمنصة الفهد</span>
     </div>
   </div>
 </footer>
 
 <script src="site-header.js" defer></script>
 <script src="analytics.js" defer></script>
+<script src="site-search.js" defer></script>
 </body>
 </html>
