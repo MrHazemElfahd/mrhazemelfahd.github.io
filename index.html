@@ -277,11 +277,12 @@
 
   /* ===== المراجعات وزتونة الفهد ===== */
   .reviews-sec{background:var(--teal-tint)}
-  .reviews{display:grid;gap:18px;grid-template-columns:1fr}
+  .reviews{display:grid;gap:18px;grid-template-columns:minmax(0,1fr)}
   .review-card{
     background:var(--white);border:1px solid var(--line);border-radius:28px;
     box-shadow:var(--shadow-sm);padding:24px;
     display:flex;gap:20px;align-items:stretch;
+    min-width:0;max-width:100%;
   }
   .cover{
     flex:none;width:104px;border-radius:14px 6px 6px 14px;
@@ -304,7 +305,7 @@
   .review-badge.sec{background:var(--orange-soft);color:var(--orange-dark)}
   .review-body h3{margin:4px 0 0;font-size:22px;font-weight:900;color:var(--teal);line-height:1.5}
   .review-body p{margin:0;color:var(--muted);font-size:15.5px}
-  .review-body .btn{margin-top:auto;min-height:48px;padding:9px 26px;font-size:16px}
+  .review-body .btn{margin-top:auto;min-height:48px;padding:9px 26px;font-size:16px;max-width:100%;white-space:normal;text-align:center;line-height:1.5}
 
   /* ===== العد التنازلي وسؤال اليوم ===== */
   .count-panel{
@@ -573,57 +574,31 @@
   gtag('js', new Date());
   gtag('config', 'G-DK5MCGM2L4');
 </script>
+<link rel="stylesheet" href="site-header.css">
 </head>
 <body>
 
 <!-- الشريط العلوي الكبسولة -->
-<header class="topbar">
-  <a class="brand" href="#top" aria-label="منصة الفهد — مستر حازم الفهد">
-    <span class="brand-mark" aria-hidden="true">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
-    </span>
-    <span class="brand-name">منصة الفهد<small>مستر حازم الفهد</small></span>
-  </a>
-
-  <div class="search">
-    <svg class="s-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
-    <input id="site-search" type="search" placeholder="ابحث في الموقع" aria-label="ابحث في الموقع" autocomplete="off" />
-    <div class="search-results" id="search-results" role="listbox" aria-label="نتائج البحث"></div>
-  </div>
-
-  <div class="top-btns">
-    <a class="btn btn-dark" href="apps.html">دخول المنصة</a>
-    <a class="btn btn-orange" href="#grades">اختار صفك</a>
-  </div>
-</header>
-
-<!-- أخبار منصة الفهد -->
-  <section id="news" aria-labelledby="news-h">
-    <div class="wrap">
-      <div class="sec-head">
-        <h2 id="news-h">أخبار <span class="hl">منصة الفهد</span></h2>
-        <p>آخر حاجة تهمك قبل الامتحان</p>
-      </div>
-
-      <article class="card news-card">
-        <div class="news-side">
-          <span class="news-tag">مهمة النهاردة</span>
-          <span class="news-date">السبت ٢ يناير ٢٠٢٧</span>
-          <p>آخر يوم في أسبوع المراجعة… خلّص اللي فاتك وجهّز نفسك للمحاكاة.</p>
-        </div>
-        <div class="news-body">
-          <h3>خلّص اللي فاتك وجهّز زتونة الفهد</h3>
-          <p>
-            مهمة النهاردة: صلّح غلطات اختبار امبارح، وخلّص اللي فاتك من&nbsp;  <strong>المراجعة النهائية لصفك</strong> ، وجهّز
-            <strong>زتونة الفهد</strong>   &nbsp;لمحاكاة بكرة الأحد،
-            وراجع النقط اللي وقفت معاك كويس.
-          </p>
-          <p>فاضل ١٥ يوم على امتحان دراسات تالتة إعدادي يوم الأحد ١٧ يناير ٢٠٢٧ — كل يوم بيفرق، فخلّي النهاردة يوم إغلاق اللي فات والاستعداد للمحاكاة.</p>
-          <div class="news-next">بكرة الأحد ٣ يناير: بداية أسبوع المحاكاة بـ«زتونة الفهد» — جهّزها من النهاردة.</div>
-        </div>
-      </article>
+<header class="fh-bar">
+  <div class="fh-inner">
+    <a class="fh-brand" href="index.html" aria-label="منصة الفهد — مستر حازم الفهد">
+      <span class="fh-mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+      </span>
+      <span class="fh-name">منصة الفهد<small>مستر حازم الفهد</small></span>
+    </a>
+    <div class="fh-search">
+      <svg class="fh-sicon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      <input id="fh-search-input" type="search" placeholder="ابحث في الموقع" aria-label="ابحث في الموقع" autocomplete="off" />
+      <div class="fh-results" id="fh-results" role="listbox" aria-label="نتائج البحث"></div>
     </div>
-  </section>
+    <div class="fh-actions">
+      <a class="fh-btn fh-dark" href="apps.html">دخول المنصة</a>
+      <a class="fh-btn fh-green" href="index.html#grades">اختار صفك</a>
+    </div>
+  </div>
+  <nav class="fh-nav" aria-label="أقسام الموقع"><a href="index.html" aria-current="page">الرئيسية</a><a href="notes.html">المذكرات والملفات</a><a href="apps.html">التطبيقات</a><a href="exams.html">مواعيد الامتحانات</a><a href="atlas.html">أطلس الخرائط</a><a href="news.html">الأخبار</a><a href="videos.html">الفيديوهات</a><a href="game.html">لعبة الذاكرة</a><a href="contact.html">تواصل</a></nav>
+</header>
 
 <!-- Hero -->
 <div class="hero" id="top">
@@ -641,7 +616,7 @@
 
   <figure class="hero-photo">
     <div class="frame">
-      <img src="files/hazem-elfahd.jpg" alt="مستر حازم الفهد" width="1254" height="1254" />
+      <picture><source srcset="files/hazem-portrait-760.webp" type="image/webp"><img src="files/hazem-portrait-760.jpg" alt="مستر حازم الفهد" width="760" height="760" /></picture>
     </div>
     <figcaption><strong>مستر حازم الفهد</strong> — دراسات اجتماعية للمرحلة الإعدادية، وتاريخ للمرحلة الثانوية</figcaption>
   </figure>
@@ -654,9 +629,6 @@
     </div>
   </div>
 </div>
-
-<main>
-
 
   <!-- الصفوف الستة: قسم ملون + سلايدر -->
   <section id="grades" class="grades-sec" aria-labelledby="grades-h">
@@ -747,6 +719,37 @@
   </section>
 
   <!-- إزاي هتذاكر مع الفهد؟ -->
+<!-- أخبار منصة الفهد -->
+  <section id="news" aria-labelledby="news-h">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="news-h">أخبار <span class="hl">منصة الفهد</span></h2>
+        <p>آخر حاجة تهمك قبل الامتحان</p>
+      </div>
+
+      <article class="card news-card">
+        <div class="news-side">
+          <span class="news-tag">مهمة النهاردة</span>
+          <span class="news-date">السبت ٢ يناير ٢٠٢٧</span>
+          <p>آخر يوم في أسبوع المراجعة… خلّص اللي فاتك وجهّز نفسك للمحاكاة.</p>
+        </div>
+        <div class="news-body">
+          <h3>خلّص اللي فاتك وجهّز زتونة الفهد</h3>
+          <p>
+            مهمة النهاردة: صلّح غلطات اختبار امبارح، وخلّص اللي فاتك من&nbsp;  <strong>المراجعة النهائية لصفك</strong> ، وجهّز
+            <strong>زتونة الفهد</strong>   &nbsp;لمحاكاة بكرة الأحد،
+            وراجع النقط اللي وقفت معاك كويس.
+          </p>
+          <p>فاضل ١٥ يوم على امتحان دراسات تالتة إعدادي يوم الأحد ١٧ يناير ٢٠٢٧ — كل يوم بيفرق، فخلّي النهاردة يوم إغلاق اللي فات والاستعداد للمحاكاة.</p>
+          <div class="news-next">بكرة الأحد ٣ يناير: بداية أسبوع المحاكاة بـ«زتونة الفهد» — جهّزها من النهاردة.</div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+<main>
+
+
   <section id="how" aria-labelledby="how-h">
     <div class="wrap">
       <div class="sec-head">
@@ -1228,84 +1231,6 @@
   document.getElementById("slider-prev").addEventListener("click", function(){ slide(1); });
 
   /* بحث الموقع */
-  var index = [
-    { label:"أخبار منصة الفهد", hint:"قسم", target:"#news" },
-    { label:"اختار صفك", hint:"الصفوف الستة", target:"#grades" },
-    { label:"إزاي هتذاكر مع الفهد؟", hint:"خطوات المذاكرة", target:"#how" },
-    { label:"المراجعات النهائية وزتونة الفهد", hint:"تحميل", target:"#reviews" },
-    { label:"العد التنازلي للامتحانات", hint:"المواعيد", target:"#countdown" },
-    { label:"سؤال اليوم", hint:"اختبر نفسك", target:"#quiz" },
-    { label:"رسالة لولي الأمر", hint:"قسم", target:"#parent-h" },
-    { label:"أسئلة بتتكرر", hint:"إجابات سريعة", target:"#faq" },
-    { label:"المذكرات والمراجعات", hint:"تحميل", target:"notes.html" },
-    { label:"جداول الامتحانات", hint:"المواعيد", target:"exams.html" },
-    { label:"أطلس الفهد للخرائط", hint:"خرائط", target:"atlas.html" },
-    { label:"لعبة الذاكرة", hint:"تدريب", target:"game.html" },
-    { label:"تطبيق منصة الفهد", hint:"المنصة", target:"apps.html" },
-    { label:"من هو مستر حازم الفهد؟", hint:"تعريف", target:"about.html" }
-  ];
-  grades.forEach(function(g, i){
-    index.push({ label:g.name + " — " + g.subject, hint:"سؤال اليوم", grade:i });
-  });
-
-  var searchInput = document.getElementById("site-search");
-  var searchResults = document.getElementById("search-results");
-
-  function renderResults(query){
-    var q = query.trim();
-    searchResults.innerHTML = "";
-    if (!q){ searchResults.classList.remove("open"); return; }
-    var matches = index.filter(function(item){ return item.label.indexOf(q) !== -1; });
-    if (!matches.length){
-      var empty = document.createElement("div");
-      empty.className = "search-empty";
-      empty.textContent = "مفيش نتائج لـ«" + q + "»… جرّب اسم صفك أو «مراجعات»";
-      searchResults.appendChild(empty);
-    } else {
-      matches.slice(0, 8).forEach(function(item){
-        var b = document.createElement("button");
-        b.type = "button";
-        b.setAttribute("role", "option");
-        var name = document.createElement("span");
-        name.textContent = item.label;
-        name.style.color = "inherit";
-        name.style.fontSize = "16px";
-        var hint = document.createElement("span");
-        hint.textContent = item.hint;
-        b.appendChild(name);
-        b.appendChild(hint);
-        b.addEventListener("click", function(){
-          searchResults.classList.remove("open");
-          searchInput.value = "";
-          if (typeof item.grade === "number"){
-            goToQuestion(item.grade);
-          } else {
-            if (item.target.charAt(0) === "#"){
-              var dest = document.querySelector(item.target);
-              if (dest) dest.scrollIntoView({ behavior:"smooth", block:"start" });
-            } else {
-              window.location.href = item.target;
-            }
-          }
-        });
-        searchResults.appendChild(b);
-      });
-    }
-    searchResults.classList.add("open");
-  }
-
-  searchInput.addEventListener("input", function(){ renderResults(searchInput.value); });
-  searchInput.addEventListener("focus", function(){ renderResults(searchInput.value); });
-  document.addEventListener("click", function(e){
-    if (!e.target.closest(".search")) searchResults.classList.remove("open");
-  });
-  searchInput.addEventListener("keydown", function(e){
-    if (e.key === "Escape"){
-      searchResults.classList.remove("open");
-      searchInput.blur();
-    }
-  });
-
   /* زر التواصل ما يغطيش زرار «ابدأ رحلتك مع الفهد» */
   var floatBtn = document.querySelector(".float-contact");
   var ctaTargets = document.querySelectorAll(".hero-cta, .cta .btn");
@@ -1321,5 +1246,6 @@
   }
 })();
 </script>
+<script src="site-header.js" defer></script>
 </body>
 </html>
