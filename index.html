@@ -550,6 +550,15 @@
     h1{font-size:clamp(40px,11.5vw,54px)}
   }
   @media (prefers-reduced-motion:reduce){.float-contact{transition:none}}
+  /* education news rows */
+  .en-list{padding:10px 14px}
+  .en-row{display:grid;grid-template-columns:auto 1fr auto;gap:14px;align-items:center;padding:16px 12px;text-decoration:none;color:inherit;border-bottom:1px solid var(--line)}
+  .en-row:last-of-type{border-bottom:0}
+  .en-row:hover{background:#f6fafb;border-radius:16px}
+  .en-date{font-size:13px;color:#9a4a12;background:#fff2e6;border-radius:999px;padding:4px 12px;white-space:nowrap}
+  .en-t{font-size:16.5px;font-weight:700;color:var(--teal);line-height:1.6}
+  .en-src{font-size:12.5px;color:var(--muted);white-space:nowrap}
+  @media (max-width:640px){.en-row{grid-template-columns:1fr;gap:6px}.en-src{display:none}}
 </style>
 <script type="application/ld+json">
 {
@@ -773,6 +782,40 @@
     </div>
   </section>
 
+<!-- آخر الأخبار والقرارات التعليمية -->
+  <section id="edu-news" aria-labelledby="edunews-h">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="edunews-h">آخر الأخبار <span class="hl">والقرارات</span></h2>
+        <p>كل قرار أو خبر رسمي من وزارة التربية والتعليم والأزهر الشريف — محدّث أول بأول</p>
+      </div>
+      <div class="card">
+        <div class="en-list">
+          <a class="en-row" href="news.html">
+            <span class="en-date">٣١ ديسمبر ٢٠٢٦</span>
+            <span class="en-t">حصاد قطاع المعاهد الأزهرية ٢٠٢٦: تعديلات قانون المعلمين و٥٦ معهدًا جديدًا واعتماد ٩٨٪</span>
+            <span class="en-src">الأزهر الشريف</span>
+          </a>
+          <a class="en-row" href="news.html">
+            <span class="en-date">٣٠ ديسمبر ٢٠٢٦</span>
+            <span class="en-t">حصاد التعليم الأزهري ٢٠٢٦: اعتماد ٩٨٪ من المعاهد المتقدمة وافتتاح ٥٦ معهدًا</span>
+            <span class="en-src">الأزهر الشريف</span>
+          </a>
+          <a class="en-row" href="news.html">
+            <span class="en-date">٢٨ ديسمبر ٢٠٢٦</span>
+            <span class="en-t">انطلاق الاختبارات الشفهية لمسابقة الإيفاد للعام ٢٠٢٧/٢٠٢٨</span>
+            <span class="en-src">الأزهر الشريف</span>
+          </a>
+          <a class="en-row" href="news.html">
+            <span class="en-date">٢٧ ديسمبر ٢٠٢٦</span>
+            <span class="en-t">بطولة الدمج الشامل للأنشطة الفنية والإبداعية بمعسكر القرش</span>
+            <span class="en-src">التربية والتعليم</span>
+          </a>
+        </div>
+      </div>
+      <p style="text-align:center;margin-top:26px"><a class="btn btn-orange" href="news.html">كل الأخبار والقرارات ←</a></p>
+    </div>
+  </section>
 
 
   <!-- قصص تاريخية بالفيديو -->
@@ -1097,6 +1140,7 @@
           <li><a href="notes.html">المذكرات والمراجعات</a></li>
           <li><a href="exams.html">جداول الامتحانات</a></li>
           <li><a href="atlas.html">أطلس الفهد للخرائط</a></li>
+          <li><a href="news.html">آخر الأخبار والقرارات</a></li>
           <li><a href="game.html">لعبة الذاكرة</a></li>
           <li><a href="apps.html">تطبيق منصة الفهد</a></li>
           <li><a href="about.html">من هو مستر حازم الفهد؟</a></li>
