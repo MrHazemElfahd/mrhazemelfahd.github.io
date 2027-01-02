@@ -145,12 +145,12 @@
   .hero-sub strong{color:var(--teal)}
   .hero-cta{margin-top:32px}
   .hero-cta .btn{min-height:62px;padding:15px 46px;font-size:20px}
-  .hero-photo{margin:52px auto 0;max-width:720px;padding:0 20px}
+  .hero-photo{margin:52px auto 0;max-width:460px;padding:0 20px;text-align:center}
   .hero-photo .frame{
     border-radius:36px;padding:10px;background:var(--white);
     box-shadow:var(--shadow);border:1px solid var(--line);
   }
-  .hero-photo img{display:block;width:100%;height:auto;border-radius:28px}
+  .hero-photo img{display:block;width:100%;height:auto;object-fit:contain;border-radius:28px}
   .hero-photo figcaption{margin-top:18px;color:var(--muted);font-size:16.5px;font-weight:600}
   .hero-photo figcaption strong{color:var(--teal);font-family:"Rubik",sans-serif;font-size:19px}
   .trust{
@@ -525,6 +525,24 @@
     h1{font-size:clamp(40px,11.5vw,54px)}
   }
   @media (prefers-reduced-motion:reduce){.float-contact{transition:none}}
+
+  /* ===== أقسام قديمة مرجعة بالشكل الجديد ===== */
+  .quick-nav{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;width:min(1160px,100% - 40px);margin:14px auto 0}
+  .quick-nav a{text-decoration:none;font-weight:800;font-size:15px;color:var(--teal);background:var(--teal-tint);border:1.5px solid var(--line);border-radius:999px;padding:6px 16px}
+  .quick-nav a:hover{background:var(--teal-soft)}
+  .restored-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+  .restored-card{background:#fff;border:1.5px solid var(--line);border-radius:24px;padding:24px;box-shadow:var(--shadow-sm)}
+  .restored-card .tag{display:inline-block;font-weight:800;font-size:13px;color:var(--orange-dark);background:var(--orange-soft);border-radius:999px;padding:2px 12px;margin-bottom:10px}
+  .restored-card h3{margin:0 0 8px;color:var(--teal);font-weight:900;font-size:22px;line-height:1.5}
+  .restored-card p{margin:0 0 14px;color:var(--muted);font-size:16px}
+  .restored-card a.go{font-weight:900;color:var(--teal-2);text-decoration:none}
+  .restored-card .links{display:flex;flex-wrap:wrap;gap:8px}
+  .restored-card .links a{font-weight:800;font-size:14.5px;color:var(--teal);background:var(--teal-tint);border-radius:999px;padding:4px 14px;text-decoration:none}
+  .exam-rows{display:grid;gap:12px;max-width:860px;margin:0 auto}
+  .exam-row{display:flex;flex-wrap:wrap;gap:8px;justify-content:space-between;align-items:center;background:#fff;border:1.5px solid var(--line);border-radius:20px;padding:16px 22px;box-shadow:var(--shadow-sm)}
+  .exam-row b{color:var(--teal);font-weight:900}
+  .exam-row span{color:var(--muted);font-size:15.5px}
+  .exam-row .when{font-weight:900;color:var(--orange-dark);background:var(--orange-soft);border-radius:999px;padding:2px 14px}
 </style>
 <script type="application/ld+json">
 {
@@ -596,6 +614,12 @@
     <a class="btn btn-orange" href="#grades">اختار صفك</a>
   </div>
 </header>
+<nav class="quick-nav" aria-label="أقسام الموقع">
+  <a href="#news">الأخبار</a><a href="#ad-video">الفيديوهات</a><a href="game.html">الألعاب</a>
+  <a href="notes.html">المذكرات والملفات</a><a href="atlas.html">أطلس الخرائط</a>
+  <a href="exams.html">مواعيد الامتحانات</a><a href="apps.html">التطبيقات</a><a href="contact.html">تواصل</a>
+</nav>
+
 
 <!-- أخبار منصة الفهد -->
   <section id="news" aria-labelledby="news-h">
@@ -655,7 +679,7 @@
 
   <figure class="hero-photo">
     <div class="frame">
-      <img src="files/hazem-elfahd.jpg" alt="مستر حازم الفهد" width="1254" height="1254" />
+      <img src="files/hazem-elfahd.jpg" alt="مستر حازم الفهد" width="720" height="1116" />
     </div>
     <figcaption><strong>مستر حازم الفهد</strong> — دراسات اجتماعية للمرحلة الإعدادية، وتاريخ للمرحلة الثانوية</figcaption>
   </figure>
@@ -976,7 +1000,85 @@
   </section>
 
   <!-- رسالة لولي الأمر -->
-  <section aria-labelledby="parent-h" style="padding-top:0">
+  
+<section id="videos-games" aria-labelledby="vg-h">
+  <div class="wrap">
+    <div class="sec-head"><h2 id="vg-h">الفيديوهات <span class="hl">والألعاب</span></h2>
+    <p>كل اللي كان على الموقع القديم، رجع هنا بالشكل الجديد.</p></div>
+    <div class="restored-grid">
+      <article class="restored-card"><span class="tag">فيديو</span><h3>شوف منصة الفهد في ثواني</h3>
+        <p>إعلان صغير عن المنصة وكل اللي فيها — دوس تشغيل واسمع.</p><a class="go" href="#ad-video">شغّل الفيديو ←</a></article>
+      <article class="restored-card"><span class="tag">جديد</span><h3>لعبة الذاكرة</h3>
+        <p>لعبة تشغيل مخ وتقوية ذاكرة بمستويات متدرجة ووقت لعب يومي محدود، بعيد عن المنهج.</p><a class="go" href="game.html">العب دلوقتي ←</a></article>
+      <article class="restored-card"><span class="tag">خرائط</span><h3>أطلس الفهد للخرائط</h3>
+        <p>خرائط تدريبية مرقمة لكل صف، تحل بنفسك الأول وبعدين تفتح مفتاح الإجابة وتراجع أهمية كل مكان.</p><a class="go" href="atlas.html">افتح الأطلس ←</a></article>
+      <article class="restored-card"><span class="tag">تحميل</span><h3>المراجعات النهائية و«زتونة الفهد»</h3>
+        <p>المراجعة النهائية و«زتونة الفهد» جاهزين للتحميل لكل صف من صفحة المذكرات والملفات.</p><a class="go" href="notes.html">حمّل ملفات صفك ←</a></article>
+      <article class="restored-card"><span class="tag">مواعيد</span><h3>جداول الامتحانات بالتوقيتات</h3>
+        <p>كل مادة بيومها وتوقيتها من الساعة كذا إلى الساعة كذا، ومادة المستر مميزة في الجدول.</p><a class="go" href="exams.html">شوف الجداول ←</a></article>
+      <article class="restored-card"><span class="tag">تطبيقات</span><h3>تطبيق منصة الفهد</h3>
+        <p>الدخول بكود بيبعته مستر حازم لطلابه لمدة محددة، وبعدها المنصة بتقفل لوحدها.</p><a class="go" href="apps.html">عن التطبيقات ←</a></article>
+    </div>
+  </div>
+</section>
+
+<section id="why" aria-labelledby="why-h">
+  <div class="wrap">
+    <div class="sec-head"><h2 id="why-h">ليه <span class="hl">منصة الفهد؟</span></h2>
+    <p>أدوات معمولة عشان الطالب يعرف هو واقف فين، مش بس يقرأ ويمشي.</p></div>
+    <div class="restored-grid">
+      <article class="restored-card"><h3>مفكرة الفهد</h3><p>التعريفات والتواريخ والأرقام المهمة متجمعة في مكان واحد للمراجعة السريعة قبل الامتحان.</p></article>
+      <article class="restored-card"><h3>بنك غلطاتك</h3><p>كل سؤال تغلط فيه بيتجمع عندك عشان ترجع له وتصلحه، فالغلطة ما تتكررش في الامتحان.</p></article>
+      <article class="restored-card"><h3>أطلس الخرائط</h3><p>خرائط تدريبية مرقمة لكل صف، ومفتاح الإجابة يفتح بعد المحاولة، مع أهمية كل مكان وإزاي بييجي في الامتحان.</p><a class="go" href="atlas.html">افتح الأطلس ←</a></article>
+      <article class="restored-card"><h3>مراجعات نهائية وزتونة الفهد</h3><p>مراجعة نهائية لكل صف، و«زتونة الفهد» فيها امتحان محاكاة بإجابات مفسرة وورقة ليلة الامتحان وبطاقات سريعة.</p><a class="go" href="notes.html">شوف الملفات ←</a></article>
+      <article class="restored-card"><h3>مواعيد بالتوقيتات</h3><p>جداول الامتحانات لكل المواد، كل مادة من الساعة كذا للساعة كذا، ومادتك مميزة في الجدول.</p><a class="go" href="exams.html">شوف الجداول ←</a></article>
+      <article class="restored-card"><h3>دخول بكود من المدرس</h3><p>المنصة بتشتغل بكود دخول بيبعته مستر حازم لطلابه لمدة محددة، وبعدها بتقفل لوحدها.</p><a class="go" href="apps.html">عن التطبيقات ←</a></article>
+    </div>
+  </div>
+</section>
+
+<section id="grade-links" aria-labelledby="gl-h">
+  <div class="wrap">
+    <div class="sec-head"><h2 id="gl-h">كل صف <span class="hl">وكل حاجته</span></h2>
+    <p>ستة صفوف، مادتان: دراسات اجتماعية للإعدادي وتاريخ للثانوي — وكل بطاقة توصلك لملفات صفك ومواعيده وخريطته.</p></div>
+    <div class="restored-grid">
+      <article class="restored-card"><span class="tag">المرحلة الإعدادية</span><h3>الصف الأول الإعدادي</h3>
+        <p>دراسات اجتماعية — مذكرة ومراجعة نهائية وزتونة الفهد، وخريطة أفريقيا ومصر في الأطلس.</p>
+        <div class="links"><a href="notes.html#prep1">المذكرات والمراجعات</a><a href="exams.html">مواعيد الامتحان</a><a href="atlas.html#prep1">خريطة الصف</a></div></article>
+      <article class="restored-card"><span class="tag">المرحلة الإعدادية</span><h3>الصف الثاني الإعدادي</h3>
+        <p>دراسات اجتماعية — مذكرة ومراجعة نهائية وزتونة الفهد، وخريطة حضارات الشرق والغرب القديم.</p>
+        <div class="links"><a href="notes.html#prep2">المذكرات والمراجعات</a><a href="exams.html">مواعيد الامتحان</a><a href="atlas.html#prep2">خريطة الصف</a></div></article>
+      <article class="restored-card"><span class="tag">المرحلة الإعدادية</span><h3>الصف الثالث الإعدادي</h3>
+        <p>دراسات اجتماعية — الشهادة الإعدادية: مراجعة نهائية وزتونة وخطة مذاكرة، وثلاث خرائط تدريبية، وجدول الشهادة بالتوقيتات.</p>
+        <div class="links"><a href="notes.html#prep3">المذكرات والمراجعات</a><a href="exams.html">مواعيد الامتحان</a><a href="atlas.html#prep3">خريطة الصف</a></div></article>
+      <article class="restored-card"><span class="tag">المرحلة الثانوية</span><h3>الصف الأول الثانوي</h3>
+        <p>تاريخ — مذكرة ومراجعة نهائية وزتونة الفهد، وخريطة مصر الفرعونية في الأطلس.</p>
+        <div class="links"><a href="notes.html#sec1">المذكرات والمراجعات</a><a href="exams.html">مواعيد الامتحان</a><a href="atlas.html#sec1">خريطة الصف</a></div></article>
+      <article class="restored-card"><span class="tag">المرحلة الثانوية</span><h3>الصف الثاني الثانوي</h3>
+        <p>تاريخ — مذكرة ومراجعة نهائية وزتونة الفهد، وخريطة مصر والشام والمغرب العربي.</p>
+        <div class="links"><a href="notes.html#sec2">المذكرات والمراجعات</a><a href="exams.html">مواعيد الامتحان</a><a href="atlas.html#sec2">خريطة الصف</a></div></article>
+      <article class="restored-card"><span class="tag">المرحلة الثانوية</span><h3>الصف الثالث الثانوي</h3>
+        <p>تاريخ — الثانوية العامة: مذكرة ومراجعة نهائية شاملة لكل الفصول وزتونة الفهد، استعدادًا لامتحان يونيو.</p>
+        <div class="links"><a href="notes.html#sec3">المذكرات والمراجعات</a><a href="exams.html">مواعيد الامتحان</a></div></article>
+    </div>
+  </div>
+</section>
+
+<section id="exam-dates" aria-labelledby="ed-h">
+  <div class="wrap">
+    <div class="sec-head"><h2 id="ed-h">مواعيد امتحانات <span class="hl">نصف العام</span></h2>
+    <p>الترم الأول ٢٠٢٦/٢٠٢٧ — جداول كل صف بالمواد والتوقيتات. آخر تحديث: ٢٨ ديسمبر ٢٠٢٦</p></div>
+    <div class="exam-rows">
+      <div class="exam-row"><b>الأول والثاني الإعدادي</b><span>مواد غير مضافة ٣–٥ يناير · المواد الأساسية ٩–١٣ يناير ٢٠٢٧ · الدراسات الأربعاء ١٣ يناير</span><span class="when">٩–١٣ يناير</span></div>
+      <div class="exam-row"><b>الثالث الإعدادي (الشهادة)</b><span>الخميس ١٤ → الخميس ٢١ يناير ٢٠٢٧ · الدراسات الأحد ١٧ يناير ٩–١١ صباحًا</span><span class="when">١٤–٢١ يناير</span></div>
+      <div class="exam-row"><b>الأول والثاني الثانوي</b><span>مواد غير مضافة من ٢٩ ديسمبر · المواد الأساسية ٩–١٣ يناير ٢٠٢٧</span><span class="when">حتى ١٣ يناير</span></div>
+      <div class="exam-row"><b>الثالث الثانوي</b><span>مفيش امتحان نصف عام — الدور الأول في يونيو ٢٠٢٧</span><span class="when">يونيو ٢٠٢٧</span></div>
+    </div>
+    <p class="note">أيام صفوف النقل حسب جدول محافظة الشرقية، فاتأكد إنها أيام محافظتك. أما الشهادة الإعدادية فجدولها موحد على مستوى الجمهورية. <a href="exams.html">شوف الجداول كاملة بالتوقيتات ←</a></p>
+  </div>
+</section>
+
+<section aria-labelledby="parent-h" style="padding-top:0">
     <div class="wrap">
       <div class="parent">
         <h2 id="parent-h">رسالة <span class="hl">لولي الأمر</span></h2>
