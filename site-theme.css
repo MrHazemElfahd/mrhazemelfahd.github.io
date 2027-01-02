@@ -22,7 +22,7 @@
     margin:0;background:var(--white);color:var(--ink);
     font-family:"Rubik",system-ui,sans-serif;
     font-size:17.5px;line-height:1.85;
-    overflow-x:hidden;
+    overflow-x:hidden;overflow-x:clip;
   }
   h1,h2,h3,.cairo{font-family:"Rubik",sans-serif}
   a{color:inherit}
@@ -39,24 +39,24 @@
 
   /* ===== الشريط العلوي الكبسولة العائم ===== */
   .topbar{
-    position:sticky;top:14px;z-index:50;
-    width:min(1220px,100% - 28px);margin:14px auto 0;
+    position:sticky;top:8px;z-index:50;
+    width:min(1220px,100% - 28px);margin:8px auto 0;
     background:linear-gradient(90deg,var(--teal-2),var(--teal-3));
     border-radius:999px;box-shadow:0 16px 38px rgba(8,42,77,.28);
-    padding:10px 14px;
+    padding:6px 10px;
     display:flex;align-items:center;gap:12px;
   }
   .brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:#fff;flex:none}
   .brand-mark{
-    width:46px;height:46px;border-radius:50%;flex:none;display:grid;place-items:center;
+    width:36px;height:36px;border-radius:50%;flex:none;display:grid;place-items:center;
     background:var(--orange);color:#fff;
   }
   .brand-mark svg{width:25px;height:25px}
-  .brand-name{font-family:"Rubik",sans-serif;font-weight:900;font-size:23px;line-height:1.3;white-space:nowrap}
+  .brand-name{font-family:"Rubik",sans-serif;font-weight:900;font-size:19px;line-height:1.25;white-space:nowrap}
   .brand-name small{display:block;font-family:"Rubik",sans-serif;font-weight:600;font-size:12.5px;color:#bfe0ff;line-height:1.4}
   .search{position:relative;flex:1;max-width:340px;margin-inline-start:auto}
   .search input{
-    width:100%;min-height:48px;border:0;border-radius:999px;
+    width:100%;min-height:40px;border:0;border-radius:999px;
     background:rgba(255,255,255,.94);color:var(--ink);
     padding:10px 46px 10px 18px;font:inherit;font-size:16px;font-weight:600;
   }
@@ -93,7 +93,7 @@
   .btn-dark:hover{background:#041a33}
   .btn-white{background:var(--white);color:var(--teal)}
   .btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.55)}
-  .topbar .btn{min-height:48px;padding:9px 24px;font-size:16px}
+  .topbar .btn{min-height:40px;padding:6px 18px;font-size:14.5px}
 
   /* ===== Hero ===== */
   .hero{
@@ -114,12 +114,12 @@
   .hero-sub strong{color:var(--teal)}
   .hero-cta{margin-top:32px}
   .hero-cta .btn{min-height:62px;padding:15px 46px;font-size:20px}
-  .hero-photo{margin:52px auto 0;max-width:720px;padding:0 20px}
+  .hero-photo{margin:52px auto 0;max-width:460px;padding:0 20px;text-align:center}
   .hero-photo .frame{
     border-radius:36px;padding:10px;background:var(--white);
     box-shadow:var(--shadow);border:1px solid var(--line);
   }
-  .hero-photo img{display:block;width:100%;height:auto;border-radius:28px}
+  .hero-photo img{display:block;width:100%;height:auto;object-fit:contain;border-radius:28px}
   .hero-photo figcaption{margin-top:18px;color:var(--muted);font-size:16.5px;font-weight:600}
   .hero-photo figcaption strong{color:var(--teal);font-family:"Rubik",sans-serif;font-size:19px}
   .trust{
@@ -246,12 +246,11 @@
 
   /* ===== المراجعات وزتونة الفهد ===== */
   .reviews-sec{background:var(--teal-tint)}
-  .reviews{display:grid;gap:18px;grid-template-columns:minmax(0,1fr)}
+  .reviews{display:grid;gap:18px;grid-template-columns:1fr}
   .review-card{
     background:var(--white);border:1px solid var(--line);border-radius:28px;
     box-shadow:var(--shadow-sm);padding:24px;
     display:flex;gap:20px;align-items:stretch;
-    min-width:0;max-width:100%;
   }
   .cover{
     flex:none;width:104px;border-radius:14px 6px 6px 14px;
@@ -274,7 +273,7 @@
   .review-badge.sec{background:var(--orange-soft);color:var(--orange-dark)}
   .review-body h3{margin:4px 0 0;font-size:22px;font-weight:900;color:var(--teal);line-height:1.5}
   .review-body p{margin:0;color:var(--muted);font-size:15.5px}
-  .review-body .btn{margin-top:auto;min-height:48px;padding:9px 26px;font-size:16px;max-width:100%;white-space:normal;text-align:center;line-height:1.5}
+  .review-body .btn{margin-top:auto;min-height:48px;padding:9px 26px;font-size:16px}
 
   /* ===== العد التنازلي وسؤال اليوم ===== */
   .count-panel{
@@ -344,7 +343,7 @@
   }
   .parent h2{margin:0 0 14px;font-size:clamp(34px,8vw,50px);font-weight:900;line-height:1.4}
   .parent h2 .hl{color:#5cf2a3}
-  .parent p{margin:14px auto 0;color:#eaf4ff;max-width:760px;font-size:18.5px}
+  .parent p{margin:8px auto 0;color:#eaf4ff;max-width:760px;font-size:18.5px}
 
   /* ===== الأسئلة ===== */
   .faq{display:grid;gap:12px;max-width:880px;margin-inline:auto}
@@ -446,29 +445,6 @@
     .exam-row .when{min-width:88px}
     .float-contact{font-size:15.5px;padding:12px 20px;min-height:54px}
   }
-
-  /* ===== قصص تاريخية بالفيديو ===== */
-  .video-row{
-    display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:34px;align-items:center;
-    background:var(--white);border:1px solid var(--line);border-radius:28px;padding:24px;
-    box-shadow:var(--shadow-sm);
-  }
-  .video-frame{position:relative;aspect-ratio:9/16;border-radius:20px;overflow:hidden;background:#082a4d;border:1px solid var(--line)}
-  .video-frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
-  .video-tag{display:inline-block;background:var(--orange-soft);color:var(--orange-dark);border-radius:999px;padding:4px 16px;font-weight:700;font-size:13.5px}
-  .video-copy{min-width:0}
-  .video-copy h3{margin:12px 0 8px;font-size:clamp(25px,4vw,34px);font-weight:900;color:var(--teal);line-height:1.35}
-  .video-copy p{margin:0 0 18px;color:var(--muted);font-size:16.5px;line-height:1.9}
-  .video-yt{display:inline-block;margin-top:14px;color:var(--teal-2);font-weight:800;text-decoration:none;font-size:15px}
-  .video-yt:hover{text-decoration:underline}
-  @media (min-width:761px){
-    .video-row{max-width:1040px;margin-inline:auto;gap:44px}
-    .video-copy p{max-width:56ch}
-  }
-  @media (max-width:760px){
-    .video-row{grid-template-columns:1fr;gap:20px;padding:18px}
-    .video-frame{max-width:300px;margin:0 auto;width:100%}
-  }
   @media (prefers-reduced-motion:reduce){
     html{scroll-behavior:auto}
     summary .plus{transition:none}
@@ -479,7 +455,7 @@
   body{font-weight:400}
   h1,h2,h3{letter-spacing:0}
   .btn{border-radius:14px;font-weight:800}
-  .topbar{background:linear-gradient(90deg,#0b84ff,#35a7ff);box-shadow:0 16px 38px rgba(11,132,255,.35)}
+  .topbar{position:sticky;top:8px;z-index:50;background:linear-gradient(90deg,#0b84ff,#35a7ff);box-shadow:0 16px 38px rgba(11,132,255,.35)}
   .brand-mark{background:#3ee08f;color:#082a4d}
   .hero{background:linear-gradient(180deg,#ffffff 0%,#eaf4ff 55%,#cfe8ff 100%);padding-top:56px}
   h1{font-size:clamp(44px,10vw,92px);line-height:1.28;font-weight:900}
@@ -519,7 +495,25 @@
   }
   @media (prefers-reduced-motion:reduce){.float-contact{transition:none}}
 
-  /* ===== re-skin layer: صفحات داخلية (notes/exams) بنفس لغة الرئيسية ===== */
+  /* ===== أقسام قديمة مرجعة بالشكل الجديد ===== */
+  .quick-nav{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;width:min(1160px,100% - 40px);margin:14px auto 0}
+  .quick-nav a{text-decoration:none;font-weight:800;font-size:15px;color:var(--teal);background:var(--teal-tint);border:1.5px solid var(--line);border-radius:999px;padding:6px 16px}
+  .quick-nav a:hover{background:var(--teal-soft)}
+  .restored-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+  .restored-card{background:#fff;border:1.5px solid var(--line);border-radius:24px;padding:24px;box-shadow:var(--shadow-sm)}
+  .restored-card .tag{display:inline-block;font-weight:800;font-size:13px;color:var(--orange-dark);background:var(--orange-soft);border-radius:999px;padding:2px 12px;margin-bottom:10px}
+  .restored-card h3{margin:0 0 8px;color:var(--teal);font-weight:900;font-size:22px;line-height:1.5}
+  .restored-card p{margin:0 0 14px;color:var(--muted);font-size:16px}
+  .restored-card a.go{font-weight:900;color:var(--teal-2);text-decoration:none}
+  .restored-card .links{display:flex;flex-wrap:wrap;gap:8px}
+  .restored-card .links a{font-weight:800;font-size:14.5px;color:var(--teal);background:var(--teal-tint);border-radius:999px;padding:4px 14px;text-decoration:none}
+  .exam-rows{display:grid;gap:12px;max-width:860px;margin:0 auto}
+  .exam-row{display:flex;flex-wrap:wrap;gap:8px;justify-content:space-between;align-items:center;background:#fff;border:1.5px solid var(--line);border-radius:20px;padding:16px 22px;box-shadow:var(--shadow-sm)}
+  .exam-row b{color:var(--teal);font-weight:900}
+  .exam-row span{color:var(--muted);font-size:15.5px}
+  .exam-row .when{font-weight:900;color:var(--orange-dark);background:var(--orange-soft);border-radius:999px;padding:2px 14px}
+
+/* ===== re-skin layer: صفحات داخلية (notes/exams) بنفس لغة الرئيسية ===== */
   .page-head{
     background:linear-gradient(180deg,#f1f8ff 0%,#ffffff 100%);
     padding:56px 0 10px;border:0;text-align:center;

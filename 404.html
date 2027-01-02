@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: https://www.google-analytics.com https://www.googletagmanager.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com; connect-src 'self' https://www.google-analytics.com https://region1.google-analytics.com https://www.googletagmanager.com; media-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
 <title>الصفحة مش موجودة | مستر حازم الفهد</title>
 <meta name="robots" content="noindex">
 <meta name="theme-color" content="#0b5563">
@@ -21,6 +21,15 @@
 .e404 p{color:#6f6a5f;font-size:15px;line-height:1.9;margin:0;max-width:430px}
 .e404 .go{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin-top:12px}
 </style>
+<!-- Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-DK5MCGM2L4"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {ad_storage:'denied', ad_user_data:'denied', ad_personalization:'denied', analytics_storage:'denied'});
+  gtag('js', new Date());
+  gtag('config', 'G-DK5MCGM2L4', {client_storage:'none', anonymize_ip:true});
+</script>
 </head>
 <body>
 <header class="fh-bar">
@@ -53,5 +62,6 @@
   </div>
 </main>
 <script src="site-header.js" defer></script>
+<script src="analytics.js" defer></script>
 </body>
 </html>
