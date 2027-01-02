@@ -1,14 +1,14 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ar" dir="rtl">
 <head>
-<meta charset="utf-8">
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light" />
+<link rel="icon" href="favicon.png" type="image/png">
 <meta name="google-site-verification" content="BaMwFjKtNn2BoDSji849r7m3f6BhbReqLwdlkXVx00E">
-<meta name="msvalidate.01" content="AE5F483F829A4A9C209FA274559B8DA6">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="google-site-verification" content="moX9_yfakl-OEklnFBTPeVfOB_eaNoTp66GEEao5jFU">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: https://www.google-analytics.com https://www.googletagmanager.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com; connect-src 'self' https://www.google-analytics.com https://region1.google-analytics.com https://www.googletagmanager.com; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
-
-<title>مستر حازم الفهد | منصة الفهد — دراسات اجتماعية إعدادي وتاريخ ثانوي</title>
 <meta name="description" content="الموقع الرسمي لمستر حازم الفهد — منصة الفهد: دراسات اجتماعية للمرحلة الإعدادية وتاريخ للمرحلة الثانوية. مذكرات ومراجعات نهائية ومواعيد الامتحانات والاختبارات أول بأول.">
 <meta name="keywords" content="مستر حازم الفهد, حازم الفهد, منصة الفهد, دراسات اجتماعية إعدادي, تاريخ ثانوي, مدرس دراسات اجتماعية, مدرس تاريخ, مراجعة نهائية دراسات اجتماعية, مراجعة نهائية تاريخ">
 <meta name="author" content="مستر حازم الفهد">
@@ -22,26 +22,509 @@
 <meta name="twitter:card" content="summary">
 <meta name="twitter:title" content="مستر حازم الفهد | منصة الفهد — دراسات اجتماعية إعدادي وتاريخ ثانوي">
 <meta name="twitter:description" content="الموقع الرسمي لمستر حازم الفهد — منصة الفهد: دراسات اجتماعية للمرحلة الإعدادية وتاريخ للمرحلة الثانوية. مذكرات ومراجعات نهائية ومواعيد الامتحانات والاختبارات أول بأول.">
-<meta name="theme-color" content="#0b5563">
-<meta name="google-site-verification" content="moX9_yfakl-OEklnFBTPeVfOB_eaNoTp66GEEao5jFU" />
+<meta name="theme-color" content="#082a4d">
 
-<link rel="icon" href="favicon.png" type="image/png">
+<title>مستر حازم الفهد | منصة الفهد — دراسات اجتماعية إعدادي وتاريخ ثانوي</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css">
+<link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
 <style>
-/* Name plate under the large hero photo */
-.hero-photo figcaption{font-family:'Amiri','Traditional Arabic',serif;margin-top:14px;line-height:1.5}
-.hero-photo figcaption b{display:block;font-size:26px;color:#0b5563}
-.hero-photo figcaption span{display:block;font-size:17px;color:#5b6b70}
-/* Education news strip */
-.news-strip{display:grid;grid-template-columns:repeat(auto-fit,minmax(258px,1fr));gap:16px}
-.news-mini{display:block;background:#fff;border:1px solid var(--line);border-radius:16px;padding:20px 22px;text-decoration:none;transition:box-shadow .18s ease,transform .18s ease}
-.news-mini:hover{box-shadow:0 14px 30px rgba(11,85,99,.09);transform:translateY(-2px)}
-.news-mini .nm-date{display:block;width:fit-content;font-size:12px;color:#9a4a12;background:#fff7f0;border:1px solid var(--gold-soft);border-radius:999px;padding:4px 11px;margin-bottom:12px}
-.news-mini b{display:block;font-size:16px;color:var(--navy);line-height:1.65;margin-bottom:8px}
-.news-mini .nm-txt{display:block;font-size:13.5px;color:var(--muted);line-height:1.85}
+  :root{
+    --teal:#082a4d;
+    --teal-2:#0b84ff;
+    --teal-3:#35a7ff;
+    --teal-soft:#e1f0ff;
+    --teal-tint:#eef6ff;
+    --orange:#2fa84f;
+    --orange-dark:#1c7a37;
+    --orange-soft:#e3f7ea;
+    --gold:#0b84ff;
+    --gold-soft:#eaf4ff;
+    --ink:#10243a;
+    --muted:#49657c;
+    --line:#d9e8f5;
+    --white:#ffffff;
+    --shadow:0 18px 44px rgba(8,42,77,.10);
+    --shadow-sm:0 10px 28px rgba(8,42,77,.07);
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;background:var(--white);color:var(--ink);
+    font-family:"Rubik",system-ui,sans-serif;
+    font-size:17.5px;line-height:1.85;
+    overflow-x:hidden;
+  }
+  h1,h2,h3,.cairo{font-family:"Rubik",sans-serif}
+  a{color:inherit}
+  button{font:inherit;cursor:pointer}
+  img{max-width:100%}
+  .wrap{width:min(1160px,100% - 40px);margin-inline:auto}
+  section{padding:76px 0;scroll-margin-top:110px}
+  .sec-head{text-align:center;max-width:720px;margin:0 auto 42px}
+  .sec-head h2{margin:0;color:var(--teal);font-weight:900;font-size:clamp(34px,7.5vw,54px);line-height:1.35}
+  .sec-head h2 .hl{color:var(--orange)}
+  .sec-head p{margin:12px 0 0;color:var(--muted);font-size:18px}
+  .note{color:var(--muted);font-size:15.5px;margin:20px 0 0;text-align:center}
+
+
+  /* ===== الشريط العلوي الكبسولة العائم ===== */
+  .topbar{
+    position:sticky;top:14px;z-index:50;
+    width:min(1220px,100% - 28px);margin:14px auto 0;
+    background:linear-gradient(90deg,var(--teal-2),var(--teal-3));
+    border-radius:999px;box-shadow:0 16px 38px rgba(8,42,77,.28);
+    padding:10px 14px;
+    display:flex;align-items:center;gap:12px;
+  }
+  .brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:#fff;flex:none}
+  .brand-mark{
+    width:46px;height:46px;border-radius:50%;flex:none;display:grid;place-items:center;
+    background:var(--orange);color:#fff;
+  }
+  .brand-mark svg{width:25px;height:25px}
+  .brand-name{font-family:"Rubik",sans-serif;font-weight:900;font-size:23px;line-height:1.3;white-space:nowrap}
+  .brand-name small{display:block;font-family:"Rubik",sans-serif;font-weight:600;font-size:12.5px;color:#bfe0ff;line-height:1.4}
+  .search{position:relative;flex:1;max-width:340px;margin-inline-start:auto}
+  .search input{
+    width:100%;min-height:48px;border:0;border-radius:999px;
+    background:rgba(255,255,255,.94);color:var(--ink);
+    padding:10px 46px 10px 18px;font:inherit;font-size:16px;font-weight:600;
+  }
+  .search input::placeholder{color:#7d938d}
+  .search input:focus{outline:3px solid rgba(11,132,255,.55);outline-offset:1px}
+  .search .s-icon{
+    position:absolute;inset-inline-start:16px;top:50%;transform:translateY(-50%);
+    width:20px;height:20px;color:var(--teal-2);pointer-events:none;
+  }
+  .search-results{
+    position:absolute;top:calc(100% + 10px);inset-inline:0;z-index:60;
+    background:var(--white);border:1px solid var(--line);border-radius:20px;
+    box-shadow:var(--shadow);padding:8px;display:none;max-height:320px;overflow:auto;
+  }
+  .search-results.open{display:block}
+  .search-results button{
+    display:flex;width:100%;align-items:center;justify-content:space-between;gap:10px;
+    border:0;background:none;text-align:start;padding:11px 14px;border-radius:14px;
+    font-weight:700;font-size:16px;color:var(--teal);
+  }
+  .search-results button:hover{background:var(--teal-tint)}
+  .search-results button span{color:var(--muted);font-size:13.5px;font-weight:600;flex:none}
+  .search-empty{padding:14px;color:var(--muted);font-weight:600;text-align:center}
+  .top-btns{display:flex;gap:10px;flex:none}
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:9px;
+    min-height:52px;padding:11px 28px;border-radius:999px;
+    font-family:"Rubik",sans-serif;font-weight:800;font-size:17px;
+    text-decoration:none;border:2px solid transparent;white-space:nowrap;
+  }
+  .btn-orange{background:var(--orange);color:#fff;box-shadow:0 12px 26px rgba(47,168,79,.35)}
+  .btn-orange:hover{background:var(--orange-dark)}
+  .btn-dark{background:var(--teal);color:#fff}
+  .btn-dark:hover{background:#041a33}
+  .btn-white{background:var(--white);color:var(--teal)}
+  .btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.55)}
+  .topbar .btn{min-height:48px;padding:9px 24px;font-size:16px}
+
+  /* ===== Hero ===== */
+  .hero{
+    text-align:center;padding:64px 0 0;
+    background:linear-gradient(180deg,#ffffff 0%,#eaf4ff 55%,var(--white) 100%);
+  }
+  .hero-pill{
+    display:inline-block;background:var(--white);border:1.5px solid var(--gold);
+    color:#0756a8;border-radius:999px;padding:6px 22px;
+    font-weight:700;font-size:15.5px;box-shadow:var(--shadow-sm);
+  }
+  h1{
+    margin:22px auto 0;color:var(--teal);font-weight:900;
+    font-size:clamp(42px,9.5vw,84px);line-height:1.3;max-width:920px;
+  }
+  h1 .hl{color:var(--orange)}
+  .hero-sub{margin:20px auto 0;max-width:680px;color:var(--muted);font-size:19.5px}
+  .hero-sub strong{color:var(--teal)}
+  .hero-cta{margin-top:32px}
+  .hero-cta .btn{min-height:62px;padding:15px 46px;font-size:20px}
+  .hero-photo{margin:52px auto 0;max-width:720px;padding:0 20px}
+  .hero-photo .frame{
+    border-radius:36px;padding:10px;background:var(--white);
+    box-shadow:var(--shadow);border:1px solid var(--line);
+  }
+  .hero-photo img{display:block;width:100%;height:auto;border-radius:28px}
+  .hero-photo figcaption{margin-top:18px;color:var(--muted);font-size:16.5px;font-weight:600}
+  .hero-photo figcaption strong{color:var(--teal);font-family:"Rubik",sans-serif;font-size:19px}
+  .trust{
+    margin:48px auto 0;max-width:1160px;
+    display:grid;grid-template-columns:repeat(3,1fr);
+    border-top:1px solid var(--line);
+  }
+  .trust div{padding:22px 10px;text-align:center}
+  .trust div + div{border-inline-start:1px solid var(--line)}
+  .trust .t-big{display:block;font-family:"Rubik",sans-serif;font-size:26px;font-weight:900;color:var(--teal);line-height:1.45}
+  .trust .t-small{font-size:15px;color:var(--muted);font-weight:600}
+
+  /* ===== الأخبار ===== */
+  .card{background:var(--white);border:1px solid var(--line);border-radius:28px;box-shadow:var(--shadow-sm)}
+  .news-card{overflow:hidden;display:grid}
+  .news-side{
+    background:linear-gradient(160deg,var(--teal-2),var(--teal));color:#fff;
+    padding:32px;display:flex;flex-direction:column;justify-content:center;gap:10px;
+  }
+  .news-tag{
+    align-self:flex-start;background:var(--orange);color:#fff;border-radius:999px;
+    padding:4px 18px;font-weight:700;font-size:14.5px;
+  }
+  .news-date{font-family:"Rubik",sans-serif;font-size:32px;font-weight:900;line-height:1.45}
+  .news-side p{margin:0;color:#cfe6ff;font-size:16px}
+  .news-body{padding:34px}
+  .news-body h3{margin:0 0 8px;font-size:26px;font-weight:800;color:var(--teal);line-height:1.55}
+  .news-body p{margin:0 0 10px;color:#33506b}
+  .news-next{
+    margin-top:18px;background:var(--gold-soft);border:1px solid #bfe0ff;
+    border-radius:18px;padding:14px 20px;font-weight:700;color:#0756a8;
+  }
+
+  /* ===== قسم الصفوف الملون + السلايدر ===== */
+  .grades-sec{
+    background:linear-gradient(165deg,var(--teal-3) 0%,var(--teal-2) 45%,var(--teal) 100%);
+    color:#fff;
+  }
+  .grades-head{
+    display:flex;align-items:flex-end;justify-content:space-between;gap:28px;flex-wrap:wrap;
+    margin-bottom:34px;
+  }
+  .grades-head h2{margin:0;font-weight:900;font-size:clamp(38px,8vw,64px);line-height:1.3}
+  .grades-head h2 .hl{color:#5cf2a3}
+  .grades-head p{margin:0;max-width:420px;color:#e1f0ff;font-size:18px}
+  .filter-row{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:26px}
+  .filter-label{font-weight:700;color:#e1f0ff}
+  .filter-btn{
+    min-height:50px;padding:10px 30px;border-radius:999px;
+    border:2px solid rgba(255,255,255,.65);background:transparent;color:#fff;
+    font-family:"Rubik",sans-serif;font-weight:800;font-size:16.5px;
+  }
+  .filter-btn[aria-pressed="true"]{background:var(--white);color:var(--teal);border-color:var(--white)}
+  .slider-arrows{margin-inline-start:auto;display:flex;gap:10px}
+  .arrow-btn{
+    width:52px;height:52px;border-radius:50%;flex:none;display:grid;place-items:center;
+    border:2px solid rgba(255,255,255,.65);background:transparent;color:#fff;
+  }
+  .arrow-btn:hover{background:rgba(255,255,255,.14)}
+  .arrow-btn svg{width:24px;height:24px}
+  .slider{
+    display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;
+    padding:6px 2px 18px;scrollbar-width:none;
+  }
+  .slider::-webkit-scrollbar{display:none}
+  .grade-card{
+    flex:0 0 min(340px,82vw);scroll-snap-align:start;
+    background:var(--white);color:var(--ink);border-radius:30px;
+    padding:30px 28px;text-align:start;border:0;
+    box-shadow:0 20px 40px rgba(0,0,0,.18);
+    display:flex;flex-direction:column;gap:2px;min-height:300px;
+  }
+  .grade-card[hidden]{display:none}
+  .grade-badge{
+    align-self:flex-start;border-radius:999px;padding:4px 18px;
+    font-weight:700;font-size:14.5px;background:var(--teal-soft);color:var(--teal-2);
+  }
+  .grade-card.sec .grade-badge{background:var(--orange-soft);color:var(--orange-dark)}
+  .grade-num{
+    font-family:"Rubik",sans-serif;font-weight:900;font-size:64px;line-height:1.5;
+    color:var(--gold);margin-top:2px;
+  }
+  .grade-card.sec .grade-num{color:var(--orange)}
+  .grade-name{font-family:"Rubik",sans-serif;font-size:32px;font-weight:900;color:var(--teal);line-height:1.4}
+  .grade-sub{color:var(--muted);font-weight:600;font-size:16.5px}
+  .grade-go{
+    margin-top:auto;padding-top:20px;font-family:"Rubik",sans-serif;
+    font-weight:800;color:var(--orange-dark);font-size:16.5px;
+    display:flex;align-items:center;gap:8px;
+  }
+  .grade-go svg{width:20px;height:20px}
+  .grades-note{color:#bfe0ff;text-align:center;margin:6px 0 0;font-size:15.5px}
+
+  /* ===== Bento: إزاي هتذاكر مع الفهد؟ ===== */
+  .bento{display:grid;gap:18px;grid-template-columns:1fr}
+  .bento-card{
+    border-radius:30px;padding:32px;position:relative;overflow:hidden;
+    min-height:230px;display:flex;flex-direction:column;justify-content:flex-end;
+  }
+  .bento-num{
+    position:absolute;top:18px;inset-inline-start:26px;
+    font-family:"Rubik",sans-serif;font-weight:900;font-size:58px;line-height:1.2;
+  }
+  .bento-icon{
+    position:absolute;top:26px;inset-inline-end:26px;
+    width:62px;height:62px;border-radius:20px;display:grid;place-items:center;
+    background:rgba(255,255,255,.55);
+  }
+  .bento-icon svg{width:32px;height:32px}
+  .bento-card h3{margin:64px 0 6px;font-size:25px;font-weight:900;line-height:1.5}
+  .bento-card p{margin:0;font-size:16.5px;max-width:520px}
+  .b1{background:var(--teal-2);color:#fff}
+  .b1 .bento-num{color:#5cf2a3}
+  .b1 .bento-icon{background:rgba(255,255,255,.16);color:#fff}
+  .b1 p{color:#e1f0ff}
+  .b2{background:#bfe6ff;color:var(--teal)}
+  .b2 p{color:#3d5a73}
+  .b3{background:var(--gold-soft);color:#0b4a2e}
+  .b3 p{color:#2e6b4a}
+  .b4{background:var(--orange-soft);color:#0756a8}
+  .b4 p{color:#3d6b96}
+  .b5{background:#dff7e8;color:#0b4a2e}
+  .b5 p{color:#2e6b4a}
+
+  /* ===== المراجعات وزتونة الفهد ===== */
+  .reviews-sec{background:var(--teal-tint)}
+  .reviews{display:grid;gap:18px;grid-template-columns:1fr}
+  .review-card{
+    background:var(--white);border:1px solid var(--line);border-radius:28px;
+    box-shadow:var(--shadow-sm);padding:24px;
+    display:flex;gap:20px;align-items:stretch;
+  }
+  .cover{
+    flex:none;width:104px;border-radius:14px 6px 6px 14px;
+    background:linear-gradient(165deg,var(--teal-2),var(--teal));
+    color:#fff;padding:16px 12px;text-align:center;
+    display:flex;flex-direction:column;justify-content:center;gap:4px;
+    box-shadow:inset -6px 0 0 rgba(92,242,163,.8);
+  }
+  .cover.sec{background:linear-gradient(165deg,#0b84ff,#082a4d)}
+  .cover .c-brand{font-size:12.5px;font-weight:700;color:#5cf2a3}
+  .cover.sec .c-brand{color:#c9f7da}
+  .cover .c-title{font-family:"Rubik",sans-serif;font-weight:900;font-size:17px;line-height:1.55}
+  .cover .c-grade{font-size:13px;font-weight:600;color:#cfe6ff}
+  .cover.sec .c-grade{color:#d6ebff}
+  .review-body{display:flex;flex-direction:column;align-items:flex-start;gap:4px;min-width:0}
+  .review-badge{
+    border-radius:999px;padding:3px 16px;font-weight:700;font-size:13.5px;
+    background:var(--teal-soft);color:var(--teal-2);
+  }
+  .review-badge.sec{background:var(--orange-soft);color:var(--orange-dark)}
+  .review-body h3{margin:4px 0 0;font-size:22px;font-weight:900;color:var(--teal);line-height:1.5}
+  .review-body p{margin:0;color:var(--muted);font-size:15.5px}
+  .review-body .btn{margin-top:auto;min-height:48px;padding:9px 26px;font-size:16px}
+
+  /* ===== العد التنازلي وسؤال اليوم ===== */
+  .count-panel{
+    background:linear-gradient(160deg,var(--teal-2),var(--teal));
+    border-radius:32px;padding:40px 26px 34px;text-align:center;color:#fff;
+    box-shadow:var(--shadow);
+  }
+  .count-title{margin:0 0 24px;font-family:"Rubik",sans-serif;font-size:clamp(23px,5.5vw,30px);font-weight:900}
+  .count-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;max-width:660px;margin-inline:auto}
+  .count-box{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);border-radius:20px;padding:16px 4px 12px}
+  .count-num{display:block;font-family:"Rubik",sans-serif;font-size:clamp(34px,9vw,54px);font-weight:900;line-height:1.25;color:#5cf2a3}
+  .count-label{font-size:15px;font-weight:600;color:#cfe6ff}
+  .exam-rows{display:grid;gap:14px;margin-top:26px}
+  .exam-row{
+    display:flex;gap:18px;align-items:center;background:var(--white);
+    border:1px solid var(--line);border-radius:22px;padding:20px 22px;
+  }
+  .exam-row .when{
+    flex:none;text-align:center;min-width:104px;
+    border:1.5px solid var(--gold);background:var(--gold-soft);color:#0756a8;
+    border-radius:16px;padding:9px 12px;font-weight:700;line-height:1.55;font-size:16px;
+  }
+  .exam-row h3{margin:0;font-size:20px;font-weight:800;color:var(--teal)}
+  .exam-row p{margin:0;color:var(--muted);font-size:16px}
+
+  .quiz-wrap{margin-top:64px}
+  .chips{display:flex;flex-wrap:wrap;gap:9px;justify-content:center;margin-bottom:22px}
+  .chip{
+    min-height:50px;padding:10px 24px;border-radius:999px;
+    border:1.5px solid var(--line);background:var(--white);
+    font-family:"Rubik",sans-serif;font-weight:800;font-size:16px;color:var(--teal-2);
+  }
+  .chip[aria-pressed="true"]{background:var(--teal-2);color:#fff;border-color:var(--teal-2)}
+  .quiz-card{padding:34px 30px;max-width:840px;margin-inline:auto}
+  .quiz-grade{color:var(--orange-dark);font-weight:700;font-size:16px;text-align:center}
+  .quiz-q{
+    margin:8px 0 24px;text-align:center;color:var(--teal);
+    font-family:"Rubik",sans-serif;font-size:clamp(22px,5.6vw,29px);font-weight:800;line-height:1.7;
+  }
+  .options{display:grid;gap:12px}
+  .option{
+    text-align:start;min-height:60px;padding:13px 20px;border-radius:18px;width:100%;
+    border:1.5px solid var(--line);background:var(--white);
+    font-weight:600;font-size:17.5px;color:var(--ink);
+    display:flex;align-items:center;gap:13px;
+  }
+  .option:hover{border-color:var(--gold)}
+  .option .letter{
+    flex:none;width:38px;height:38px;border-radius:50%;
+    border:1.5px solid var(--gold);background:var(--gold-soft);color:#0756a8;
+    display:grid;place-items:center;font-weight:700;font-size:16px;
+  }
+  .option.correct{border-color:#1d9d6c;background:#eaf7f0}
+  .option.correct .letter{background:#1d9d6c;border-color:#1d9d6c;color:#fff}
+  .option.wrong{border-color:#d94f4f;background:#fdeeee}
+  .option.wrong .letter{background:#d94f4f;border-color:#d94f4f;color:#fff}
+  .option:disabled{cursor:default}
+  .quiz-feedback{display:none;margin-top:20px;border-radius:18px;padding:16px 20px;font-weight:600;line-height:1.85}
+  .quiz-feedback.show{display:block}
+  .quiz-feedback.ok{background:#eaf7f0;color:#0d5c3a}
+  .quiz-feedback.no{background:#fdf3e3;color:#7c4d08}
+
+  /* ===== ولي الأمر ===== */
+  .parent{
+    background:linear-gradient(160deg,var(--teal-2),var(--teal));color:#fff;
+    border-radius:36px;padding:52px 34px;text-align:center;box-shadow:var(--shadow);
+  }
+  .parent h2{margin:0 0 14px;font-size:clamp(34px,8vw,50px);font-weight:900;line-height:1.4}
+  .parent h2 .hl{color:#5cf2a3}
+  .parent p{margin:14px auto 0;color:#eaf4ff;max-width:760px;font-size:18.5px}
+
+  /* ===== الأسئلة ===== */
+  .faq{display:grid;gap:12px;max-width:880px;margin-inline:auto}
+  details{border:1px solid var(--line);border-radius:20px;background:var(--white);overflow:hidden}
+  summary{
+    list-style:none;cursor:pointer;min-height:60px;
+    display:flex;align-items:center;justify-content:space-between;gap:14px;
+    padding:15px 24px;font-family:"Rubik",sans-serif;font-weight:800;font-size:18.5px;color:var(--teal);
+  }
+  summary::-webkit-details-marker{display:none}
+  summary .plus{
+    flex:none;width:34px;height:34px;border-radius:50%;
+    border:1.5px solid var(--gold);background:var(--gold-soft);color:#0756a8;
+    display:grid;place-items:center;font-size:21px;font-weight:700;line-height:1;
+    transition:transform .2s ease;
+  }
+  details[open] summary .plus{transform:rotate(45deg)}
+  details .a{padding:0 24px 22px;color:#3d5a73}
+  details .a p{margin:0}
+  details .a a{color:var(--orange-dark);font-weight:700}
+
+  /* ===== الدعوة الختامية ===== */
+  .cta{
+    background:linear-gradient(160deg,var(--teal-3),var(--teal));
+    color:#fff;text-align:center;
+  }
+  .cta h2{margin:0 auto;font-weight:900;font-size:clamp(36px,8.5vw,62px);line-height:1.35;max-width:820px}
+  .cta h2 .hl{color:#5cf2a3}
+  .cta p{margin:18px auto 0;color:#e1f0ff;font-size:19px;max-width:640px}
+  .cta .btn{margin-top:34px;min-height:62px;padding:15px 48px;font-size:20px}
+
+  /* ===== الفوتر ===== */
+  footer{background:var(--teal);color:#cfe6ff;padding:64px 0 44px}
+  .footer-grid{display:grid;gap:38px}
+  footer .f-brand{display:flex;align-items:center;gap:12px;color:#fff}
+  footer .f-name{font-family:"Rubik",sans-serif;font-weight:900;font-size:28px;line-height:1.4}
+  footer p{margin:14px 0 0;font-size:16px;max-width:360px}
+  footer h3{margin:0 0 16px;font-size:19px;font-weight:900;color:#fff}
+  footer ul{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+  footer ul a{
+    color:#cfe6ff;text-decoration:none;font-weight:600;
+    padding:6px 0;display:inline-block;
+  }
+  footer ul a:hover{color:#5cf2a3}
+  .footer-bottom{
+    margin-top:44px;padding-top:24px;border-top:1px solid rgba(255,255,255,.14);
+    display:flex;flex-wrap:wrap;gap:10px 28px;justify-content:space-between;
+    font-size:15px;color:#9dbfdd;
+  }
+  .footer-bottom a{color:#5cf2a3;font-weight:700;text-underline-offset:3px}
+
+  /* زر التواصل العائم */
+  .float-contact{
+    position:fixed;z-index:55;
+    inset-inline-end:18px;
+    bottom:calc(18px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));
+    display:inline-flex;align-items:center;gap:10px;
+    background:#1faa55;color:#fff;text-decoration:none;
+    font-family:"Rubik",sans-serif;font-weight:900;font-size:17px;
+    min-height:58px;padding:13px 26px;border-radius:999px;
+    box-shadow:0 16px 36px rgba(20,120,60,.38);
+  }
+  .float-contact svg{width:26px;height:26px;flex:none}
+  .float-contact:hover{background:#178a44}
+
+  @media (min-width:760px){
+    section{padding:96px 0}
+    .news-card{grid-template-columns:.85fr 1.4fr}
+    .bento{grid-template-columns:repeat(6,1fr)}
+    .b1{grid-column:span 2}
+    .b2{grid-column:span 2}
+    .b3{grid-column:span 2}
+    .b4{grid-column:span 3}
+    .b5{grid-column:span 3}
+    .reviews{grid-template-columns:1fr 1fr}
+    .exam-rows{grid-template-columns:repeat(3,1fr)}
+    .exam-row{flex-direction:column;align-items:flex-start;gap:14px}
+    .options{grid-template-columns:1fr 1fr}
+    .parent{padding:64px 56px}
+    .footer-grid{grid-template-columns:1.4fr 1fr 1fr}
+  }
+  @media (max-width:860px){
+    .topbar{flex-wrap:wrap;border-radius:30px;padding:12px 14px;row-gap:10px}
+    .search{order:3;flex:1 1 100%;max-width:none;margin-inline-start:0}
+    .top-btns{margin-inline-start:auto}
+  }
+  @media (max-width:520px){
+    .brand-name small{display:none}
+    .brand-name{font-size:20px}
+    .brand-mark{width:42px;height:42px}
+    .topbar .btn{padding:9px 16px;font-size:14.5px;min-height:46px}
+    .top-btns{gap:7px}
+    .trust .t-big{font-size:20px}
+    .trust .t-small{font-size:13px}
+    .review-card{padding:20px;gap:16px}
+    .cover{width:88px}
+    .quiz-card{padding:28px 20px}
+    .exam-row{gap:13px;padding:17px}
+    .exam-row .when{min-width:88px}
+    .float-contact{font-size:15.5px;padding:12px 20px;min-height:54px}
+  }
+  @media (prefers-reduced-motion:reduce){
+    html{scroll-behavior:auto}
+    summary .plus{transition:none}
+    .slider{scroll-behavior:auto}
+  }
+
+  /* روح الموقع المرجعي: أزرق زاهي وكحلي وأخضر ونعناعي */
+  body{font-weight:400}
+  h1,h2,h3{letter-spacing:0}
+  .btn{border-radius:14px;font-weight:800}
+  .topbar{background:linear-gradient(90deg,#0b84ff,#35a7ff);box-shadow:0 16px 38px rgba(11,132,255,.35)}
+  .brand-mark{background:#3ee08f;color:#082a4d}
+  .hero{background:linear-gradient(180deg,#ffffff 0%,#eaf4ff 55%,#cfe8ff 100%);padding-top:56px}
+  h1{font-size:clamp(44px,10vw,92px);line-height:1.28;font-weight:900}
+  h1 .hl{color:#0b84ff}
+  .sec-head h2{font-size:clamp(36px,8vw,58px);line-height:1.3}
+  .sec-head h2 .hl{color:#0b84ff}
+  .hero-pill{border-color:#bfe0ff;color:#0756a8}
+  .hero-cta .btn,.cta .btn{border-radius:14px}
+  #news{padding-top:44px;padding-bottom:8px;background:#fff}
+  .news-side{background:linear-gradient(160deg,#0b84ff,#082a4d)}
+  .news-tag{background:#3ee08f;color:#082a4d}
+  .grades-sec{background:#0b84ff}
+  .grades-head h2{font-size:clamp(40px,8.5vw,68px)}
+  .filter-btn[aria-pressed="true"]{color:#082a4d}
+  .grade-badge{background:#e1f0ff;color:#0756a8}
+  .grade-card.sec .grade-badge{background:#e3f7ea;color:#1c7a37}
+  .grade-num{color:#0b84ff}
+  .grade-card.sec .grade-num{color:#2fa84f}
+  .b1{background:#0b84ff}
+  .b2{background:#bfe6ff}
+  .b3{background:#cff5d8}
+  .b4{background:#eaf4ff}
+  .b5{background:#dff7e8}
+  .count-panel{background:linear-gradient(160deg,#0b84ff,#082a4d)}
+  .count-num{color:#5cf2a3}
+  .chip[aria-pressed="true"]{background:#0b84ff;border-color:#0b84ff}
+  .parent{background:linear-gradient(160deg,#0b84ff,#082a4d)}
+  .cta{background:linear-gradient(160deg,#35a7ff,#0b84ff)}
+  footer{background:#082a4d}
+  .float-contact{background:#0b84ff;box-shadow:0 16px 36px rgba(11,132,255,.4);transition:opacity .25s ease,transform .25s ease}
+  .float-contact:hover{background:#0069d6}
+  .float-contact.float-hidden{opacity:0;pointer-events:none;transform:translateY(14px)}
+  footer{padding-bottom:110px}
+  @media (max-width:520px){
+    .float-contact{font-size:0;gap:0;padding:0;width:56px;height:56px;min-height:56px;justify-content:center;border-radius:50%;inset-inline-end:14px}
+    h1{font-size:clamp(40px,11.5vw,54px)}
+  }
+  @media (prefers-reduced-motion:reduce){.float-contact{transition:none}}
 </style>
 <script type="application/ld+json">
 {
@@ -92,388 +575,751 @@
 </script>
 </head>
 <body>
+
+<!-- الشريط العلوي الكبسولة -->
 <header class="topbar">
-  <div class="inner">
-    <a class="brand" href="index.html">
-      <div class="mark">الفهد</div>
-      <div class="brand-txt"><b>مستر حازم الفهد</b><span>منصة الفهد</span></div>
-    </a>
-    <nav><a href="index.html" class="active">الرئيسية</a><a href="notes.html">المذكرات والملفات</a><a href="apps.html">التطبيقات</a><a href="exams.html">مواعيد الامتحانات</a><a href="atlas.html">أطلس الخرائط</a><a href="news.html">الأخبار</a><a href="game.html">لعبة الذاكرة</a><a href="videos.html">الفيديوهات</a><a href="contact.html">تواصل</a></nav>
+  <a class="brand" href="#top" aria-label="منصة الفهد — مستر حازم الفهد">
+    <span class="brand-mark" aria-hidden="true">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+    </span>
+    <span class="brand-name">منصة الفهد<small>مستر حازم الفهد</small></span>
+  </a>
+
+  <div class="search">
+    <svg class="s-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+    <input id="site-search" type="search" placeholder="ابحث في الموقع" aria-label="ابحث في الموقع" autocomplete="off" />
+    <div class="search-results" id="search-results" role="listbox" aria-label="نتائج البحث"></div>
+  </div>
+
+  <div class="top-btns">
+    <a class="btn btn-dark" href="apps.html">دخول المنصة</a>
+    <a class="btn btn-orange" href="#grades">اختار صفك</a>
   </div>
 </header>
-<section class="hero">
-  <div class="hero-grid">
-    <div class="hero-copy">
-      <div class="eyebrow"><i></i>منصة الفهد<i></i></div>
-      <h1>مستر حازم الفهد</h1>
-      <div class="rule" style="margin-inline:0"></div>
-      <p class="tagline">دراسات اجتماعية إعدادي · تاريخ ثانوي
-      <em>المادة كلها بترتيب المنهج: شرح ومذكرات ومراجعات وخرائط، لحد ليلة الامتحان.</em></p>
-      <p class="bio">أنا مستر حازم الفهد، مدرس الدراسات الاجتماعية للمرحلة الإعدادية والتاريخ للمرحلة الثانوية.
-      هنا هتلاقي مذكراتك ومراجعاتك النهائية و«زتونة الفهد» وأطلس الخرائط ومواعيد الامتحانات بالتوقيتات،
-      كل صف في مكانه ومن غير ما تدور في جروبات.</p>
-      <div class="pills"><span class="pill">مذكرات ومراجعات PDF</span><span class="pill">أطلس خرائط تدريبي</span><span class="pill">مواعيد امتحانات بالتوقيتات</span></div>
-      <div class="cta">
-        <a class="btn primary" href="#grades">اختار صفك</a>
-        <a class="btn ghost" href="notes.html">حمّل المذكرات والملفات</a>
+
+<!-- أخبار منصة الفهد -->
+  <section id="news" aria-labelledby="news-h">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="news-h">أخبار <span class="hl">منصة الفهد</span></h2>
+        <p>آخر حاجة تهمك قبل الامتحان</p>
+      </div>
+
+      <article class="card news-card">
+        <div class="news-side">
+          <span class="news-tag">مهمة النهاردة</span>
+          <span class="news-date">الجمعة ١ يناير ٢٠٢٧</span>
+          <p>بداية السنة الجديدة… وبداية الشغل الجد قبل الامتحانات.</p>
+        </div>
+        <div class="news-body">
+          <h3>كل سنة وانتوا طيبين… بداية قوية للسنة الجديدة</h3>
+          <p>
+            مهمة النهاردة: افتح <strong>المراجعة النهائية لصفك</strong> من الموقع وراجعها كويس،
+            وبعدين حل الاختبار القصير اللي في آخرها من غير ما تبص على الإجابات،
+            وصحّح لنفسك بعد ما تخلص.
+          </p>
+          <p>ابعت لمستر حازم: الاسم، والصف، ودرجتك في الاختبار، وأرقام الأسئلة اللي غلطت فيها.</p>
+          <div class="news-next">الأحد ٣ يناير: بداية أسبوع المحاكاة بـ«زتونة الفهد» — استعد من دلوقتي.</div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+<!-- Hero -->
+<div class="hero" id="top">
+  <div class="wrap">
+    <span class="hero-pill">دراسات اجتماعية إعدادي · تاريخ ثانوي</span>
+    <h1>مذاكرة الدراسات والتاريخ<br>بقت أسهل مع <span class="hl">الفهد</span></h1>
+    <p class="hero-sub">
+      أنا <strong>مستر حازم الفهد</strong>، وبدرّس <strong>دراسات اجتماعية</strong> للإعدادي و<strong>تاريخ</strong> للثانوي فقط.
+      شرح ومذكرات ومراجعات وأسئلة… كل صفك في مكان واحد، وبتركيز كامل على مادتك.
+    </p>
+    <div class="hero-cta">
+      <a class="btn btn-orange" href="#grades">ابدأ رحلتك مع الفهد</a>
+    </div>
+  </div>
+
+  <figure class="hero-photo">
+    <div class="frame">
+      <img src="files/hazem-elfahd.jpg" alt="مستر حازم الفهد" width="1254" height="1254" />
+    </div>
+    <figcaption><strong>مستر حازم الفهد</strong> — دراسات اجتماعية للمرحلة الإعدادية، وتاريخ للمرحلة الثانوية</figcaption>
+  </figure>
+
+  <div class="wrap">
+    <div class="trust">
+      <div><span class="t-big">٦ صفوف</span><span class="t-small">من أولى إعدادي لثالثة ثانوي</span></div>
+      <div><span class="t-big">مادة بتركيز</span><span class="t-small">دراسات إعدادي وتاريخ ثانوي فقط</span></div>
+      <div><span class="t-big">مراجعة لكل صف</span><span class="t-small">مراجعة نهائية وزتونة الفهد</span></div>
+    </div>
+  </div>
+</div>
+
+<main>
+
+
+  <!-- الصفوف الستة: قسم ملون + سلايدر -->
+  <section id="grades" class="grades-sec" aria-labelledby="grades-h">
+    <div class="wrap">
+      <div class="grades-head">
+        <h2 id="grades-h">اختار صفك<br>وابدأ <span class="hl">على طول!</span></h2>
+        <p>ستة صفوف، ومادة واحدة بتتذاكر صح: دراسات اجتماعية في الإعدادي، وتاريخ في الثانوي. دوس على صفك وهيوديك لسؤال اليوم بتاعه.</p>
+      </div>
+
+      <div class="filter-row">
+        <span class="filter-label">مرحلتك:</span>
+        <button type="button" class="filter-btn" data-filter="all" aria-pressed="true">الكل</button>
+        <button type="button" class="filter-btn" data-filter="prep" aria-pressed="false">إعدادي</button>
+        <button type="button" class="filter-btn" data-filter="sec" aria-pressed="false">ثانوي</button>
+        <div class="slider-arrows">
+          <button type="button" class="arrow-btn" id="slider-prev" aria-label="الصفوف اللي قبلها">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m9 5 7 7-7 7"/></svg>
+          </button>
+          <button type="button" class="arrow-btn" id="slider-next" aria-label="الصفوف اللي بعدها">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m15 5-7 7 7 7"/></svg>
+          </button>
+        </div>
+      </div>
+
+      <div class="slider" id="grades-slider">
+        <button type="button" class="grade-card" data-stage="prep" data-grade="0" aria-label="أولى إعدادي — دراسات اجتماعية، جرّب سؤال اليوم">
+          <span class="grade-badge">إعدادي · دراسات اجتماعية</span>
+          <span class="grade-num" aria-hidden="true">١</span>
+          <span class="grade-name">أولى إعدادي</span>
+          <span class="grade-sub">بداية قوية في الدراسات الاجتماعية</span>
+          <span class="grade-go">جرّب سؤال اليوم لصفك
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5"/><path d="m11 6-6 6 6 6"/></svg>
+          </span>
+        </button>
+
+        <button type="button" class="grade-card" data-stage="prep" data-grade="1" aria-label="ثانية إعدادي — دراسات اجتماعية، جرّب سؤال اليوم">
+          <span class="grade-badge">إعدادي · دراسات اجتماعية</span>
+          <span class="grade-num" aria-hidden="true">٢</span>
+          <span class="grade-name">ثانية إعدادي</span>
+          <span class="grade-sub">خرائط وتاريخ وجغرافيا بتركيز</span>
+          <span class="grade-go">جرّب سؤال اليوم لصفك
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5"/><path d="m11 6-6 6 6 6"/></svg>
+          </span>
+        </button>
+
+        <button type="button" class="grade-card" data-stage="prep" data-grade="2" aria-label="ثالثة إعدادي — دراسات اجتماعية، جرّب سؤال اليوم">
+          <span class="grade-badge">إعدادي · الشهادة الإعدادية</span>
+          <span class="grade-num" aria-hidden="true">٣</span>
+          <span class="grade-name">ثالثة إعدادي</span>
+          <span class="grade-sub">سنة الشهادة… والامتحان قرب</span>
+          <span class="grade-go">جرّب سؤال اليوم لصفك
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5"/><path d="m11 6-6 6 6 6"/></svg>
+          </span>
+        </button>
+
+        <button type="button" class="grade-card sec" data-stage="sec" data-grade="3" aria-label="أولى ثانوي — تاريخ، جرّب سؤال اليوم">
+          <span class="grade-badge">ثانوي · تاريخ</span>
+          <span class="grade-num" aria-hidden="true">١</span>
+          <span class="grade-name">أولى ثانوي</span>
+          <span class="grade-sub">حضارة مصر والعالم القديم</span>
+          <span class="grade-go">جرّب سؤال اليوم لصفك
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5"/><path d="m11 6-6 6 6 6"/></svg>
+          </span>
+        </button>
+
+        <button type="button" class="grade-card sec" data-stage="sec" data-grade="4" aria-label="ثانية ثانوي — تاريخ، جرّب سؤال اليوم">
+          <span class="grade-badge">ثانوي · تاريخ</span>
+          <span class="grade-num" aria-hidden="true">٢</span>
+          <span class="grade-name">ثانية ثانوي</span>
+          <span class="grade-sub">مصر والعالم في العصور الوسطى والحديثة</span>
+          <span class="grade-go">جرّب سؤال اليوم لصفك
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5"/><path d="m11 6-6 6 6 6"/></svg>
+          </span>
+        </button>
+
+        <button type="button" class="grade-card sec" data-stage="sec" data-grade="5" aria-label="ثالثة ثانوي — تاريخ، جرّب سؤال اليوم">
+          <span class="grade-badge">ثانوي · الثانوية العامة</span>
+          <span class="grade-num" aria-hidden="true">٣</span>
+          <span class="grade-name">ثالثة ثانوي</span>
+          <span class="grade-sub">تاريخ مصر الحديث والمعاصر</span>
+          <span class="grade-go">جرّب سؤال اليوم لصفك
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5"/><path d="m11 6-6 6 6 6"/></svg>
+          </span>
+        </button>
+      </div>
+      <p class="grades-note">اسحب البطاقات أو استخدم الأسهم، وفلتر بمرحلتك إعدادي أو ثانوي.</p>
+    </div>
+  </section>
+
+  <!-- إزاي هتذاكر مع الفهد؟ -->
+  <section id="how" aria-labelledby="how-h">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="how-h">إزاي هتذاكر مع <span class="hl">الفهد؟</span></h2>
+        <p>خمس خطوات بسيطة… من أول اختيار صفك لحد يوم الامتحان</p>
+      </div>
+
+      <div class="bento">
+        <article class="bento-card b1">
+          <span class="bento-num" aria-hidden="true">١</span>
+          <span class="bento-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M22 9 12 4 2 9l10 5 10-5z"/><path d="M6 11.5V16c0 1.7 2.7 3 6 3s6-1.3 6-3v-4.5"/></svg>
+          </span>
+          <h3>اختار صفك</h3>
+          <p>أول حاجة بتختار صفك من الصفوف الستة، فتلاقي مادتك بس: دراسات اجتماعية لو إعدادي، وتاريخ لو ثانوي، من غير لخبطة.</p>
+        </article>
+
+        <article class="bento-card b2">
+          <span class="bento-num" aria-hidden="true">٢</span>
+          <span class="bento-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/><path d="M9 7h7M9 11h5"/></svg>
+          </span>
+          <h3>اشرح وذاكر من المذكرات</h3>
+          <p>شرح ومذكرات منظمة، و«مفكرة الفهد» فيها التعريفات والمصطلحات المهمة متجمعة ترجع لها بسرعة.</p>
+        </article>
+
+        <article class="bento-card b3">
+          <span class="bento-num" aria-hidden="true">٣</span>
+          <span class="bento-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M9 4 3 6v14l6-2 6 2 6-2V4l-6 2-6-2z"/><path d="M9 4v14M15 6v14"/></svg>
+          </span>
+          <h3>اتدرب على الخرائط</h3>
+          <p>«أطلس الفهد للخرائط» بيمرّنك على سؤال الخريطة خطوة بخطوة، وهو من أضمن أسئلة الامتحان لو اتدربت عليه.</p>
+        </article>
+
+        <article class="bento-card b4">
+          <span class="bento-num" aria-hidden="true">٤</span>
+          <span class="bento-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="m9 13 2 2 4-4"/></svg>
+          </span>
+          <h3>اختبر نفسك كل يوم</h3>
+          <p>سؤال اليوم لصفك وامتحانات بوقت، عشان تعرف مستواك أول بأول قبل ما الامتحان يفاجئك.</p>
+        </article>
+
+        <article class="bento-card b5">
+          <span class="bento-num" aria-hidden="true">٥</span>
+          <span class="bento-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/><path d="m9 12 2 2 4-4"/></svg>
+          </span>
+          <h3>صلّح غلطاتك وراجع في الآخر</h3>
+          <p>«بنك غلطاتك» بيجمع غلطاتك ويرجعك لها لحد ما تثبت، وقبل الامتحان المراجعة النهائية و«زتونة الفهد» بيقفلوا المادة.</p>
+        </article>
       </div>
     </div>
-    <figure class="hero-photo">
-      <img src="files/hazem-elfahd.jpg" alt="مستر حازم الفهد — منصة الفهد">
-      <figcaption><b>مستر حازم الفهد</b><span>منصة الفهد · دراسات اجتماعية إعدادي · تاريخ ثانوي</span></figcaption>
-    </figure>
-  </div>
-</section>
-
-  <section class="wrap updates" id="updates">
-    <div class="sec-head"><div><h2>آخر التحديثات</h2>
-    <p>أحدث اللي اتغير على المنصة — بيتجمّع لوحده من أخبار الموقع وصفحاته، مش مكتوب بإيد.</p></div>
-    <a class="more" href="news.html">كل الأخبار ←</a></div>
-    <ul class="upd-list" id="updList"><li class="upd-item upd-wait">بيتجمّع…</li></ul>
   </section>
 
-  <section class="wrap news" id="news">
-    <div class="sec-head"><div><h2>أخبار منصة الفهد</h2>
-    <p>آخر ما وصل على الموقع الرسمي — كل حاجة في مكانها ومن غير لف.</p></div></div>
-    <div class="news-grid">
-      <article class="news-card featured"><span class="news-tag">مهمة اليوم</span><h3>الخميس ٣١ ديسمبر: التواريخ الذهبية وتصحيح الغلطات</h3><p>النهاردة راجع التواريخ الذهبية بأسئلتها، وبعدين ارجع لغلطات الأسبوع في «بنك غلطاتك» وصلّحها. فاضل ١٧ يوم على امتحان الدراسات الاجتماعية لتالتة إعدادي يوم الأحد ١٧ يناير ٢٠٢٧، وسؤال اليوم مستنيك فوق.</p><a class="go" href="#question-of-day">جاوب سؤال اليوم ←</a></article>
-      <article class="news-card"><span class="news-tag">خرائط</span><h3>أطلس الفهد للخرائط</h3><p>خرائط تدريبية مرقمة لكل صف، تحل بنفسك الأول وبعدين تفتح مفتاح الإجابة وتراجع أهمية كل مكان.</p><a class="go" href="atlas.html">افتح الأطلس ←</a></article>
-      <article class="news-card"><span class="news-tag">تحميل</span><h3>المراجعات النهائية و«زتونة الفهد»</h3><p>المراجعة النهائية و«زتونة الفهد» جاهزين للتحميل لكل صف من صفحة المذكرات والملفات.</p><a class="go" href="notes.html">حمّل ملفات صفك ←</a></article>
-      <article class="news-card"><span class="news-tag">جديد</span><h3>لعبة الذاكرة</h3><p>لعبة تشغيل مخ وتقوية ذاكرة بمستويات متدرجة ووقت لعب يومي محدود، بعيد عن المنهج.</p><a class="go" href="game.html">العب دلوقتي ←</a></article>
-      <article class="news-card"><span class="news-tag">مواعيد</span><h3>جداول الامتحانات بالتوقيتات</h3><p>كل مادة بيومها وتوقيتها من الساعة كذا إلى الساعة كذا، ومادة المستر مميزة في الجدول.</p><a class="go" href="exams.html">شوف الجداول ←</a></article>
-    </div>
-  </section>
-
-  <section class="wrap" id="edu-news">
-    <div class="sec-head"><div><h2>آخر الأخبار والقرارات</h2>
-    <p>أحدث اللي نزل من وزارة التربية والتعليم والأزهر الشريف — بنحدثها أول بأول.</p></div>
-    <a class="more" href="news.html">كل الأخبار ←</a></div>
-    <div class="news-strip">
-      <a class="news-mini" href="news.html">
-        <span class="nm-date">٣١ ديسمبر ٢٠٢٦ · الأزهر الشريف</span>
-        <b>حصاد قطاع المعاهد الأزهرية ٢٠٢٦: تعديلات قانون المعلمين و٥٦ معهدًا جديدًا</b>
-        <span class="nm-txt">تعديلات القانون ١٠٣ لدعم استقرار المعلمين أخدت الموافقة النهائية، واتفتح ٥٦ معهدًا، و٣٦٢ معهدًا أخدوا الاعتماد.</span>
-      </a>
-      <a class="news-mini" href="news.html">
-        <span class="nm-date">٣٠ ديسمبر ٢٠٢٦ · الأزهر الشريف</span>
-        <b>حصاد التعليم الأزهري ٢٠٢٦: اعتماد ٩٨٪ من المعاهد وافتتاح ٥٦ معهدًا</b>
-        <span class="nm-txt">٩٨٪ من المعاهد اللي تقدمت للجودة أخدت الاعتماد، واتفتح ٥٦ معهدًا، والتجربة اليابانية اتطبقت في ٤ معاهد.</span>
-      </a>
-      <a class="news-mini" href="news.html">
-        <span class="nm-date">٢٨ ديسمبر ٢٠٢٦ · الأزهر الشريف</span>
-        <b>انطلاق الاختبارات الشفهية لمسابقة الإيفاد ٢٠٢٧/٢٠٢٨</b>
-        <span class="nm-txt">وكيل الأزهر تفقد لجان الاختبارات الشفهية للمتقدمين للمسابقة العامة للإيفاد بقاعة مؤتمرات الأزهر بمدينة نصر.</span>
-      </a>
-    </div>
-  </section>
-
-<section class="wrap ad-video" id="ad-video">
-  <div class="sec-head"><div><h2>شوف منصة الفهد في ثواني</h2>
-  <p>إعلان صغير عن المنصة وكل اللي فيها — دوس تشغيل واسمع.</p></div></div>
-  <div class="ad-video-frame">
-    <video controls preload="none" playsinline poster="files/fahd-notes-jingle-preview.png">
-      <source src="files/fahd-notes-jingle-ad.mp4" type="video/mp4">
-      متصفحك لا يدعم تشغيل الفيديو.
-    </video>
-  </div>
-</section>
-<main class="container">
-  <section class="wrap countdown" id="countdown">
-    <div class="sec-head"><div><h2>باقي كام يوم على امتحان مادتك؟</h2>
-    <p>عداد تنازلي ليوم امتحان الدراسات الاجتماعية والتاريخ لكل صف — بيتحسب لوحده من تاريخ النهاردة.</p></div></div>
-    <div class="cd-grid">
-      <article class="cd-card sec"><h3>الصف الأول الثانوي</h3><div class="cd-subject">تاريخ</div><div class="cd-days" data-exam="2027-01-09">…</div><div class="cd-when">السبت ٩ يناير ٢٠٢٧</div></article>
-      <article class="cd-card sec"><h3>الصف الثاني الثانوي</h3><div class="cd-subject">تاريخ</div><div class="cd-days" data-exam="2027-01-12">…</div><div class="cd-when">الثلاثاء ١٢ يناير ٢٠٢٧</div></article>
-      <article class="cd-card"><h3>الصف الأول الإعدادي</h3><div class="cd-subject">دراسات اجتماعية</div><div class="cd-days" data-exam="2027-01-13">…</div><div class="cd-when">الأربعاء ١٣ يناير ٢٠٢٧</div></article>
-      <article class="cd-card"><h3>الصف الثاني الإعدادي</h3><div class="cd-subject">دراسات اجتماعية</div><div class="cd-days" data-exam="2027-01-13">…</div><div class="cd-when">الأربعاء ١٣ يناير ٢٠٢٧</div></article>
-      <article class="cd-card"><h3>الصف الثالث الإعدادي</h3><div class="cd-subject">دراسات اجتماعية — الشهادة</div><div class="cd-days" data-exam="2027-01-17">…</div><div class="cd-when">الأحد ١٧ يناير ٢٠٢٧ · ٩–١١ صباحًا</div></article>
-    </div>
-    <p class="cd-note">تنبيه: أيام صفوف النقل (إعدادي ١ و٢ وثانوي ١ و٢) حسب جدول <b>محافظة الشرقية</b>، فاتأكد إنها أيام محافظتك. أما الشهادة الإعدادية فجدولها موحد على مستوى الجمهورية. الجداول كاملة بالتوقيتات في <a href="exams.html">صفحة مواعيد الامتحانات</a>.</p>
-  </section>
-
-  <section class="wrap qday" id="question-of-day">
-    <div class="sec-head"><div><h2>سؤال اليوم</h2>
-    <p>سؤال واحد من منهجك بيتغير كل يوم — اختار صفك وجاوب وشوف النتيجة على طول.</p></div></div>
-    <div class="qday-box">
-      <div class="qday-grades" id="qdayGrades"></div>
-      <div class="qday-q" id="qdayQuestion"></div>
-      <div class="qday-opts" id="qdayOptions"></div>
-      <p class="qday-result" id="qdayResult" aria-live="polite"></p>
-    </div>
-  </section>
-
-  <section class="wrap" id="grades">
-    <div class="sec-head"><div><h2>اختار صفك ومادتك</h2>
-    <p>ستة صفوف، مادتان: دراسات اجتماعية للإعدادي وتاريخ للثانوي — وكل بطاقة توصلك لملفات صفك ومواعيده وخريطته.</p></div></div>
-    <div class="grade-grid">
-<article class="grade-card">
-        <div class="stage">المرحلة الإعدادية</div><h3>الصف الأول الإعدادي</h3>
-        <p><b>دراسات اجتماعية</b> — مذكرة ومراجعة نهائية وزتونة الفهد، وخريطة أفريقيا ومصر في الأطلس.</p>
-        <div class="grade-links"><a href="notes.html#prep1">المذكرات والمراجعات</a><a href="exams.html">مواعيد الامتحان</a><a href="atlas.html#prep1">خريطة الصف</a></div>
-      </article>
-<article class="grade-card">
-        <div class="stage">المرحلة الإعدادية</div><h3>الصف الثاني الإعدادي</h3>
-        <p><b>دراسات اجتماعية</b> — مذكرة ومراجعة نهائية وزتونة الفهد، وخريطة حضارات الشرق والغرب القديم.</p>
-        <div class="grade-links"><a href="notes.html#prep2">المذكرات والمراجعات</a><a href="exams.html">مواعيد الامتحان</a><a href="atlas.html#prep2">خريطة الصف</a></div>
-      </article>
-<article class="grade-card">
-        <div class="stage">المرحلة الإعدادية</div><h3>الصف الثالث الإعدادي</h3>
-        <p><b>دراسات اجتماعية — الشهادة الإعدادية</b> — مراجعة نهائية وزتونة وخطة مذاكرة، وثلاث خرائط تدريبية، وجدول الشهادة بالتوقيتات.</p>
-        <div class="grade-links"><a href="notes.html#prep3">المذكرات والمراجعات</a><a href="exams.html">مواعيد الامتحان</a><a href="atlas.html#prep3">خريطة الصف</a></div>
-      </article>
-<article class="grade-card sec">
-        <div class="stage">المرحلة الثانوية</div><h3>الصف الأول الثانوي</h3>
-        <p><b>تاريخ</b> — مذكرة ومراجعة نهائية وزتونة الفهد، وخريطة مصر الفرعونية في الأطلس.</p>
-        <div class="grade-links"><a href="notes.html#sec1">المذكرات والمراجعات</a><a href="exams.html">مواعيد الامتحان</a><a href="atlas.html#sec1">خريطة الصف</a></div>
-      </article>
-<article class="grade-card sec">
-        <div class="stage">المرحلة الثانوية</div><h3>الصف الثاني الثانوي</h3>
-        <p><b>تاريخ</b> — مذكرة ومراجعة نهائية وزتونة الفهد، وخريطة مصر والشام والمغرب العربي.</p>
-        <div class="grade-links"><a href="notes.html#sec2">المذكرات والمراجعات</a><a href="exams.html">مواعيد الامتحان</a><a href="atlas.html#sec2">خريطة الصف</a></div>
-      </article>
-<article class="grade-card sec">
-        <div class="stage">المرحلة الثانوية</div><h3>الصف الثالث الثانوي</h3>
-        <p><b>تاريخ — الثانوية العامة</b> — مذكرة ومراجعة نهائية شاملة لكل الفصول وزتونة الفهد، استعدادًا لامتحان يونيو.</p>
-        <div class="grade-links"><a href="notes.html#sec3">المذكرات والمراجعات</a><a href="exams.html">مواعيد الامتحان</a></div>
-      </article>
-    </div>
-  </section>
-
-  <section class="why">
-    <div class="sec-head"><div><h2>ليه منصة الفهد؟</h2>
-    <p>أدوات معمولة عشان الطالب يعرف هو واقف فين، مش بس يقرأ ويمشي.</p></div></div>
-    <div class="cards">
-      <div class="card"><h3>مفكرة الفهد</h3><p>التعريفات والتواريخ والأرقام المهمة متجمعة في مكان واحد للمراجعة السريعة قبل الامتحان.</p></div>
-      <div class="card"><h3>بنك غلطاتك</h3><p>كل سؤال تغلط فيه بيتجمع عندك عشان ترجع له وتصلحه، فالغلطة ما تتكررش في الامتحان.</p></div>
-      <div class="card"><h3>أطلس الخرائط</h3><p>خرائط تدريبية مرقمة لكل صف، ومفتاح الإجابة يفتح بعد المحاولة، مع أهمية كل مكان وإزاي بييجي في الامتحان.</p><a class="go" href="atlas.html">افتح الأطلس ←</a></div>
-      <div class="card"><h3>مراجعات نهائية وزتونة الفهد</h3><p>مراجعة نهائية لكل صف، و«زتونة الفهد» فيها امتحان محاكاة بإجابات مفسرة وورقة ليلة الامتحان وبطاقات سريعة.</p><a class="go" href="notes.html">شوف الملفات ←</a></div>
-      <div class="card"><h3>مواعيد بالتوقيتات</h3><p>جداول الامتحانات لكل المواد، كل مادة من الساعة كذا للساعة كذا، ومادتك مميزة في الجدول.</p><a class="go" href="exams.html">شوف الجداول ←</a></div>
-      <div class="card"><h3>دخول بكود من المدرس</h3><p>المنصة بتشتغل بكود دخول بيبعته مستر حازم لطلابه لمدة محددة، وبعدها بتقفل لوحدها.</p><a class="go" href="apps.html">عن التطبيقات ←</a></div>
-    </div>
-  </section>
-
-  <section class="wrap">
-    <div class="exams">
-      <div class="sec-head"><div><h2>مواعيد امتحانات نصف العام</h2>
-      <p class="sub">الترم الأول ٢٠٢٦/٢٠٢٧ — جداول كل صف بالمواد والتوقيتات.</p></div>
-      <span class="stamp">آخر تحديث: ٢٨ ديسمبر ٢٠٢٦</span></div>
-      <div class="tracks">
-        <a class="track" href="exams.html"><span><span class="t-name">الأول والثاني الإعدادي</span><br><span class="t-meta">مواد غير مضافة ٣–٥ يناير · المواد الأساسية ٩–١٣ يناير ٢٠٢٧ · الدراسات الأربعاء ١٣ يناير</span></span><span class="chip">٩–١٣ يناير</span></a>
-        <a class="track" href="exams.html"><span><span class="t-name">الثالث الإعدادي (الشهادة)</span><br><span class="t-meta">الخميس ١٤ → الخميس ٢١ يناير ٢٠٢٧ · الدراسات الأحد ١٧ يناير ٩–١١ صباحًا</span></span><span class="chip">١٤–٢١ يناير</span></a>
-        <a class="track" href="exams.html"><span><span class="t-name">الأول والثاني الثانوي</span><br><span class="t-meta">مواد غير مضافة من ٢٩ ديسمبر · المواد الأساسية ٩–١٣ يناير ٢٠٢٧</span></span><span class="chip">حتى ١٣ يناير</span></a>
-        <a class="track" href="exams.html"><span><span class="t-name">الثالث الثانوي</span><br><span class="t-meta">مفيش امتحان نصف عام — الدور الأول في يونيو ٢٠٢٧</span></span><span class="chip">يونيو ٢٠٢٧</span></a>
+  <!-- المراجعات وزتونة الفهد -->
+  <section id="reviews" class="reviews-sec" aria-labelledby="reviews-h">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="reviews-h">المراجعات النهائية <span class="hl">وزتونة الفهد</span></h2>
+        <p>مراجعة أخيرة مركزة لكل صف، و«زتونة الفهد» بمحاكاة امتحان وورقة ليلة الامتحان — جاهزين على الموقع الرسمي</p>
       </div>
-      <p style="margin-top:20px"><a class="btn primary" href="exams.html">شوف الجداول كاملة بالتوقيتات ←</a></p>
+
+      <div class="reviews">
+        <article class="review-card">
+          <div class="cover" aria-hidden="true">
+            <span class="c-brand">منصة الفهد</span>
+            <span class="c-title">المراجعة النهائية</span>
+            <span class="c-grade">أولى إعدادي</span>
+          </div>
+          <div class="review-body">
+            <span class="review-badge">أولى إعدادي · دراسات</span>
+            <h3>مراجعة أولى إعدادي + زتونة الفهد</h3>
+            <p>المراجعة النهائية و«زتونة الفهد» للصف الأول الإعدادي.</p>
+            <a class="btn btn-orange" href="notes.html#prep1">حمّل المراجعة وزتونة الفهد</a>
+          </div>
+        </article>
+
+        <article class="review-card">
+          <div class="cover" aria-hidden="true">
+            <span class="c-brand">منصة الفهد</span>
+            <span class="c-title">المراجعة النهائية</span>
+            <span class="c-grade">ثانية إعدادي</span>
+          </div>
+          <div class="review-body">
+            <span class="review-badge">ثانية إعدادي · دراسات</span>
+            <h3>مراجعة ثانية إعدادي + زتونة الفهد</h3>
+            <p>المراجعة النهائية و«زتونة الفهد» للصف الثاني الإعدادي.</p>
+            <a class="btn btn-orange" href="notes.html#prep2">حمّل المراجعة وزتونة الفهد</a>
+          </div>
+        </article>
+
+        <article class="review-card">
+          <div class="cover" aria-hidden="true">
+            <span class="c-brand">منصة الفهد</span>
+            <span class="c-title">المراجعة النهائية</span>
+            <span class="c-grade">ثالثة إعدادي</span>
+          </div>
+          <div class="review-body">
+            <span class="review-badge">ثالثة إعدادي · الشهادة</span>
+            <h3>مراجعة ثالثة إعدادي + زتونة الفهد</h3>
+            <p>مراجعة الشهادة الإعدادية و«زتونة الفهد» بمحاكاة الامتحان.</p>
+            <a class="btn btn-orange" href="notes.html#prep3">حمّل المراجعة وزتونة الفهد</a>
+          </div>
+        </article>
+
+        <article class="review-card">
+          <div class="cover sec" aria-hidden="true">
+            <span class="c-brand">منصة الفهد</span>
+            <span class="c-title">المراجعة النهائية</span>
+            <span class="c-grade">أولى ثانوي</span>
+          </div>
+          <div class="review-body">
+            <span class="review-badge sec">أولى ثانوي · تاريخ</span>
+            <h3>مراجعة أولى ثانوي + زتونة الفهد</h3>
+            <p>المراجعة النهائية و«زتونة الفهد» في التاريخ للصف الأول الثانوي.</p>
+            <a class="btn btn-orange" href="notes.html#sec1">حمّل المراجعة وزتونة الفهد</a>
+          </div>
+        </article>
+
+        <article class="review-card">
+          <div class="cover sec" aria-hidden="true">
+            <span class="c-brand">منصة الفهد</span>
+            <span class="c-title">المراجعة النهائية</span>
+            <span class="c-grade">ثانية ثانوي</span>
+          </div>
+          <div class="review-body">
+            <span class="review-badge sec">ثانية ثانوي · تاريخ</span>
+            <h3>مراجعة ثانية ثانوي + زتونة الفهد</h3>
+            <p>المراجعة النهائية و«زتونة الفهد» في التاريخ للصف الثاني الثانوي.</p>
+            <a class="btn btn-orange" href="notes.html#sec2">حمّل المراجعة وزتونة الفهد</a>
+          </div>
+        </article>
+
+        <article class="review-card">
+          <div class="cover sec" aria-hidden="true">
+            <span class="c-brand">منصة الفهد</span>
+            <span class="c-title">المراجعة النهائية</span>
+            <span class="c-grade">ثالثة ثانوي</span>
+          </div>
+          <div class="review-body">
+            <span class="review-badge sec">ثالثة ثانوي · الثانوية العامة</span>
+            <h3>مراجعة ثالثة ثانوي + زتونة الفهد</h3>
+            <p>مراجعة الثانوية العامة و«زتونة الفهد» بمحاكاة الامتحان.</p>
+            <a class="btn btn-orange" href="notes.html#sec3">حمّل المراجعة وزتونة الفهد</a>
+          </div>
+        </article>
+      </div>
+      <p class="note">دوس على صفك وهيوديك على طول لمراجعته و«زتونة الفهد».</p>
     </div>
   </section>
 
-  <section class="parent">
-    <div class="sec-head"><div><h2>رسالة لولي الأمر</h2></div></div>
-    <p style="line-height:2;color:#3d5a61">هدفنا إن ابنك أو بنتك يدخلوا الامتحان وهم عارفين المادة كلها بترتيبها،
-    ومتدربين على الخرائط والأسئلة بنمط الامتحان، ومعاهم مراجعة نهائية وورقة ليلة الامتحان.
-    المذكرات والمراجعات وجداول المواعيد موجودة هنا على الموقع للتحميل المباشر،
-    وأي استفسار عن المذكرات أو المواعيد أو كود دخول المنصة، التواصل من صفحة «تواصل».</p>
-    <p style="margin-top:16px"><a class="btn teal" href="contact.html">صفحة التواصل</a></p>
+  <!-- العد التنازلي وسؤال اليوم -->
+  <section id="countdown" aria-labelledby="count-h">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="count-h">العد التنازلي <span class="hl">للامتحانات</span></h2>
+        <p>الوقت بيعدّي… واللي بيبدأ بدري بيدخل الامتحان مطمّن</p>
+      </div>
+
+      <div class="count-panel">
+        <p class="count-title">باقي على امتحان الدراسات للشهادة الإعدادية</p>
+        <div class="count-grid" role="timer" aria-label="الوقت المتبقي على امتحان الدراسات الاجتماعية للشهادة الإعدادية">
+          <div class="count-box"><span class="count-num" id="cd-days">–</span><span class="count-label">يوم</span></div>
+          <div class="count-box"><span class="count-num" id="cd-hours">–</span><span class="count-label">ساعة</span></div>
+          <div class="count-box"><span class="count-num" id="cd-mins">–</span><span class="count-label">دقيقة</span></div>
+          <div class="count-box"><span class="count-num" id="cd-secs">–</span><span class="count-label">ثانية</span></div>
+        </div>
+      </div>
+
+      <div class="exam-rows">
+        <div class="exam-row">
+          <span class="when">٩ – ١٤<br>يناير</span>
+          <div>
+            <h3>امتحانات صفوف النقل</h3>
+            <p>يوم كل مادة حسب جدول مديريتك التعليمية.</p>
+          </div>
+        </div>
+        <div class="exam-row">
+          <span class="when">١٤ – ٢١<br>يناير</span>
+          <div>
+            <h3>امتحانات الشهادة الإعدادية</h3>
+            <p>جدول موحّد على مستوى الجمهورية.</p>
+          </div>
+        </div>
+        <div class="exam-row">
+          <span class="when">الأحد<br>١٧ يناير</span>
+          <div>
+            <h3>دراسات ثالثة إعدادي</h3>
+            <p>من ٩ إلى ١١ صباحًا. يومنا الكبير يا أبطال.</p>
+          </div>
+        </div>
+      </div>
+      <p class="note">راجع دايمًا جدول مديريتك الرسمي، لأن أيام مواد صفوف النقل بتختلف من مديرية لمديرية.</p>
+
+      <div class="quiz-wrap" id="quiz">
+        <div class="sec-head">
+          <h2>سؤال <span class="hl">اليوم</span></h2>
+          <p>اختار صفك وجرّب نفسك في سؤال سريع</p>
+        </div>
+
+        <div class="chips" id="quiz-chips" role="group" aria-label="اختيار الصف لسؤال اليوم"></div>
+
+        <div class="card quiz-card">
+          <div class="quiz-grade" id="quiz-grade"></div>
+          <p class="quiz-q" id="quiz-q"></p>
+          <div class="options" id="quiz-options"></div>
+          <div class="quiz-feedback" id="quiz-feedback" aria-live="polite"></div>
+        </div>
+      </div>
+    </div>
   </section>
 
-  <section class="wrap faq">
-    <div class="sec-head"><div><h2>أسئلة بتتكرر</h2></div></div>
-    <details><summary>أحمّل المذكرات والمراجعات منين؟</summary>
-    <p>من صفحة «المذكرات والملفات»: اختار صفك وهتلاقي المراجعة النهائية و«زتونة الفهد» والمذكرة، التحميل مباشر من غير تسجيل.</p></details>
-    <details><summary>كود دخول المنصة بييجي منين وبيشتغل قد إيه؟</summary>
-    <p>الكود بيبعته مستر حازم لطلابه، وبيشتغل لمدة محددة (يوم أو أسبوع أو شهر حسب الكود)، ولما المدة تخلص المنصة بتقفل وبتطلب كود جديد من مستر حازم.</p></details>
-    <details><summary>أذاكر الخرائط إزاي؟</summary>
-    <p>من «أطلس الخرائط»: حل الخريطة المرقمة بتاعة صفك الأول، وبعدين افتح مفتاح الإجابة وراجع جدول الأماكن وأهميتها وإزاي بتيجي في الامتحان.</p></details>
-    <details><summary>مواعيد الامتحانات دي أكيدة؟</summary>
-    <p>جدول الشهادة الإعدادية موحد على مستوى الجمهورية. جداول صفوف النقل حسب مديرية التربية والتعليم بمحافظتك، فاتأكد إن الجدول اللي بتقراه بتاع محافظتك، والإعلانات الرسمية هي المرجع الأخير.</p></details>
-    <details><summary>أنا في ثالثة ثانوي، أبدأ منين؟</summary>
-    <p>من بطاقة الصف الثالث الثانوي فوق: المراجعة النهائية شاملة كل الفصول، و«زتونة الفهد» فيها امتحان محاكاة وورقة ليلة امتحان يونيو.</p></details>
+  <!-- رسالة لولي الأمر -->
+  <section aria-labelledby="parent-h" style="padding-top:0">
+    <div class="wrap">
+      <div class="parent">
+        <h2 id="parent-h">رسالة <span class="hl">لولي الأمر</span></h2>
+        <p>
+          أهلًا بحضرتك. هنا ابنك أو بنتك بيدرس مادة واحدة بس بتركيز كامل:
+          دراسات اجتماعية في الإعدادي، وتاريخ في الثانوي — شرح ومذكرات ومراجعات وأسئلة ومتابعة للغلطات.
+        </p>
+        <p>
+          إحنا ما بنوعدش بدرجة، لأن الدرجة بتاعة الطالب ومجهوده. اللي بنعمله إن الشغل يكون منظم وواضح،
+          والطالب عارف هو واقف فين وبيغلط في إيه، وده اللي بيفرق فعلًا يوم الامتحان.
+        </p>
+      </div>
+    </div>
   </section>
 
-  <section class="final-cta">
-    <h2>ابدأ من صفك دلوقتي</h2>
-    <p>حمّل مراجعتك النهائية، اتدرب على خريطة صفك، واعرف معاد مادتك بالتوقيت — كل ده في مكان واحد.</p>
-    <div class="cta">
-      <a class="btn primary" href="#grades">اختار صفك</a>
-      <a class="btn ghost" href="atlas.html">أطلس الخرائط</a>
-      <a class="btn ghost" href="exams.html">مواعيد الامتحانات</a>
+  <!-- أسئلة بتتكرر -->
+  <section id="faq" aria-labelledby="faq-h" style="padding-top:0">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="faq-h">أسئلة <span class="hl">بتتكرر</span></h2>
+        <p>إجابات سريعة على اللي بيتسأل دايمًا</p>
+      </div>
+
+      <div class="faq">
+        <details>
+          <summary>مستر حازم بيدرّس مواد إيه؟<span class="plus" aria-hidden="true">+</span></summary>
+          <div class="a"><p>دراسات اجتماعية للمرحلة الإعدادية (أولى وثانية وثالثة)، وتاريخ للمرحلة الثانوية (أولى وثانية وثالثة) فقط.</p></div>
+        </details>
+        <details>
+          <summary>أبدأ منين لو أنا جديد؟<span class="plus" aria-hidden="true">+</span></summary>
+          <div class="a"><p>اختار صفك من فوق، وابدأ بالمراجعة النهائية لصفك، وبعدين جرّب سؤال اليوم. ولو قرب الامتحان، ركّز على «زتونة الفهد» وغلطاتك القديمة.</p></div>
+        </details>
+        <details>
+          <summary>المراجعات النهائية ألاقيها فين؟<span class="plus" aria-hidden="true">+</span></summary>
+          <div class="a"><p>على الموقع الرسمي الحالي، مراجعة نهائية و«زتونة الفهد» لكل صف من الصفوف الستة، جاهزين للتحميل.</p></div>
+        </details>
+        <details>
+          <summary>ده الموقع الرسمي لمستر حازم الفهد؟<span class="plus" aria-hidden="true">+</span></summary>
+          <div class="a"><p>أيوه، ده الموقع الرسمي لمنصة الفهد — مستر حازم الفهد، وهنا هتلاقي الأخبار والمراجعات و«زتونة الفهد» وسؤال اليوم وجداول الامتحانات.</p></div>
+        </details>
+        <details>
+          <summary>أتواصل مع مستر حازم إزاي؟<span class="plus" aria-hidden="true">+</span></summary>
+          <div class="a"><p>من صفحة فيسبوك الرسمية «مستر حازم الفهد» الموجودة في روابط التواصل تحت، أو من الموقع الرسمي.</p></div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- دعوة ختامية -->
+  <section class="cta" aria-labelledby="cta-h">
+    <div class="wrap">
+      <h2 id="cta-h">جاهز تبدأ رحلتك<br>مع <span class="hl">الفهد؟</span></h2>
+      <p>اختار صفك، وابدأ من النهاردة بخطوة صغيرة: راجع درس، وحل سؤال اليوم، وصلّح غلطة واحدة.</p>
+      <a class="btn btn-orange" href="#grades">ابدأ رحلتك مع الفهد</a>
     </div>
   </section>
 </main>
+
 <footer>
-  <div class="inner">
-    <div>
-      <div class="fname">مستر حازم الفهد — منصة الفهد</div>
-      <p>دراسات اجتماعية للمرحلة الإعدادية · تاريخ للمرحلة الثانوية</p>
-      <p>للتواصل واتساب: <a href="https://wa.me/201023819558" dir="ltr">01023819558</a></p>
-      <p class="copy">© ٢٠٢٦ مستر حازم الفهد — جميع الحقوق محفوظة</p>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="f-brand">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+          </span>
+          <span class="f-name">منصة الفهد</span>
+        </div>
+        <p>مستر حازم الفهد — دراسات اجتماعية للمرحلة الإعدادية، وتاريخ للمرحلة الثانوية فقط. شرح ومذكرات ومراجعات وأسئلة، كل صفك في مكان واحد.</p>
+      </div>
+
+      <nav aria-label="صفحات الموقع">
+        <h3>الصفحات</h3>
+        <ul>
+          <li><a href="#top">الرئيسية</a></li>
+          <li><a href="#news">أخبار منصة الفهد</a></li>
+          <li><a href="#grades">اختار صفك</a></li>
+          <li><a href="#reviews">المراجعات وزتونة الفهد</a></li>
+          <li><a href="#quiz">سؤال اليوم</a></li>
+          <li><a href="#faq">أسئلة بتتكرر</a></li>
+          <li><a href="notes.html">المذكرات والمراجعات</a></li>
+          <li><a href="exams.html">جداول الامتحانات</a></li>
+          <li><a href="atlas.html">أطلس الفهد للخرائط</a></li>
+          <li><a href="game.html">لعبة الذاكرة</a></li>
+          <li><a href="apps.html">تطبيق منصة الفهد</a></li>
+          <li><a href="about.html">من هو مستر حازم الفهد؟</a></li>
+        </ul>
+      </nav>
+
+      <nav aria-label="روابط التواصل">
+        <h3>التواصل</h3>
+        <ul>
+          <li><a href="https://wa.me/201023819558" target="_blank" rel="noopener">واتساب — مستر حازم الفهد</a></li>
+          <li><a href="contact.html">صفحة التواصل</a></li>
+          <li><a href="https://www.facebook.com/mrhazem.elfahd" target="_blank" rel="noopener">فيسبوك — مستر حازم الفهد</a></li>
+          <li><a href="exams.html">جداول الامتحانات</a></li>
+        </ul>
+      </nav>
     </div>
-    <div class="flinks">
-      <a href="index.html">الرئيسية</a><a href="notes.html">المذكرات والملفات</a><a href="apps.html">التطبيقات</a><a href="exams.html">مواعيد الامتحانات</a><a href="atlas.html">أطلس الخرائط</a><a href="news.html">الأخبار</a><a href="game.html">لعبة الذاكرة</a><a href="videos.html">الفيديوهات</a><a href="contact.html">تواصل</a>
+
+    <div class="footer-bottom">
+      <span>منصة الفهد — مستر حازم الفهد · دراسات إعدادي وتاريخ ثانوي</span>
+      <span>الموقع الرسمي لمنصة الفهد</span>
     </div>
   </div>
 </footer>
+
+<a class="float-contact" href="https://www.facebook.com/mrhazem.elfahd" target="_blank" rel="noopener" aria-label="تواصل مع مستر حازم الفهد على فيسبوك">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-9 8.4 8.6 8.6 0 0 1-3.8-.9L3 20l1-5.2a8.4 8.4 0 1 1 17-3.3z"/></svg>
+  تواصل على فيسبوك
+</a>
+
 <script>
 (function(){
   "use strict";
-  /* ---------- exam countdown ---------- */
-  var now=new Date(), today=new Date(now.getFullYear(),now.getMonth(),now.getDate());
-  document.querySelectorAll(".cd-days[data-exam]").forEach(function(el){
-    var p=el.getAttribute("data-exam").split("-");
-    var exam=new Date(+p[0],+p[1]-1,+p[2]);
-    var days=Math.round((exam-today)/86400000);
-    if(days>2) el.textContent="باقي "+days+" يوم";
-    else if(days===2) el.textContent="باقي يومين";
-    else if(days===1) el.textContent="باقي يوم واحد";
-    else if(days===0) el.textContent="النهاردة الامتحان";
-    else el.textContent="الامتحان عدى";
+
+  /* العد التنازلي: امتحان دراسات الشهادة الإعدادية، الأحد ١٧ يناير ٢٠٢٧، ٩ صباحًا بتوقيت القاهرة */
+  var target = new Date("2027-01-17T09:00:00+02:00").getTime();
+  var el = {
+    days: document.getElementById("cd-days"),
+    hours: document.getElementById("cd-hours"),
+    mins: document.getElementById("cd-mins"),
+    secs: document.getElementById("cd-secs")
+  };
+  function pad(n){ return (n < 10 ? "0" : "") + n; }
+  function tick(){
+    var diff = target - Date.now();
+    if (diff <= 0){
+      el.days.textContent = "٠"; el.hours.textContent = "٠٠";
+      el.mins.textContent = "٠٠"; el.secs.textContent = "٠٠";
+      return;
+    }
+    var s = Math.floor(diff / 1000);
+    el.days.textContent = Math.floor(s / 86400);
+    el.hours.textContent = pad(Math.floor(s % 86400 / 3600));
+    el.mins.textContent = pad(Math.floor(s % 3600 / 60));
+    el.secs.textContent = pad(s % 60);
+  }
+  tick();
+  setInterval(tick, 1000);
+
+  /* بيانات سؤال اليوم للصفوف الستة */
+  var grades = [
+    { name:"أولى إعدادي", subject:"دراسات اجتماعية",
+      q:"مصر تقع في قارتين… إيه هما؟",
+      options:["أفريقيا وأوروبا","أفريقيا وآسيا","آسيا وأوروبا","أفريقيا وأمريكا الشمالية"],
+      answer:1,
+      explain:"مصر معظمها في أفريقيا، وشبه جزيرة سيناء في آسيا، عشان كده بنقول إنها دولة عابرة للقارات." },
+    { name:"ثانية إعدادي", subject:"دراسات اجتماعية",
+      q:"إيه أكبر دولة عربية من حيث المساحة؟",
+      options:["السعودية","ليبيا","الجزائر","مصر"],
+      answer:2,
+      explain:"الجزائر هي أكبر دولة عربية وأفريقية من حيث المساحة." },
+    { name:"ثالثة إعدادي", subject:"دراسات اجتماعية",
+      q:"ثورة ١٩١٩ قامت بعد نفي سعد زغلول ورفاقه إلى…؟",
+      options:["جزيرة مالطا","جزيرة سيشل","إنجلترا","فرنسا"],
+      answer:0,
+      explain:"نفي سعد زغلول ورفاقه إلى مالطا في مارس ١٩١٩ كان الشرارة اللي ولّعت ثورة ١٩١٩. (النفي لسيشل كان سنة ١٩٢١.)" },
+    { name:"أولى ثانوي", subject:"تاريخ",
+      q:"مين الملك اللي وحّد قطري مصر (الشمال والجنوب) حوالي سنة ٣٢٠٠ ق.م؟",
+      options:["خوفو","تحتمس الثالث","الملك مينا (نارمر)","رمسيس الثاني"],
+      answer:2,
+      explain:"الملك مينا، المعروف بنارمر، وحّد مملكتي الشمال والجنوب وأسس الأسرة الأولى." },
+    { name:"ثانية ثانوي", subject:"تاريخ",
+      q:"قامت الدولة العباسية سنة…؟",
+      options:["٤١ هـ","١٣٢ هـ","٢٥٤ هـ","٦٥٦ هـ"],
+      answer:1,
+      explain:"قامت الدولة العباسية سنة ١٣٢ هـ (٧٥٠ م) بعد سقوط الدولة الأموية، وأول خلفائها أبو العباس السفاح." },
+    { name:"ثالثة ثانوي", subject:"تاريخ",
+      q:"افتُتحت قناة السويس للملاحة العالمية سنة…؟",
+      options:["١٨٥٩","١٨٦٩","١٨٨٢","١٩٥٦"],
+      answer:1,
+      explain:"بدأ حفر القناة سنة ١٨٥٩ في عهد سعيد، وافتُتحت سنة ١٨٦٩ في عهد الخديوي إسماعيل. أما ١٩٥٦ فهي سنة التأميم." }
+  ];
+
+  var letters = ["أ","ب","ج","د"];
+  var chipsBox = document.getElementById("quiz-chips");
+  var qGrade = document.getElementById("quiz-grade");
+  var qText = document.getElementById("quiz-q");
+  var qOptions = document.getElementById("quiz-options");
+  var qFeedback = document.getElementById("quiz-feedback");
+
+  grades.forEach(function(g, i){
+    var chip = document.createElement("button");
+    chip.type = "button";
+    chip.className = "chip";
+    chip.textContent = g.name;
+    chip.setAttribute("aria-pressed", i === 2 ? "true" : "false");
+    chip.addEventListener("click", function(){ showQuestion(i); });
+    chipsBox.appendChild(chip);
   });
 
-  /* ---------- question of the day ---------- */
-  var BANK={
-    prep1:{label:"أولى إعدادي",questions:[
-      {q:"ثاني أكبر قارات العالم مساحة هي قارة…",opts:["آسيا","إفريقيا","أوروبا","أمريكا الشمالية"],a:1,why:"إفريقيا نحو ٣٠٫٤ مليون كم²، أي حوالي ٢٠٪ من مساحة قارات العالم."},
-      {q:"أعلى هضاب قارة إفريقيا هي هضبة…",opts:["شمال إفريقيا","البحيرات الاستوائية","الحبشة","الهضبة الجنوبية"],a:2,why:"هضبة الحبشة هي أعلى هضاب القارة، ومنها تأتي منابع النيل الموسمية."},
-      {q:"منابع نهر النيل الدائمة تأتي من…",opts:["هضبة الحبشة","هضبة البحيرات الاستوائية","جبال أطلس","جبال البحر الأحمر"],a:1,why:"هضبة البحيرات الاستوائية وبحيرة فيكتوريا ونهر كاجيرا تمد النيل بالمياه طول العام."},
-      {q:"الملك الذي وحّد شمال مصر وجنوبها وأسس مدينة منف هو…",opts:["زوسر","خوفو","مينا (نارمر)","تحتمس الثالث"],a:2,why:"الملك مينا وحّد القطرين في العصر العتيق وأسس منف عاصمة للبلاد."},
-      {q:"أرسلت الملكة حتشبسوت بعثتها البحرية المشهورة إلى بلاد…",opts:["فينيقيا","بونت","النوبة","العراق"],a:1,why:"بعثة حتشبسوت إلى بلاد بونت سُجلت على جدران معبد الدير البحري."},
-      {"q":"أي الأماكن التالية ينطبق عليه: يحد أفريقيا من الشمال؟","opts":["البحر المتوسط","المحيط الأطلسي","نهر النيل","جبال أطلس"],"a":0,"why":"المكان: البحر المتوسط. أهميته: يحد أفريقيا من الشمال. وبييجي في الامتحان كده: حدّد البحر الذي يحد القارة شمالًا."},
-      {"q":"أي الأماكن التالية ينطبق عليه: يحد أفريقيا من الغرب؟","opts":["نهر النيل","المحيط الأطلسي","جبال أطلس","مضيق جبل طارق"],"a":1,"why":"المكان: المحيط الأطلسي. أهميته: يحد أفريقيا من الغرب. وبييجي في الامتحان كده: حدّد المحيط غرب القارة."},
-      {"q":"أي الأماكن التالية ينطبق عليه: شريان الحياة وقيام الحضارة المصرية؟","opts":["جبال أطلس","مضيق جبل طارق","نهر النيل","جزيرة مدغشقر"],"a":2,"why":"المكان: نهر النيل. أهميته: شريان الحياة وقيام الحضارة المصرية. وبييجي في الامتحان كده: حدّد النهر الذي قامت على ضفافه حضارة مصر."},
-      {"q":"أي الأماكن التالية ينطبق عليه: في شمال غرب أفريقيا؟","opts":["مضيق جبل طارق","جزيرة مدغشقر","خط الاستواء","جبال أطلس"],"a":3,"why":"المكان: جبال أطلس. أهميته: في شمال غرب أفريقيا. وبييجي في الامتحان كده: حدّد الجبال في الشمال الغربي للقارة."},
-      {"q":"أي الأماكن التالية ينطبق عليه: يربط المتوسط بالأطلسي بين أفريقيا وأوروبا؟","opts":["مضيق جبل طارق","جزيرة مدغشقر","خط الاستواء","بحيرة فيكتوريا"],"a":0,"why":"المكان: مضيق جبل طارق. أهميته: يربط المتوسط بالأطلسي بين أفريقيا وأوروبا. وبييجي في الامتحان كده: حدّد المضيق بين أفريقيا وأوروبا."},
-      {"q":"أي الأماكن التالية ينطبق عليه: أكبر جزر أفريقيا جنوب شرق القارة؟","opts":["خط الاستواء","جزيرة مدغشقر","بحيرة فيكتوريا","دلتا النيل"],"a":1,"why":"المكان: جزيرة مدغشقر. أهميته: أكبر جزر أفريقيا جنوب شرق القارة. وبييجي في الامتحان كده: حدّد أكبر جزيرة أفريقية."},
-      {"q":"أي الأماكن التالية ينطبق عليه: يقسم القارة نصفين شمالي وجنوبي؟","opts":["بحيرة فيكتوريا","دلتا النيل","خط الاستواء","منف"],"a":2,"why":"المكان: خط الاستواء. أهميته: يقسم القارة نصفين شمالي وجنوبي. وبييجي في الامتحان كده: حدّد الخط الذي يمر بوسط القارة."}
-    ]},
-    prep2:{label:"تانية إعدادي",questions:[
-      {q:"أكبر قارات العالم مساحة هي قارة…",opts:["إفريقيا","أوروبا","آسيا","أمريكا الجنوبية"],a:2,why:"آسيا نحو ٤٤٫٢ مليون كم²، أي حوالي ٣٠٪ من مساحة اليابس."},
-      {q:"اخترع السومريون في بلاد العراق القديم الكتابة…",opts:["الهيروغليفية","المسمارية","الأبجدية","الديموطيقية"],a:1,why:"السومريون أصحاب دويلات المدن واختراع الكتابة المسمارية."},
-      {q:"كانت عاصمة مملكة سبأ في اليمن القديم مدينة…",opts:["قرناو","صنعاء","مأرب","عدن"],a:2,why:"سبأ عاصمتها مأرب، صاحبة سد مأرب الشهير وملكة بلقيس."},
-      {q:"قامت حضارة الصين القديمة في وادي نهر…",opts:["السند","هوانج هو (النهر الأصفر)","الدانوب","ميكونج"],a:1,why:"حضارة الصين قامت في وادي هوانج هو، وبُني سور الصين العظيم لحماية الحدود الشمالية."},
-      {q:"ضمت روما مصر إليها بعد معركة أكتيوم عام…",opts:["٣٣٢ ق.م","٣٠ ق.م","٣٠ م","٦٤١ م"],a:1,why:"كانت مصر آخر دولة ضمتها روما عام ٣٠ ق.م بعد معركة أكتيوم، فصار البحر المتوسط «بحيرة رومانية»."},
-      {"q":"أي الأماكن التالية ينطبق عليه: شمال الهند، أعلى جبال العالم؟","opts":["جبال الهيمالايا","نهر اليانجتسي","نهر السند","دجلة والفرات"],"a":0,"why":"المكان: جبال الهيمالايا. أهميته: شمال الهند، أعلى جبال العالم. وبييجي في الامتحان كده: حدّد الجبال شمال حضارة الهند."},
-      {"q":"أي الأماكن التالية ينطبق عليه: قامت على ضفافه حضارة الصين؟","opts":["نهر السند","نهر اليانجتسي","دجلة والفرات","البحر المتوسط"],"a":1,"why":"المكان: نهر اليانجتسي. أهميته: قامت على ضفافه حضارة الصين. وبييجي في الامتحان كده: حدّد نهر حضارة الصين."},
-      {"q":"أي الأماكن التالية ينطبق عليه: قامت على ضفافه حضارة الهند؟","opts":["دجلة والفرات","البحر المتوسط","نهر السند","جبال الألب"],"a":2,"why":"المكان: نهر السند. أهميته: قامت على ضفافه حضارة الهند. وبييجي في الامتحان كده: حدّد نهر حضارة الهند."},
-      {"q":"أي الأماكن التالية ينطبق عليه: قامت بينهما حضارة العراق القديم؟","opts":["البحر المتوسط","جبال الألب","نهر الدانوب","دجلة والفرات"],"a":3,"why":"المكان: دجلة والفرات. أهميته: قامت بينهما حضارة العراق القديم. وبييجي في الامتحان كده: حدّد نهري بلاد الرافدين."},
-      {"q":"أي الأماكن التالية ينطبق عليه: ربط حضارات مصر واليونان والرومان؟","opts":["البحر المتوسط","جبال الألب","نهر الدانوب","اليمن"],"a":0,"why":"المكان: البحر المتوسط. أهميته: ربط حضارات مصر واليونان والرومان. وبييجي في الامتحان كده: حدّد البحر بين أوروبا وأفريقيا."},
-      {"q":"أي الأماكن التالية ينطبق عليه: شمال إيطاليا في أوروبا؟","opts":["نهر الدانوب","جبال الألب","اليمن","هضبة التبت"],"a":1,"why":"المكان: جبال الألب. أهميته: شمال إيطاليا في أوروبا. وبييجي في الامتحان كده: حدّد الجبال شمال إيطاليا."},
-      {"q":"أي الأماكن التالية ينطبق عليه: من أنهار أوروبا الكبرى؟","opts":["اليمن","هضبة التبت","نهر الدانوب","روما"],"a":2,"why":"المكان: نهر الدانوب. أهميته: من أنهار أوروبا الكبرى. وبييجي في الامتحان كده: حدّد النهر في وسط أوروبا."}
-    ]},
-    prep3:{label:"تالتة إعدادي",questions:[
-      {q:"أصغر قارات العالم مساحة هي قارة…",opts:["أوروبا","أمريكا الجنوبية","أستراليا","أنتاركتيكا"],a:2,why:"أستراليا أصغر القارات بنحو ٧٫٨ مليون كم²."},
-      {q:"قامت حضارة المايا في…",opts:["جنوب أمريكا الشمالية","شمال أمريكا الجنوبية","وسط أستراليا","غرب أوروبا"],a:0,why:"المايا في جنوب أمريكا الشمالية: مدن مستقلة لكل منها ملك يجمع السلطتين السياسية والدينية."},
-      {q:"أكثر مناطق العالم جفافًا هي صحراء…",opts:["موهافي","سونورا","أتاكاما","الصحراء الكبرى"],a:2,why:"صحراء أتاكاما بأمريكا الجنوبية هي أكثر مناطق العالم جفافًا."},
-      {q:"قسّم محمد علي مصر إداريًا إلى…",opts:["خمس مديريات","ست مديريات","سبع مديريات","عشر مديريات"],a:2,why:"قسّم محمد علي مصر إلى سبع مديريات بحكومة مركزية في القاهرة."},
-      {q:"تولى الخديو توفيق حكم مصر بعد عزل الخديو إسماعيل عام…",opts:["١٨٦٣م","١٨٧٩م","١٨٨٢م","١٨٩٢م"],a:1,why:"تولى توفيق الحكم سنة ١٨٧٩ بعد عزل إسماعيل، وأُعيدت في عهده المراقبة المالية الثنائية."},
-      {"q":"أي الأماكن التالية ينطبق عليه: غرب أمريكا الشمالية؟","opts":["جبال روكي","جبال الأنديز","نهر الأمازون","حضارة المايا"],"a":0,"why":"المكان: جبال روكي. أهميته: غرب أمريكا الشمالية. وبييجي في الامتحان كده: حدّد جبال غرب أمريكا الشمالية."},
-      {"q":"أي الأماكن التالية ينطبق عليه: غرب أمريكا الجنوبية؟","opts":["نهر الأمازون","جبال الأنديز","حضارة المايا","حضارة الإنكا"],"a":1,"why":"المكان: جبال الأنديز. أهميته: غرب أمريكا الجنوبية. وبييجي في الامتحان كده: حدّد جبال غرب أمريكا الجنوبية."},
-      {"q":"أي الأماكن التالية ينطبق عليه: أكبر أنهار أمريكا الجنوبية؟","opts":["حضارة المايا","حضارة الإنكا","نهر الأمازون","الإسكندرية"],"a":2,"why":"المكان: نهر الأمازون. أهميته: أكبر أنهار أمريكا الجنوبية. وبييجي في الامتحان كده: حدّد نهر الغابات الاستوائية في البرازيل."},
-      {"q":"أي الأماكن التالية ينطبق عليه: حضارة قديمة في أمريكا الوسطى؟","opts":["حضارة الإنكا","الإسكندرية","القاهرة","حضارة المايا"],"a":3,"why":"المكان: حضارة المايا. أهميته: حضارة قديمة في أمريكا الوسطى. وبييجي في الامتحان كده: حدّد موطن حضارة المايا."},
-      {"q":"أي الأماكن التالية ينطبق عليه: حضارة قديمة في جبال الأنديز؟","opts":["حضارة الإنكا","الإسكندرية","القاهرة","السودان — جنوب مصر"],"a":0,"why":"المكان: حضارة الإنكا. أهميته: حضارة قديمة في جبال الأنديز. وبييجي في الامتحان كده: حدّد موطن حضارة الإنكا."},
-      {"q":"أي الأماكن التالية ينطبق عليه: ميناء مصر على المتوسط وموضع نزول الحملة الفرنسية؟","opts":["القاهرة","الإسكندرية","السودان — جنوب مصر","كفر الدوار"],"a":1,"why":"المكان: الإسكندرية. أهميته: ميناء مصر على المتوسط وموضع نزول الحملة الفرنسية. وبييجي في الامتحان كده: حدّد المدينة التي نزلت بها الحملة الفرنسية."},
-      {"q":"أي الأماكن التالية ينطبق عليه: العاصمة ومركز أحداث الثورة العرابية؟","opts":["السودان — جنوب مصر","كفر الدوار","القاهرة","التل الكبير"],"a":2,"why":"المكان: القاهرة. أهميته: العاصمة ومركز أحداث الثورة العرابية. وبييجي في الامتحان كده: حدّد عاصمة مصر."}
-    ]},
-    sec1:{label:"أولى ثانوي",questions:[
-      {q:"المصادر الأولية لدراسة الحضارات هي ما…",opts:["كُتب عن الحدث بعد وقوعه بزمن طويل","كُتب أو نُقش وينتمي لزمن وقوع الحدث نفسه","كتبه المؤرخون المعاصرون","نُشر في المراجع الحديثة"],a:1,why:"المصدر الأولي ينتمي لزمن الحدث نفسه، أما ما كُتب عنه لاحقًا فهو مصدر ثانوي (مرجع)."},
-      {q:"قسّم المؤرخ مانيتون تاريخ مصر الفرعونية إلى…",opts:["٢٠ أسرة","٢٥ أسرة","٣٠ أسرة","٣٥ أسرة"],a:2,why:"قسّم مانيتون تاريخ مصر الفرعونية إلى ٣٠ أسرة."},
-      {q:"أركان الاقتصاد المصري القديم الثلاثة هي…",opts:["الزراعة والصناعة والتجارة","الزراعة والرعي والصيد","الصناعة والتعدين والنقل","التجارة والسياحة والخدمات"],a:0,why:"الزراعة والصناعة والتجارة، والنيل هو العامل الرئيس في قيام الحضارات الزراعية."},
-      {q:"كان في قمة الهرم الاجتماعي في مصر القديمة…",opts:["الوزير","كبار الكهنة","الفرعون وأسرته","حكام الأقاليم"],a:2,why:"المجتمع كالهرم: الفرعون وأسرته في القمة، ثم الوزير وكبار الكهنة وحكام الأقاليم."},
-      {q:"قال إن المصريين القدماء أتقى الشعوب تدينًا المؤرخ…",opts:["مانيتون","هيرودوت","شامبليون","بطليموس"],a:1,why:"قال هيرودوت إن المصري القديم أتقى الشعوب تدينًا، وكان الدين محرك حياته."},
-      {"q":"أي الأماكن التالية ينطبق عليه: عاصمة الدولة القديمة؟","opts":["منف","طيبة — الأقصر","الجيزة","نهر النيل"],"a":0,"why":"المكان: منف. أهميته: عاصمة الدولة القديمة. وبييجي في الامتحان كده: حدّد عاصمة عصر بناة الأهرام."},
-      {"q":"أي الأماكن التالية ينطبق عليه: عاصمة الدولة الحديثة، وبها معبد الكرنك (رقم 8 أيضًا)؟","opts":["الجيزة","طيبة — الأقصر","نهر النيل","البحر المتوسط"],"a":1,"why":"المكان: طيبة — الأقصر. أهميته: عاصمة الدولة الحديثة، وبها معبد الكرنك (رقم 8 أيضًا). وبييجي في الامتحان كده: حدّد عاصمة عصر الإمبراطورية."},
-      {"q":"أي الأماكن التالية ينطبق عليه: موضع أهرامات خوفو وخفرع ومنقرع؟","opts":["نهر النيل","البحر المتوسط","الجيزة","البحر الأحمر"],"a":2,"why":"المكان: الجيزة. أهميته: موضع أهرامات خوفو وخفرع ومنقرع. وبييجي في الامتحان كده: حدّد موضع الأهرامات الثلاثة."},
-      {"q":"أي الأماكن التالية ينطبق عليه: أساس قيام الحضارة المصرية؟","opts":["البحر المتوسط","البحر الأحمر","شبه جزيرة سيناء","نهر النيل"],"a":3,"why":"المكان: نهر النيل. أهميته: أساس قيام الحضارة المصرية. وبييجي في الامتحان كده: حدّد النهر الذي قامت عليه الحضارة."},
-      {"q":"أي الأماكن التالية ينطبق عليه: حد مصر الشمالي؟","opts":["البحر المتوسط","البحر الأحمر","شبه جزيرة سيناء","النوبة"],"a":0,"why":"المكان: البحر المتوسط. أهميته: حد مصر الشمالي. وبييجي في الامتحان كده: حدّد البحر شمال مصر."},
-      {"q":"أي الأماكن التالية ينطبق عليه: حد مصر الشرقي وطريق رحلات بونت؟","opts":["شبه جزيرة سيناء","البحر الأحمر","النوبة","الإسكندرية"],"a":1,"why":"المكان: البحر الأحمر. أهميته: حد مصر الشرقي وطريق رحلات بونت. وبييجي في الامتحان كده: حدّد البحر شرق مصر."}
-    ]},
-    sec2:{label:"تانية ثانوي",questions:[
-      {q:"تقع مصر على مفترق طرق…",opts:["قارتين","ثلاث قارات","أربع قارات","خمس قارات"],a:1,why:"موقع مصر سلاح ذو حدين: يمنحها القوة والأهمية ويجلب لها الأطماع لأنها على مفترق طرق ثلاث قارات."},
-      {q:"كانت الحملة الفرنسية على مصر بداية…",opts:["الاستعمار الجديد","الهجمة الاستعمارية الحديثة","عصر الاكتشافات الجغرافية","الحروب الصليبية"],a:1,why:"صارت مصر ساحة للتنافس الاستعماري بعد الثورة الصناعية، وكانت الحملة الفرنسية بداية الهجمة الاستعمارية."},
-      {q:"حوّلت ثورة ٢٣ يوليو ١٩٥٢ نظام الحكم في مصر إلى نظام…",opts:["ملكي دستوري","جمهوري","برلماني ملكي","رئاسي ملكي"],a:1,why:"أسقطت الثورة النظام الملكي وحوّلت بنية الدولة إلى نظام جمهوري."},
-      {q:"الاستعمار الجديد يعتمد أساسًا على أدوات…",opts:["الاحتلال العسكري المباشر","اقتصادية وتكنولوجية وإعلامية وثقافية","الجيوش والأساطيل فقط","الحصار البحري"],a:1,why:"لم يعد الاستعمار الجديد احتلالًا عسكريًا مباشرًا، بل سيطرة عبر أدوات اقتصادية وتكنولوجية وإعلامية وثقافية."},
-      {q:"بعد ثورة ٢٣ يوليو رأت القيادة المصرية أن استمرار احتلال الدول العربية يمثل…",opts:["مكسبًا اقتصاديًا لمصر","تهديدًا للأمن القومي المصري","شأنًا داخليًا لا يعني مصر","فرصة لتوسيع النفوذ"],a:1,why:"لذلك كان تأييد حركات التحرر الوطني استكمالًا للتحرر الوطني المصري نفسه."},
-      {"q":"أي الأماكن التالية ينطبق عليه: ممر ملاحي يربط البحرين المتوسط والأحمر؟","opts":["قناة السويس","عين جالوت","القدس","الجزائر"],"a":0,"why":"المكان: قناة السويس. أهميته: ممر ملاحي يربط البحرين المتوسط والأحمر. وبييجي في الامتحان كده: حدّد القناة في شرق مصر."},
-      {"q":"أي الأماكن التالية ينطبق عليه: موضع انتصار المماليك على المغول 1260م؟","opts":["القدس","عين جالوت","الجزائر","ليبيا"],"a":1,"why":"المكان: عين جالوت. أهميته: موضع انتصار المماليك على المغول 1260م. وبييجي في الامتحان كده: حدّد موضع معركة قطز والظاهر بيبرس."},
-      {"q":"أي الأماكن التالية ينطبق عليه: حررها صلاح الدين بعد حطين؟","opts":["الجزائر","ليبيا","القدس","المغرب"],"a":2,"why":"المكان: القدس. أهميته: حررها صلاح الدين بعد حطين. وبييجي في الامتحان كده: حدّد المدينة التي حررها صلاح الدين."},
-      {"q":"أي الأماكن التالية ينطبق عليه: من دول المغرب العربي قاومت الاستعمار الفرنسي؟","opts":["ليبيا","المغرب","قناة السويس","الجزائر"],"a":3,"why":"المكان: الجزائر. أهميته: من دول المغرب العربي قاومت الاستعمار الفرنسي. وبييجي في الامتحان كده: حدّد دولة المليون شهيد."},
-      {"q":"أي الأماكن التالية ينطبق عليه: جارة مصر الغربية قاومت الاحتلال الإيطالي؟","opts":["ليبيا","المغرب","قناة السويس","عين جالوت"],"a":0,"why":"المكان: ليبيا. أهميته: جارة مصر الغربية قاومت الاحتلال الإيطالي. وبييجي في الامتحان كده: حدّد الدولة غرب مصر."},
-      {"q":"أي الأماكن التالية ينطبق عليه: أقصى دول المغرب العربي غربًا؟","opts":["قناة السويس","المغرب","عين جالوت","القدس"],"a":1,"why":"المكان: المغرب. أهميته: أقصى دول المغرب العربي غربًا. وبييجي في الامتحان كده: حدّد دولة أقصى الشمال الغربي لأفريقيا."}
-    ]},
-    sec3:{label:"تالتة ثانوي",questions:[
-      {q:"أصدر بونابرت منشوره الشهير للمصريين في…",opts:["يونيو ١٧٩٨م","أغسطس ١٧٩٩م","مارس ١٨٠١م","يوليو ١٨٠٥م"],a:0,why:"منشور بونابرت في يونيو ١٧٩٨ زعم فيه أنه جاء ليخلص حقوق المصريين من الظالمين."},
-      {q:"عاد بونابرت سرًا إلى فرنسا في أغسطس ١٧٩٩م تاركًا قيادة الحملة لـ…",opts:["مينو","كليبر","ديزيه","مورا"],a:1,why:"ترك بونابرت القيادة لكليبر الذي أدرك استحالة بقاء الحملة لتناقص الجند وتجدد المقاومة."},
-      {q:"نزلت حملة فريزر الإنجليزية سنة ١٨٠٧م أولًا في…",opts:["القاهرة","دمياط","الإسكندرية","السويس"],a:2,why:"نزلت حملة فريزر في مارس ١٨٠٧ بالإسكندرية ثم رشيد والحماد، فقاومها المصريون حتى طلب الصلح والجلاء."},
-      {q:"عقدت إنجلترا مع الدولة العثمانية معاهدة بلطة ليمان سنة ١٨٣٨م بهدف…",opts:["إلغاء الاحتكار التجاري","فتح قناة السويس","تقسيم مصر","إنهاء حكم محمد علي فورًا"],a:0,why:"كانت بلطة ليمان لإلغاء الاحتكار التجاري، ورفض محمد علي تنفيذها حفاظًا على الإنتاج الداخلي."},
-      {q:"أُعلنت الحماية البريطانية على مصر في…",opts:["سبتمبر ١٨٨٢م","ديسمبر ١٩١٤م","فبراير ١٩٢٢م","أغسطس ١٩٣٦م"],a:1,why:"أُعلنت الحماية في ديسمبر ١٩١٤ مع بداية الحرب العالمية الأولى، أما ١٨٨٢ فهو عام الاحتلال."},
-      {"q":"أعلن أحمد عرابي مطالب الجيش في عهد الخديو…","opts":["إسماعيل","توفيق","عباس حلمي الثاني","فؤاد الأول"],"a":1,"why":"الثورة العرابية قامت في عهد الخديو توفيق سنة ١٨٨١ بعد مطالب الجيش التي أعلنها عرابي في ميدان عابدين."},
-      {"q":"صدر دستور ١٩٢٣ في عهد الملك…","opts":["فؤاد الأول","فاروق الأول","عباس حلمي الثاني","الحسين كامل"],"a":0,"why":"دستور ١٩٢٣ صدر في عهد الملك فؤاد الأول بعد تصريح ٢٨ فبراير ١٩٢٢."},
-      {"q":"أُبرمت معاهدة ١٩٣٦ بين مصر وبريطانيا في عهد الملك…","opts":["فؤاد الأول","فاروق الأول","عباس حلمي الثاني","الحسين كامل"],"a":1,"why":"معاهدة ١٩٣٦ أُبرمت في عهد الملك فاروق، ونصت على تحويل الامتيازات إلى تحالف وتحقيق استقلال اسمي."},
-      {"q":"أصدر الرئيس السادات الدستور الدائم لمصر في سنة…","opts":["١٩٦٤","١٩٧١","١٩٧٣","١٩٧٨"],"a":1,"why":"الدستور الدائم صدر سنة ١٩٧١، وبه وُحّدت الجبهة الداخلية وأُعد الجيش لحرب أكتوبر ١٩٧٣."},
-      {"q":"بدأت حرب أكتوبر بين مصر وإسرائيل في…","opts":["٥ يونيو ١٩٦٧","٦ أكتوبر ١٩٧٣","٢٦ مارس ١٩٧٩","٢٣ يوليو ١٩٥٢"],"a":1,"why":"حرب أكتوبر بدأت ٦ أكتوبر ١٩٧٣، وهي الحرب التي أعادت لمصر ثقتها في جيشها بعد ١٩٦٧."}
-    ]}
-  };
-  var order=["prep1","prep2","prep3","sec1","sec2","sec3"];
-  var gradesBox=document.getElementById("qdayGrades");
-  var qEl=document.getElementById("qdayQuestion");
-  var optsEl=document.getElementById("qdayOptions");
-  var resEl=document.getElementById("qdayResult");
-  if(!gradesBox||!qEl||!optsEl||!resEl) return;
-  var dayIndex=Math.floor(today.getTime()/86400000);
-  var current=null;
-  try{ current=localStorage.getItem("fahd_qday_grade"); }catch(e){}
-  if(order.indexOf(current)<0) current="prep3";
+  function goToQuestion(i){
+    showQuestion(i);
+    document.getElementById("quiz").scrollIntoView({ behavior:"smooth", block:"start" });
+  }
 
-  function render(){
-    gradesBox.innerHTML="";
-    order.forEach(function(key){
-      var b=document.createElement("button");
-      b.type="button"; b.textContent=BANK[key].label;
-      if(key===current) b.className="on";
-      b.addEventListener("click",function(){
-        current=key;
-        try{ localStorage.setItem("fahd_qday_grade",key); }catch(e){}
-        render();
-      });
-      gradesBox.appendChild(b);
+  var gradeCards = document.querySelectorAll(".grade-card[data-grade]");
+  gradeCards.forEach(function(card){
+    card.addEventListener("click", function(){
+      goToQuestion(parseInt(card.getAttribute("data-grade"), 10));
     });
-    var list=BANK[current].questions;
-    // اختيار سؤال اليوم: يتغير كل يوم، ومستحيل يتكرر نفس السؤال يومين ورا بعض
-    var pick=((dayIndex%list.length)+list.length)%list.length;
-    try{
-      var lastKey="fahd_qday_last_"+current;
-      var last=localStorage.getItem(lastKey);
-      if(last){
-        var parts=last.split(":");
-        var lastDay=parseInt(parts[0],10), lastPick=parseInt(parts[1],10);
-        if(dayIndex-lastDay===1 && lastPick===pick && list.length>1){ pick=(pick+1)%list.length; }
-      }
-      localStorage.setItem("fahd_qday_last_"+current, dayIndex+":"+pick);
-    }catch(e){}
-    var item=list[pick];
-    qEl.textContent=item.q;
-    optsEl.innerHTML=""; resEl.innerHTML="";
-    item.opts.forEach(function(text,i){
-      var b=document.createElement("button");
-      b.type="button"; b.textContent=text;
-      b.addEventListener("click",function(){
-        var buttons=optsEl.querySelectorAll("button");
-        buttons.forEach(function(x,j){
-          x.disabled=true;
-          if(j===item.a) x.classList.add("right");
-        });
-        if(i===item.a){
-          resEl.innerHTML="<b class=\"ok\">صح ✅</b> "+item.why;
-        }else{
+  });
+
+  function showQuestion(i){
+    var g = grades[i];
+    var chips = chipsBox.children;
+    for (var c = 0; c < chips.length; c++){
+      chips[c].setAttribute("aria-pressed", c === i ? "true" : "false");
+    }
+    qGrade.textContent = "سؤال اليوم — " + g.name + " · " + g.subject;
+    qText.textContent = g.q;
+    qFeedback.className = "quiz-feedback";
+    qFeedback.textContent = "";
+    qOptions.innerHTML = "";
+
+    g.options.forEach(function(opt, oi){
+      var b = document.createElement("button");
+      b.type = "button";
+      b.className = "option";
+      b.innerHTML = '<span class="letter" aria-hidden="true">' + letters[oi] + '</span><span></span>';
+      b.children[1].textContent = opt;
+      b.addEventListener("click", function(){
+        var all = qOptions.children;
+        for (var k = 0; k < all.length; k++){ all[k].disabled = true; }
+        all[g.answer].classList.add("correct");
+        if (oi === g.answer){
+          qFeedback.className = "quiz-feedback show ok";
+          qFeedback.textContent = "صح يا بطل! " + g.explain;
+        } else {
           b.classList.add("wrong");
-          resEl.innerHTML="<b class=\"no\">غلط ❌</b> الإجابة الصحيحة: <b>"+item.opts[item.a]+"</b>. "+item.why;
+          qFeedback.className = "quiz-feedback show no";
+          qFeedback.textContent = "مش دي الإجابة الصح، والإجابة الصح متعلم عليها بالأخضر. " + g.explain + " الغلطة دي مكانها بنك غلطاتك عشان ما تتكررش.";
         }
       });
-      optsEl.appendChild(b);
+      qOptions.appendChild(b);
     });
   }
-  render();
+
+  showQuestion(2); /* ثالثة إعدادي افتراضيًا في موسم الامتحانات */
+
+  /* فلتر الصفوف + أسهم السلايدر */
+  var slider = document.getElementById("grades-slider");
+  var filterBtns = document.querySelectorAll(".filter-btn[data-filter]");
+  filterBtns.forEach(function(btn){
+    btn.addEventListener("click", function(){
+      filterBtns.forEach(function(b){ b.setAttribute("aria-pressed", b === btn ? "true" : "false"); });
+      var f = btn.getAttribute("data-filter");
+      gradeCards.forEach(function(card){
+        card.hidden = !(f === "all" || card.getAttribute("data-stage") === f);
+      });
+      slider.scrollTo({ left: 0, behavior: "smooth" });
+    });
+  });
+
+  function slide(dir){
+    var card = slider.querySelector(".grade-card:not([hidden])");
+    var step = card ? card.offsetWidth + 18 : 340;
+    /* في RTL التقدم لليسار بقيم سالبة */
+    slider.scrollBy({ left: dir * step, behavior: "smooth" });
+  }
+  document.getElementById("slider-next").addEventListener("click", function(){ slide(-1); });
+  document.getElementById("slider-prev").addEventListener("click", function(){ slide(1); });
+
+  /* بحث الموقع */
+  var index = [
+    { label:"أخبار منصة الفهد", hint:"قسم", target:"#news" },
+    { label:"اختار صفك", hint:"الصفوف الستة", target:"#grades" },
+    { label:"إزاي هتذاكر مع الفهد؟", hint:"خطوات المذاكرة", target:"#how" },
+    { label:"المراجعات النهائية وزتونة الفهد", hint:"تحميل", target:"#reviews" },
+    { label:"العد التنازلي للامتحانات", hint:"المواعيد", target:"#countdown" },
+    { label:"سؤال اليوم", hint:"اختبر نفسك", target:"#quiz" },
+    { label:"رسالة لولي الأمر", hint:"قسم", target:"#parent-h" },
+    { label:"أسئلة بتتكرر", hint:"إجابات سريعة", target:"#faq" },
+    { label:"المذكرات والمراجعات", hint:"تحميل", target:"notes.html" },
+    { label:"جداول الامتحانات", hint:"المواعيد", target:"exams.html" },
+    { label:"أطلس الفهد للخرائط", hint:"خرائط", target:"atlas.html" },
+    { label:"لعبة الذاكرة", hint:"تدريب", target:"game.html" },
+    { label:"تطبيق منصة الفهد", hint:"المنصة", target:"apps.html" },
+    { label:"من هو مستر حازم الفهد؟", hint:"تعريف", target:"about.html" }
+  ];
+  grades.forEach(function(g, i){
+    index.push({ label:g.name + " — " + g.subject, hint:"سؤال اليوم", grade:i });
+  });
+
+  var searchInput = document.getElementById("site-search");
+  var searchResults = document.getElementById("search-results");
+
+  function renderResults(query){
+    var q = query.trim();
+    searchResults.innerHTML = "";
+    if (!q){ searchResults.classList.remove("open"); return; }
+    var matches = index.filter(function(item){ return item.label.indexOf(q) !== -1; });
+    if (!matches.length){
+      var empty = document.createElement("div");
+      empty.className = "search-empty";
+      empty.textContent = "مفيش نتائج لـ«" + q + "»… جرّب اسم صفك أو «مراجعات»";
+      searchResults.appendChild(empty);
+    } else {
+      matches.slice(0, 8).forEach(function(item){
+        var b = document.createElement("button");
+        b.type = "button";
+        b.setAttribute("role", "option");
+        var name = document.createElement("span");
+        name.textContent = item.label;
+        name.style.color = "inherit";
+        name.style.fontSize = "16px";
+        var hint = document.createElement("span");
+        hint.textContent = item.hint;
+        b.appendChild(name);
+        b.appendChild(hint);
+        b.addEventListener("click", function(){
+          searchResults.classList.remove("open");
+          searchInput.value = "";
+          if (typeof item.grade === "number"){
+            goToQuestion(item.grade);
+          } else {
+            if (item.target.charAt(0) === "#"){
+              var dest = document.querySelector(item.target);
+              if (dest) dest.scrollIntoView({ behavior:"smooth", block:"start" });
+            } else {
+              window.location.href = item.target;
+            }
+          }
+        });
+        searchResults.appendChild(b);
+      });
+    }
+    searchResults.classList.add("open");
+  }
+
+  searchInput.addEventListener("input", function(){ renderResults(searchInput.value); });
+  searchInput.addEventListener("focus", function(){ renderResults(searchInput.value); });
+  document.addEventListener("click", function(e){
+    if (!e.target.closest(".search")) searchResults.classList.remove("open");
+  });
+  searchInput.addEventListener("keydown", function(e){
+    if (e.key === "Escape"){
+      searchResults.classList.remove("open");
+      searchInput.blur();
+    }
+  });
+
+  /* زر التواصل ما يغطيش زرار «ابدأ رحلتك مع الفهد» */
+  var floatBtn = document.querySelector(".float-contact");
+  var ctaTargets = document.querySelectorAll(".hero-cta, .cta .btn");
+  if (floatBtn && "IntersectionObserver" in window && ctaTargets.length){
+    var visible = new Set();
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if (en.isIntersecting) visible.add(en.target); else visible.delete(en.target);
+      });
+      floatBtn.classList.toggle("float-hidden", visible.size > 0);
+    }, { threshold: 0.35 });
+    ctaTargets.forEach(function(t){ io.observe(t); });
+  }
 })();
 </script>
-<script src="updates.js" defer></script>
 </body>
 </html>
