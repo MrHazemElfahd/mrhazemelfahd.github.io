@@ -23,70 +23,11 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
 <link rel="stylesheet" href="site-header.css">
-<style>
-/* هوية منصة الفهد — ألوان صفحة الامتحانات فقط */
-:root{--navy:#0b5563;--navy-deep:#083f4a;--gold:#e8762c;--gold-soft:#f6c9a8;--ink:#1c2428;--muted:#5a6b72;--line:#dfe7ea;--paper:#ffffff}
-body{background:#ffffff;color:var(--ink)}
-.topbar{background:#0b5563;border-bottom:3px solid #e8762c}
-.brand-txt b{color:#fff}.brand-txt span{color:#cfe6ea}
-.mark{background:#e8762c;color:#fff}.mark:after{border-color:rgba(255,255,255,.55)}
-nav a{color:#e6f2f4}nav a:hover{color:#fff}
-nav a.active{color:#fff;border-bottom-color:#e8762c}
-.page-head{background:linear-gradient(180deg,#0b5563,#0e6675);border-bottom:0}
-.page-head h1{color:#fff}.page-head p{color:#dff0f3}
-.crumbs{color:#bcd9de}.crumbs a{color:#ffb27a}
-.panel,.card,.dl-group{background:#fff;border:1px solid #d9dee1}
-.sec-head h2,.panel h2,.grade-tt-title,.exfig figcaption b{color:#0b5563}
-.hint,.sec-head p,.panel .hint{color:var(--muted)}
-.stamp{border-color:#f6c9a8!important;color:#b85a1e!important;background:#fff4ea!important}
-.dl-group-head{background:#e6f2f4}
-.dl-ico{background:#fff4ea!important;border-color:#f6c9a8!important;color:#b85a1e!important}
-.dl-src a{color:#d96a24!important}
-.btn.primary{background:#e8762c;box-shadow:0 8px 20px rgba(232,118,44,.25)}
-.btn.primary:hover{background:#cf641f}
-footer{background:#fff;border-top:1px solid var(--line)}
-footer .fname{color:#0b5563}
-.mark{font-size:15px}
-@media(max-width:700px){.tt td.date{white-space:normal}body{overflow-x:hidden}}
-/* خط قديم مريح يليق بمدرس تاريخ — أميري */
-body{font-family:'Amiri','Traditional Arabic','Noto Naskh Arabic',serif;font-size:19px;line-height:1.9}
-h1,h2,h3,.brand-txt b,.mark,nav a,.tt-head b,.tt th,.grade-tt-title,.exfig figcaption b,.btn,.stamp{font-family:'Amiri','Traditional Arabic','Noto Naskh Arabic',serif!important}
-.page-head h1{font-size:42px;line-height:1.5;font-weight:700}
-.page-head p{font-size:20px;line-height:1.9}
-.sec-head h2,.panel h2{font-size:30px;line-height:1.6;font-weight:700}
-.brand-txt b{font-size:22px;line-height:1.5}
-.brand-txt span{font-size:16px}
-nav a{font-size:18px}
-.mark{font-size:17px!important;font-weight:700}
-.tt{font-size:17.5px!important;line-height:1.8}
-.tt-head b{font-size:23px!important;line-height:1.6}
-.tt-head span{font-size:16px!important}
-.grade-tt-title{font-size:21px!important;line-height:1.7}
-.grade-tt-title span{font-size:16px!important}
-.exfig figcaption b{font-size:19px!important}
-.exfig figcaption span,.tt-foot,.hint{font-size:16px;line-height:1.8}
-.card p,.panel p,.dl-group{font-size:18px;line-height:1.9}
-footer{font-size:17px;line-height:1.9}
-@media(max-width:700px){
- body{font-size:18px;line-height:1.85}
- .page-head h1{font-size:32px}
- .page-head p{font-size:18px}
- .sec-head h2,.panel h2{font-size:25px}
- nav a{font-size:16px}
- .tt{font-size:15.5px!important;line-height:1.75}
-   html,body{overflow-x:hidden;max-width:100%}
- .inner,.container{max-width:100%;padding-left:14px;padding-right:14px;box-sizing:border-box}
- .topbar .inner{flex-wrap:wrap;gap:6px 10px}
- nav{display:flex;flex-wrap:wrap;gap:2px 12px}
- nav a{font-size:15.5px;padding:4px 0}
- .brand-txt b{font-size:19px}
-  .tt{min-width:0;width:100%;table-layout:fixed;font-size:13.5px!important;line-height:1.65}
-   .tt td.date{white-space:normal;word-break:break-word}
- img{max-width:100%;height:auto}
-}
-</style>
+<link rel="stylesheet" href="site-theme.css">
+
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -158,7 +99,7 @@ footer{font-size:17px;line-height:1.9}
   gtag('config', 'G-DK5MCGM2L4');
 </script>
 </head>
-<body>
+<body class="page-exams">
 
 <header class="fh-bar">
   <div class="fh-inner">
@@ -517,15 +458,47 @@ footer{font-size:17px;line-height:1.9}
 </main>
 
 <footer>
-  <div class="inner">
-    <div>
-      <div class="fname">مستر حازم الفهد — منصة الفهد</div>
-      <p>دراسات اجتماعية للمرحلة الإعدادية · تاريخ للمرحلة الثانوية</p>
-      <p>للتواصل واتساب: <a href="https://wa.me/201023819558" dir="ltr">01023819558</a></p>
-      <p class="copy">© ٢٠٢٦ مستر حازم الفهد — جميع الحقوق محفوظة</p>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="f-brand">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+          </span>
+          <span class="f-name">منصة الفهد</span>
+        </div>
+        <p>مستر حازم الفهد — دراسات اجتماعية للمرحلة الإعدادية، وتاريخ للمرحلة الثانوية فقط. شرح ومذكرات ومراجعات وأسئلة، كل صفك في مكان واحد.</p>
+      </div>
+
+      <nav aria-label="صفحات الموقع">
+        <h3>الصفحات</h3>
+        <ul>
+          <li><a href="index.html">الرئيسية</a></li>
+          <li><a href="notes.html">المذكرات والملفات</a></li>
+          <li><a href="apps.html">التطبيقات</a></li>
+          <li><a href="exams.html">مواعيد الامتحانات</a></li>
+          <li><a href="atlas.html">أطلس الخرائط</a></li>
+          <li><a href="news.html">الأخبار</a></li>
+          <li><a href="videos.html">الفيديوهات</a></li>
+          <li><a href="game.html">لعبة الذاكرة</a></li>
+          <li><a href="about.html">عن الموقع</a></li>
+        </ul>
+      </nav>
+
+      <nav aria-label="روابط التواصل">
+        <h3>التواصل</h3>
+        <ul>
+          <li><a href="https://wa.me/201023819558" target="_blank" rel="noopener">واتساب — مستر حازم الفهد</a></li>
+          <li><a href="contact.html">صفحة التواصل</a></li>
+          <li><a href="https://www.facebook.com/mrhazem.elfahd" target="_blank" rel="noopener">فيسبوك — مستر حازم الفهد</a></li>
+          <li><a href="exams.html">جداول الامتحانات</a></li>
+        </ul>
+      </nav>
     </div>
-    <div class="flinks">
-      <a href="index.html">الرئيسية</a><a href="notes.html">المذكرات والملفات</a><a href="apps.html">التطبيقات</a><a href="exams.html">مواعيد الامتحانات</a><a href="atlas.html">أطلس الخرائط</a><a href="news.html">الأخبار</a><a href="game.html">لعبة الذاكرة</a><a href="videos.html">الفيديوهات</a><a href="contact.html">تواصل</a><a href="about.html">عن الموقع</a>
+
+    <div class="footer-bottom">
+      <span>منصة الفهد — مستر حازم الفهد · دراسات إعدادي وتاريخ ثانوي</span>
+      <span>الموقع الرسمي لمنصة الفهد</span>
     </div>
   </div>
 </footer>
