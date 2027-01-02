@@ -543,6 +543,21 @@
   .exam-row b{color:var(--teal);font-weight:900}
   .exam-row span{color:var(--muted);font-size:15.5px}
   .exam-row .when{font-weight:900;color:var(--orange-dark);background:var(--orange-soft);border-radius:999px;padding:2px 14px}
+
+/* هيدر ثابت فوق */
+.site-head-sticky{position:sticky;top:0;z-index:80;background:#fff}
+.site-head-sticky.is-stuck{box-shadow:0 10px 26px rgba(8,42,77,.16)}
+html{scroll-padding-top:var(--head-h,200px)}
+/* كروت الفيديوهات في الرئيسية */
+.vid-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(148px,1fr));gap:14px}
+.vid-card{display:block;text-decoration:none;background:#fff;border:1px solid var(--line,#d9e8f5);border-radius:18px;overflow:hidden;box-shadow:0 10px 28px rgba(8,42,77,.07);transition:transform .15s ease}
+.vid-card:hover{transform:translateY(-3px)}
+.vid-thumb{display:block;aspect-ratio:9/16;background:#082a4d;overflow:hidden}
+.vid-thumb img{width:100%;height:100%;object-fit:cover;display:block}
+.vid-thumb--ph{display:flex;align-items:center;justify-content:center;text-align:center;padding:10px;background:linear-gradient(160deg,#082a4d,#0b84ff);color:#fff;font-weight:800;font-size:15px;line-height:1.4}
+.vid-meta{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:10px 12px;font-size:14px;font-weight:700;color:var(--ink,#10243a)}
+.vid-meta b{font-size:12px;padding:3px 8px;border-radius:999px;background:#e1f0ff;color:#082a4d}
+.vid-meta b.tt{background:#ffe9ef;color:#c2185b}
 </style>
 <script type="application/ld+json">
 {
@@ -596,6 +611,7 @@
 <body>
 
 <!-- الشريط العلوي الكبسولة -->
+<div class="site-head-sticky">
 <header class="topbar">
   <a class="brand" href="#top" aria-label="منصة الفهد — مستر حازم الفهد">
     <span class="brand-mark" aria-hidden="true">
@@ -620,49 +636,14 @@
   <a href="notes.html">المذكرات والملفات</a><a href="atlas.html">أطلس الخرائط</a>
   <a href="exams.html">مواعيد الامتحانات</a><a href="apps.html">التطبيقات</a><a href="contact.html">تواصل</a>
 </nav>
+</div>
 
 
 <!-- أخبار منصة الفهد -->
-  <section id="news" aria-labelledby="news-h">
-    <div class="wrap">
-      <div class="sec-head">
-        <h2 id="news-h">أخبار <span class="hl">منصة الفهد</span></h2>
-        <p>آخر حاجة تهمك قبل الامتحان</p>
-      </div>
-
-      <article class="card news-card">
-        <div class="news-side">
-          <span class="news-tag">مهمة النهاردة</span>
-          <span class="news-date">السبت ٢ يناير ٢٠٢٧</span>
-          <p>بداية السنة الجديدة… وبداية الشغل الجد قبل الامتحانات.</p>
-        </div>
-        <div class="news-body">
-          <h3>كل سنة وانتوا طيبين… بداية قوية للسنة الجديدة</h3>
-          <p>
-            مهمة النهاردة: افتح <strong>المراجعة النهائية لصفك</strong> من الموقع وراجعها كويس،
-            وبعدين حل الاختبار القصير اللي في آخرها من غير ما تبص على الإجابات،
-            وصحّح لنفسك بعد ما تخلص.
-          </p>
-          <p>ابعت لمستر حازم: الاسم، والصف، ودرجتك في الاختبار، وأرقام الأسئلة اللي غلطت فيها.</p>
-          <div class="news-next">الأحد ٣ يناير: بداية أسبوع المحاكاة بـ«زتونة الفهد» — استعد من دلوقتي.</div>
-        </div>
-      </article>
-    </div>
-  </section>
+  
 
 
-<section id="ad-video" style="padding:44px 0 8px">
-  <div class="wrap">
-    <div class="sec-head"><h2>شوف منصة الفهد <span class="hl">في ثواني</span></h2>
-    <p>إعلان صغير عن المنصة وكل اللي فيها — دوس تشغيل واسمع.</p></div>
-    <div style="max-width:420px;margin:0 auto;background:#082a4d;border:3px solid #2fa84f;border-radius:26px;overflow:hidden;box-shadow:0 14px 34px rgba(8,42,77,.18)">
-      <video controls preload="none" playsinline poster="files/fahd-notes-jingle-preview.png" style="display:block;width:100%;height:auto;aspect-ratio:9/16;background:#082a4d">
-        <source src="files/fahd-notes-jingle-ad.mp4" type="video/mp4">
-        متصفحك لا يدعم تشغيل الفيديو.
-      </video>
-    </div>
-  </div>
-</section>
+
 
 <!-- Hero -->
 <div class="hero" id="top">
@@ -693,6 +674,70 @@
     </div>
   </div>
 </div>
+
+<!-- أخبار منصة الفهد -->
+  <section id="news" aria-labelledby="news-h">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="news-h">أخبار <span class="hl">منصة الفهد</span></h2>
+        <p>آخر حاجة تهمك قبل الامتحان</p>
+      </div>
+
+      <article class="card news-card">
+        <div class="news-side">
+          <span class="news-tag">مهمة النهاردة</span>
+          <span class="news-date">السبت ٢ يناير ٢٠٢٧</span>
+          <p>بداية السنة الجديدة… وبداية الشغل الجد قبل الامتحانات.</p>
+        </div>
+        <div class="news-body">
+          <h3>كل سنة وانتوا طيبين… بداية قوية للسنة الجديدة</h3>
+          <p>
+            مهمة النهاردة: افتح <strong>المراجعة النهائية لصفك</strong> من الموقع وراجعها كويس،
+            وبعدين حل الاختبار القصير اللي في آخرها من غير ما تبص على الإجابات،
+            وصحّح لنفسك بعد ما تخلص.
+          </p>
+          <p>ابعت لمستر حازم: الاسم، والصف، ودرجتك في الاختبار، وأرقام الأسئلة اللي غلطت فيها.</p>
+          <div class="news-next">الأحد ٣ يناير: بداية أسبوع المحاكاة بـ«زتونة الفهد» — استعد من دلوقتي.</div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+<section id="videos-home" aria-labelledby="vh-h">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 id="vh-h">الفيديوهات <span class="hl">القصيرة</span></h2>
+      <p>قصص التاريخ على يوتيوب وتيك توك — كل فيديو قصير، وتحته القصة كاملة مكتوبة بالمصادر على صفحة الفيديوهات.</p>
+    </div>
+    <div class="vid-grid">
+      <a class="vid-card" href="https://youtube.com/shorts/Ymzu94owYcM" target="_blank" rel="noopener">
+        <span class="vid-thumb"><img src="files/video-thumbs/yt-rosetta.jpg" alt="حجر رشيد" loading="lazy" width="480" height="360"></span>
+        <span class="vid-meta"><b class="">يوتيوب</b><span>حجر رشيد</span></span>
+      </a>
+      <a class="vid-card" href="https://youtube.com/shorts/T6OMQgdjZW4" target="_blank" rel="noopener">
+        <span class="vid-thumb"><img src="files/video-thumbs/yt-abusimbel.jpg" alt="أبو سمبل" loading="lazy" width="480" height="360"></span>
+        <span class="vid-meta"><b class="">يوتيوب</b><span>أبو سمبل</span></span>
+      </a>
+      <a class="vid-card" href="https://youtube.com/shorts/2iicwG2Ucw8" target="_blank" rel="noopener">
+        <span class="vid-thumb vid-thumb--ph"><span class="vid-ph-t">توت عنخ آمون</span></span>
+        <span class="vid-meta"><b class="">يوتيوب</b><span>توت عنخ آمون</span></span>
+      </a>
+      <a class="vid-card" href="https://www.tiktok.com/@mrhazemelfahd/video/7725886526701243668" target="_blank" rel="noopener">
+        <span class="vid-thumb vid-thumb--ph"><span class="vid-ph-t">أبو سمبل</span></span>
+        <span class="vid-meta"><b class="tt">تيك توك</b><span>أبو سمبل</span></span>
+      </a>
+      <a class="vid-card" href="https://www.tiktok.com/@mrhazemelfahd/video/7725513860689661205" target="_blank" rel="noopener">
+        <span class="vid-thumb vid-thumb--ph"><span class="vid-ph-t">حجر رشيد</span></span>
+        <span class="vid-meta"><b class="tt">تيك توك</b><span>حجر رشيد</span></span>
+      </a>
+      <a class="vid-card" href="https://www.tiktok.com/@mrhazemelfahd/video/7724993986967997716" target="_blank" rel="noopener">
+        <span class="vid-thumb vid-thumb--ph"><span class="vid-ph-t">حتشبسوت</span></span>
+        <span class="vid-meta"><b class="tt">تيك توك</b><span>حتشبسوت</span></span>
+      </a>
+    </div>
+    <p style="text-align:center;margin:18px 0 0"><a class="btn btn-dark" href="videos.html">كل الفيديوهات والقصص ←</a></p>
+  </div>
+</section>
 
 <main>
 
@@ -1008,7 +1053,7 @@
     <p>كل اللي كان على الموقع القديم، رجع هنا بالشكل الجديد.</p></div>
     <div class="restored-grid">
       <article class="restored-card"><span class="tag">فيديو</span><h3>شوف منصة الفهد في ثواني</h3>
-        <p>إعلان صغير عن المنصة وكل اللي فيها — دوس تشغيل واسمع.</p><a class="go" href="#ad-video">شغّل الفيديو ←</a></article>
+        <p>إعلان صغير عن المنصة وكل اللي فيها — دوس تشغيل واسمع.</p><a class="go" href="videos.html">شوف الفيديوهات ←</a></article>
       <article class="restored-card"><span class="tag">جديد</span><h3>لعبة الذاكرة</h3>
         <p>لعبة تشغيل مخ وتقوية ذاكرة بمستويات متدرجة ووقت لعب يومي محدود، بعيد عن المنهج.</p><a class="go" href="game.html">العب دلوقتي ←</a></article>
       <article class="restored-card"><span class="tag">خرائط</span><h3>أطلس الفهد للخرائط</h3>
@@ -1439,5 +1484,6 @@
 })();
 </script>
 <script src="analytics.js" defer></script>
+<script src="site-sticky.js" defer></script>
 </body>
 </html>
