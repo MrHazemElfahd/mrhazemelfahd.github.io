@@ -63,6 +63,17 @@
   .vrow img{width:88px;height:50px}
 }
 .soon-box img{display:block;width:100%;max-width:280px;height:auto;border-radius:16px;margin:0 auto 14px}
+
+/* الشرائح جوه الهيدر الأزرق */
+.topbar{flex-wrap:wrap;border-radius:30px;padding:10px 12px 12px}
+.topbar .quick-nav{flex:0 0 100%;display:flex;flex-wrap:wrap;gap:7px;justify-content:center;width:100%;margin:8px 0 0;padding:0}
+.topbar .quick-nav a{color:#fff;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.55);border-radius:999px;font-size:14px;font-weight:700;padding:5px 13px;backdrop-filter:blur(2px)}
+.topbar .quick-nav a:hover{background:rgba(255,255,255,.28)}
+@media (max-width:560px){
+  .topbar{border-radius:24px;padding:8px 10px 10px;gap:8px}
+  .topbar .quick-nav{gap:6px;margin-top:6px}
+  .topbar .quick-nav a{font-size:12.5px;padding:4px 10px}
+}
 </style>
 <script type="application/ld+json">
 {
@@ -120,12 +131,12 @@
     <a class="btn btn-dark" href="apps.html">دخول المنصة</a>
     <a class="btn btn-orange" href="index.html#grades">اختار صفك</a>
   </div>
-</header>
-<nav class="quick-nav" aria-label="أقسام الموقع">
+  <nav class="quick-nav" aria-label="أقسام الموقع">
   <a href="news.html">الأخبار</a><a href="videos.html">الفيديوهات</a><a href="game.html">الألعاب</a>
   <a href="notes.html">المذكرات والملفات</a><a href="atlas.html">أطلس الخرائط</a>
   <a href="exams.html">مواعيد الامتحانات</a><a href="apps.html">التطبيقات</a><a href="contact.html">تواصل</a>
 </nav>
+</header>
 </div>
 
 <section class="page-head">

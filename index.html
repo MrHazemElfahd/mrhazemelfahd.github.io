@@ -559,6 +559,25 @@ html{scroll-padding-top:var(--head-h,200px)}
 .vid-meta b{font-size:12px;padding:3px 8px;border-radius:999px;background:#e1f0ff;color:#082a4d}
 .vid-meta b.tt{background:#ffe9ef;color:#c2185b}
 @media (max-width:480px){.hero-pill{font-size:12.5px;padding:6px 13px;white-space:nowrap}}
+
+/* الشرائح جوه الهيدر الأزرق */
+.topbar{flex-wrap:wrap;border-radius:30px;padding:10px 12px 12px}
+.topbar .quick-nav{flex:0 0 100%;display:flex;flex-wrap:wrap;gap:7px;justify-content:center;width:100%;margin:8px 0 0;padding:0}
+.topbar .quick-nav a{color:#fff;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.55);border-radius:999px;font-size:14px;font-weight:700;padding:5px 13px;backdrop-filter:blur(2px)}
+.topbar .quick-nav a:hover{background:rgba(255,255,255,.28)}
+@media (max-width:560px){
+  .topbar{border-radius:22px;padding:7px 9px 9px;gap:7px}
+  .topbar .quick-nav{gap:5px;margin-top:5px}
+  .topbar .quick-nav a{font-size:11.5px;padding:3px 8px;font-weight:700}
+  .topbar .brand{order:1}
+  .topbar .top-btns{order:2}
+  .topbar .search{order:3;flex:1 0 100%}
+  .topbar .quick-nav{order:4}
+}
+@media (max-width:400px){
+  .topbar .quick-nav{gap:4px}
+  .topbar .quick-nav a{font-size:10.5px;padding:2px 6px}
+}
 </style>
 <script type="application/ld+json">
 {
@@ -631,12 +650,12 @@ html{scroll-padding-top:var(--head-h,200px)}
     <a class="btn btn-dark" href="apps.html">دخول المنصة</a>
     <a class="btn btn-orange" href="#grades">اختار صفك</a>
   </div>
-</header>
-<nav class="quick-nav" aria-label="أقسام الموقع">
+  <nav class="quick-nav" aria-label="أقسام الموقع">
   <a href="news.html">الأخبار</a><a href="videos.html">الفيديوهات</a><a href="game.html">الألعاب</a>
   <a href="notes.html">المذكرات والملفات</a><a href="atlas.html">أطلس الخرائط</a>
   <a href="exams.html">مواعيد الامتحانات</a><a href="apps.html">التطبيقات</a><a href="contact.html">تواصل</a>
 </nav>
+</header>
 </div>
 
 

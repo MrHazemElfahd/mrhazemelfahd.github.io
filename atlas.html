@@ -61,6 +61,17 @@ footer{background:#fff;border-top:1px solid var(--line);padding:20px 0;font-size
 footer .fname{color:#082a4d;font-weight:700;font-size:21px}
 footer a{color:#d96a24}
 @media(max-width:700px){body{font-size:18px;line-height:1.85}.page-head h1{font-size:32px}.page-head p{font-size:18px}.sec-head h2{font-size:25px}nav a{font-size:15.5px}.panel{padding:14px}.tt{font-size:14.5px;line-height:1.7}.tt th,.tt td{padding:8px 6px}html,body{overflow-x:hidden;overflow-x:clip}}
+
+/* الشرائح جوه الهيدر الأزرق */
+.topbar{flex-wrap:wrap;border-radius:30px;padding:10px 12px 12px}
+.topbar .quick-nav{flex:0 0 100%;display:flex;flex-wrap:wrap;gap:7px;justify-content:center;width:100%;margin:8px 0 0;padding:0}
+.topbar .quick-nav a{color:#fff;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.55);border-radius:999px;font-size:14px;font-weight:700;padding:5px 13px;backdrop-filter:blur(2px)}
+.topbar .quick-nav a:hover{background:rgba(255,255,255,.28)}
+@media (max-width:560px){
+  .topbar{border-radius:24px;padding:8px 10px 10px;gap:8px}
+  .topbar .quick-nav{gap:6px;margin-top:6px}
+  .topbar .quick-nav a{font-size:12.5px;padding:4px 10px}
+}
 </style>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"WebPage","name":"أطلس الفهد للخرائط","url":"https://mrhazemelfahd.github.io/atlas.html","inLanguage":"ar-EG","author":{"@type":"Person","name":"مستر حازم الفهد","jobTitle":"مدرس دراسات اجتماعية وتاريخ"},"isPartOf":{"@type":"WebSite","name":"منصة الفهد — مستر حازم الفهد","url":"https://mrhazemelfahd.github.io/"}}
@@ -97,12 +108,12 @@ footer a{color:#d96a24}
     <a class="btn btn-dark" href="apps.html">دخول المنصة</a>
     <a class="btn btn-orange" href="index.html#grades">اختار صفك</a>
   </div>
-</header>
-<nav class="quick-nav" aria-label="أقسام الموقع">
+  <nav class="quick-nav" aria-label="أقسام الموقع">
   <a href="news.html">الأخبار</a><a href="videos.html">الفيديوهات</a><a href="game.html">الألعاب</a>
   <a href="notes.html">المذكرات والملفات</a><a href="atlas.html" aria-current="page">أطلس الخرائط</a>
   <a href="exams.html">مواعيد الامتحانات</a><a href="apps.html">التطبيقات</a><a href="contact.html">تواصل</a>
 </nav>
+</header>
 </div>
 <section class="page-head"><div class="inner">
 <div class="crumbs"><a href="index.html">الرئيسية</a> / أطلس الخرائط</div>

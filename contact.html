@@ -21,7 +21,18 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
-<style>.wa-btn{background:#25D366;border-color:#25D366;color:#fff;display:inline-flex;align-items:center;gap:8px;padding:12px 22px;border-radius:999px;font-size:14px;font-weight:700;text-decoration:none;margin-top:12px}.wa-btn:hover{background:#1eb455;border-color:#1eb455}</style>
+<style>.wa-btn{background:#25D366;border-color:#25D366;color:#fff;display:inline-flex;align-items:center;gap:8px;padding:12px 22px;border-radius:999px;font-size:14px;font-weight:700;text-decoration:none;margin-top:12px}.wa-btn:hover{background:#1eb455;border-color:#1eb455}
+/* الشرائح جوه الهيدر الأزرق */
+.topbar{flex-wrap:wrap;border-radius:30px;padding:10px 12px 12px}
+.topbar .quick-nav{flex:0 0 100%;display:flex;flex-wrap:wrap;gap:7px;justify-content:center;width:100%;margin:8px 0 0;padding:0}
+.topbar .quick-nav a{color:#fff;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.55);border-radius:999px;font-size:14px;font-weight:700;padding:5px 13px;backdrop-filter:blur(2px)}
+.topbar .quick-nav a:hover{background:rgba(255,255,255,.28)}
+@media (max-width:560px){
+  .topbar{border-radius:24px;padding:8px 10px 10px;gap:8px}
+  .topbar .quick-nav{gap:6px;margin-top:6px}
+  .topbar .quick-nav a{font-size:12.5px;padding:4px 10px}
+}
+</style>
 <!-- Google Analytics -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-DK5MCGM2L4"></script>
 <script>
@@ -55,12 +66,12 @@
     <a class="btn btn-dark" href="apps.html">دخول المنصة</a>
     <a class="btn btn-orange" href="index.html#grades">اختار صفك</a>
   </div>
-</header>
-<nav class="quick-nav" aria-label="أقسام الموقع">
+  <nav class="quick-nav" aria-label="أقسام الموقع">
   <a href="news.html">الأخبار</a><a href="videos.html">الفيديوهات</a><a href="game.html">الألعاب</a>
   <a href="notes.html">المذكرات والملفات</a><a href="atlas.html">أطلس الخرائط</a>
   <a href="exams.html">مواعيد الامتحانات</a><a href="apps.html">التطبيقات</a><a href="contact.html" aria-current="page">تواصل</a>
 </nav>
+</header>
 </div>
 
 <section class="page-head">
