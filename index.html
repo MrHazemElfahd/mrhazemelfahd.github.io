@@ -493,6 +493,10 @@
   .video-copy p{margin:0 0 18px;color:var(--muted);font-size:16.5px;line-height:1.9}
   .video-yt{display:inline-block;margin-top:14px;color:var(--teal-2);font-weight:800;text-decoration:none;font-size:15px}
   .video-yt:hover{text-decoration:underline}
+  @media (min-width:761px){
+    .video-row{max-width:1040px;margin-inline:auto;gap:44px}
+    .video-copy p{max-width:56ch}
+  }
   @media (max-width:760px){
     .video-row{grid-template-columns:1fr;gap:20px;padding:18px}
     .video-frame{max-width:300px;margin:0 auto;width:100%}
