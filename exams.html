@@ -18,16 +18,74 @@
 <meta name="twitter:card" content="summary">
 <meta name="twitter:title" content="مواعيد الامتحانات والاختبارات | مستر حازم الفهد — منصة الفهد">
 <meta name="twitter:description" content="مواعيد امتحانات نصف العام 2026/2027 من مستر حازم الفهد — منصة الفهد: جداول المواد كاملة بالتوقيتات للدراسات الاجتماعية إعدادي والتاريخ ثانوي وكل الصفوف.">
-<meta name="theme-color" content="#0b5563">
+<meta name="theme-color" content="#082a4d">
 <link rel="icon" href="favicon.png" type="image/png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
 <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
-<link rel="stylesheet" href="site-header.css">
-<link rel="stylesheet" href="site-theme.css">
-
+<style>
+/* هوية منصة الفهد — ألوان صفحة الامتحانات فقط */
+:root{--navy:#082a4d;--navy-deep:#083f4a;--gold:#e8762c;--gold-soft:#f6c9a8;--ink:#1c2428;--muted:#5a6b72;--line:#dfe7ea;--paper:#ffffff}
+body{background:#ffffff;color:var(--ink)}
+.topbar{background:#082a4d;border-bottom:3px solid #e8762c}
+.brand-txt b{color:#fff}.brand-txt span{color:#cfe6ea}
+.mark{background:#e8762c;color:#fff}.mark:after{border-color:rgba(255,255,255,.55)}
+nav a{color:#e6f2f4}nav a:hover{color:#fff}
+nav a.active{color:#fff;border-bottom-color:#e8762c}
+.page-head{background:linear-gradient(180deg,#082a4d,#0e6675);border-bottom:0}
+.page-head h1{color:#fff}.page-head p{color:#dff0f3}
+.crumbs{color:#bcd9de}.crumbs a{color:#ffb27a}
+.panel,.card,.dl-group{background:#fff;border:1px solid #d9dee1}
+.sec-head h2,.panel h2,.grade-tt-title,.exfig figcaption b{color:#082a4d}
+.hint,.sec-head p,.panel .hint{color:var(--muted)}
+.stamp{border-color:#f6c9a8!important;color:#b85a1e!important;background:#fff4ea!important}
+.dl-group-head{background:#e6f2f4}
+.dl-ico{background:#fff4ea!important;border-color:#f6c9a8!important;color:#b85a1e!important}
+.dl-src a{color:#d96a24!important}
+.btn.primary{background:#e8762c;box-shadow:0 8px 20px rgba(232,118,44,.25)}
+.btn.primary:hover{background:#cf641f}
+footer{background:#fff;border-top:1px solid var(--line)}
+footer .fname{color:#082a4d}
+.mark{font-size:15px}
+@media(max-width:700px){.tt td.date{white-space:normal}body{overflow-x:hidden;overflow-x:clip}}
+/* خط قديم مريح يليق بمدرس تاريخ — أميري */
+body{font-family:'Amiri','Traditional Arabic','Noto Naskh Arabic',serif;font-size:19px;line-height:1.9}
+h1,h2,h3,.brand-txt b,.mark,nav a,.tt-head b,.tt th,.grade-tt-title,.exfig figcaption b,.btn,.stamp{font-family:'Amiri','Traditional Arabic','Noto Naskh Arabic',serif!important}
+.page-head h1{font-size:42px;line-height:1.5;font-weight:700}
+.page-head p{font-size:20px;line-height:1.9}
+.sec-head h2,.panel h2{font-size:30px;line-height:1.6;font-weight:700}
+.brand-txt b{font-size:22px;line-height:1.5}
+.brand-txt span{font-size:16px}
+nav a{font-size:18px}
+.mark{font-size:17px!important;font-weight:700}
+.tt{font-size:17.5px!important;line-height:1.8}
+.tt-head b{font-size:23px!important;line-height:1.6}
+.tt-head span{font-size:16px!important}
+.grade-tt-title{font-size:21px!important;line-height:1.7}
+.grade-tt-title span{font-size:16px!important}
+.exfig figcaption b{font-size:19px!important}
+.exfig figcaption span,.tt-foot,.hint{font-size:16px;line-height:1.8}
+.card p,.panel p,.dl-group{font-size:18px;line-height:1.9}
+footer{font-size:17px;line-height:1.9}
+@media(max-width:700px){
+ body{font-size:18px;line-height:1.85}
+ .page-head h1{font-size:32px}
+ .page-head p{font-size:18px}
+ .sec-head h2,.panel h2{font-size:25px}
+ nav a{font-size:16px}
+ .tt{font-size:15.5px!important;line-height:1.75}
+   html,body{overflow-x:hidden;overflow-x:clip;max-width:100%}
+ .inner,.container{max-width:100%;padding-left:14px;padding-right:14px;box-sizing:border-box}
+ .topbar .inner{flex-wrap:wrap;gap:6px 10px}
+ nav{display:flex;flex-wrap:wrap;gap:2px 12px}
+ nav a{font-size:15.5px;padding:4px 0}
+ .brand-txt b{font-size:19px}
+  .tt{min-width:0;width:100%;table-layout:fixed;font-size:13.5px!important;line-height:1.65}
+   .tt td.date{white-space:normal;word-break:break-word}
+ img{max-width:100%;height:auto}
+}
+</style>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -38,20 +96,11 @@
       "name": "مستر حازم الفهد",
       "alternateName": [
         "حازم الفهد",
-        "Mr Hazem Elfahd",
-        "Hazem Elfahd",
-        "Hazem Fahd"
+        "Mr Hazem Elfahd"
       ],
       "jobTitle": "مدرس دراسات اجتماعية وتاريخ",
       "description": "مستر حازم الفهد، مدرس دراسات اجتماعية للمرحلة الإعدادية وتاريخ للمرحلة الثانوية، وصاحب منصة الفهد.",
       "url": "https://mrhazemelfahd.github.io/",
-      "image": "https://mrhazemelfahd.github.io/files/hazem-elfahd.jpg",
-      "sameAs": [
-        "https://www.tiktok.com/@mrhazemelfahd",
-        "https://github.com/MrHazemElfahd",
-        "https://www.youtube.com/@mrhazemelfahd6602",
-        "https://www.facebook.com/mrhazem.elfahd"
-      ],
       "knowsAbout": [
         "الدراسات الاجتماعية",
         "التاريخ",
@@ -99,27 +148,16 @@
   gtag('config', 'G-DK5MCGM2L4');
 </script>
 </head>
-<body class="page-exams">
+<body>
 
-<header class="fh-bar">
-  <div class="fh-inner">
-    <a class="fh-brand" href="index.html" aria-label="منصة الفهد — مستر حازم الفهد">
-      <span class="fh-mark" aria-hidden="true">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
-      </span>
-      <span class="fh-name">منصة الفهد<small>مستر حازم الفهد</small></span>
+<header class="topbar">
+  <div class="inner">
+    <a class="brand" href="index.html">
+      <div class="mark">الفهد</div>
+      <div class="brand-txt"><b>مستر حازم الفهد</b><span>منصة الفهد</span></div>
     </a>
-    <div class="fh-search">
-      <svg class="fh-sicon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
-      <input id="fh-search-input" type="search" placeholder="ابحث في الموقع" aria-label="ابحث في الموقع" autocomplete="off" />
-      <div class="fh-results" id="fh-results" role="listbox" aria-label="نتائج البحث"></div>
-    </div>
-    <div class="fh-actions">
-      <a class="fh-btn fh-dark" href="apps.html">دخول المنصة</a>
-      <a class="fh-btn fh-green" href="index.html#grades">اختار صفك</a>
-    </div>
+    <nav><a href="index.html">الرئيسية</a><a href="notes.html">المذكرات والملفات</a><a href="apps.html">التطبيقات</a><a href="exams.html" class="active">مواعيد الامتحانات</a><a href="atlas.html">أطلس الخرائط</a><a href="game.html">لعبة الذاكرة</a><a href="contact.html">تواصل</a></nav>
   </div>
-  <nav class="fh-nav" aria-label="أقسام الموقع"><a href="index.html">الرئيسية</a><a href="notes.html">المذكرات والملفات</a><a href="apps.html">التطبيقات</a><a href="exams.html" aria-current="page">مواعيد الامتحانات</a><a href="atlas.html">أطلس الخرائط</a><a href="news.html">الأخبار</a><a href="videos.html">الفيديوهات</a><a href="game.html">لعبة الذاكرة</a><a href="contact.html">تواصل</a></nav>
 </header>
 
 <section class="page-head">
@@ -458,51 +496,18 @@
 </main>
 
 <footer>
-  <div class="wrap">
-    <div class="footer-grid">
-      <div>
-        <div class="f-brand">
-          <span class="brand-mark" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
-          </span>
-          <span class="f-name">منصة الفهد</span>
-        </div>
-        <p>مستر حازم الفهد — دراسات اجتماعية للمرحلة الإعدادية، وتاريخ للمرحلة الثانوية فقط. شرح ومذكرات ومراجعات وأسئلة، كل صفك في مكان واحد.</p>
-      </div>
-
-      <nav aria-label="صفحات الموقع">
-        <h3>الصفحات</h3>
-        <ul>
-          <li><a href="index.html">الرئيسية</a></li>
-          <li><a href="notes.html">المذكرات والملفات</a></li>
-          <li><a href="apps.html">التطبيقات</a></li>
-          <li><a href="exams.html">مواعيد الامتحانات</a></li>
-          <li><a href="atlas.html">أطلس الخرائط</a></li>
-          <li><a href="news.html">الأخبار</a></li>
-          <li><a href="videos.html">الفيديوهات</a></li>
-          <li><a href="game.html">لعبة الذاكرة</a></li>
-          <li><a href="about.html">عن الموقع</a></li>
-        </ul>
-      </nav>
-
-      <nav aria-label="روابط التواصل">
-        <h3>التواصل</h3>
-        <ul>
-          <li><a href="https://wa.me/201023819558" target="_blank" rel="noopener">واتساب — مستر حازم الفهد</a></li>
-          <li><a href="contact.html">صفحة التواصل</a></li>
-          <li><a href="https://www.facebook.com/mrhazem.elfahd" target="_blank" rel="noopener">فيسبوك — مستر حازم الفهد</a></li>
-          <li><a href="exams.html">جداول الامتحانات</a></li>
-        </ul>
-      </nav>
+  <div class="inner">
+    <div>
+      <div class="fname">مستر حازم الفهد — منصة الفهد</div>
+      <p>دراسات اجتماعية للمرحلة الإعدادية · تاريخ للمرحلة الثانوية</p>
+      <p>للتواصل واتساب: <a href="https://wa.me/201023819558" dir="ltr">01023819558</a></p>
+      <p class="copy">© ٢٠٢٦ مستر حازم الفهد — جميع الحقوق محفوظة</p>
     </div>
-
-    <div class="footer-bottom">
-      <span>منصة الفهد — مستر حازم الفهد · دراسات إعدادي وتاريخ ثانوي</span>
-      <span>الموقع الرسمي لمنصة الفهد</span>
+    <div class="flinks">
+      <a href="index.html">الرئيسية</a><a href="notes.html">المذكرات والملفات</a><a href="apps.html">التطبيقات</a><a href="exams.html">مواعيد الامتحانات</a><a href="atlas.html">أطلس الخرائط</a><a href="game.html">لعبة الذاكرة</a><a href="contact.html">تواصل</a>
     </div>
   </div>
 </footer>
 
-<script src="site-header.js" defer></script>
 </body>
 </html>

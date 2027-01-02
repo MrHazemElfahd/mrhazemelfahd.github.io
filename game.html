@@ -8,27 +8,26 @@
 <title>لعبة الذاكرة | مستر حازم الفهد — منصة الفهد</title>
 <meta name="description" content="لعبة ذاكرة وتشغيل مخ من منصة الفهد — مستويات ونقاط ومؤقت، والعب لوحدك أو اتنين على نفس الموبايل.">
 <link rel="canonical" href="https://mrhazemelfahd.github.io/game.html">
-<meta name="theme-color" content="#0b5563">
+<meta name="theme-color" content="#082a4d">
 <link rel="icon" href="favicon.png" type="image/png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
-<link rel="stylesheet" href="site-header.css">
 <style>
 .game-wrap{max-width:580px;margin:0 auto;padding:20px 14px 28px;background:linear-gradient(180deg,#f4f9fa,#fff);border:1px solid #dcebee;border-radius:24px;box-shadow:0 14px 34px rgba(11,85,99,.10)}
 .controls{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:14px 0}
-.controls button{font-family:inherit;font-size:16px;padding:9px 16px;border-radius:999px;border:2px solid #0b5563;background:#fff;color:#0b5563;cursor:pointer;transition:transform .15s,background .15s,color .15s;box-shadow:0 3px 10px rgba(11,85,99,.08)}
+.controls button{font-family:inherit;font-size:16px;padding:9px 16px;border-radius:999px;border:2px solid #082a4d;background:#fff;color:#082a4d;cursor:pointer;transition:transform .15s,background .15s,color .15s;box-shadow:0 3px 10px rgba(11,85,99,.08)}
 .controls button:hover{transform:translateY(-1px)}
 .controls button.sel{background:linear-gradient(135deg,#f08a3c,#e87722);border-color:#e87722;color:#fff;font-weight:700}
 .controls button.locked{opacity:.45;cursor:not-allowed;background:#f1f1f1;color:#888;border-color:#ccc;box-shadow:none}
 .stats{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:12px 0;font-size:17px}
 .stats span{background:#fff;border:1px solid #d7e5e8;border-radius:14px;padding:7px 14px;box-shadow:0 2px 8px rgba(11,85,99,.05)}
-.stats b{color:#0b5563}
+.stats b{color:#082a4d}
 .turn{text-align:center;font-size:20px;font-weight:700;color:#e87722;min-height:30px}
-.level-info{text-align:center;font-size:18px;color:#0b5563;font-weight:700;min-height:28px}
+.level-info{text-align:center;font-size:18px;color:#082a4d;font-weight:700;min-height:28px}
 .progress{height:12px;background:#e3eff2;border-radius:999px;overflow:hidden;margin:14px auto 4px;max-width:520px}
-.progress i{display:block;height:100%;width:0;background:linear-gradient(90deg,#0b5563,#e87722);border-radius:999px;transition:width .45s ease}
+.progress i{display:block;height:100%;width:0;background:linear-gradient(90deg,#082a4d,#e87722);border-radius:999px;transition:width .45s ease}
 .progress-lbl{text-align:center;color:#567;font-size:15px;margin-bottom:6px}
 #board{display:grid;gap:7px;margin:14px auto;max-width:560px;perspective:900px}
 .mem-card{aspect-ratio:1;border:none;background:transparent;cursor:pointer;font-family:inherit;padding:0;-webkit-tap-highlight-color:transparent}
@@ -41,39 +40,15 @@
 .mem-front{background:#fff;border:2px solid #cfe3e8;transform:rotateY(180deg);box-shadow:0 6px 14px rgba(11,85,99,.10)}
 .mem-card.done{cursor:default}
 .mem-card.done .mem-front{background:linear-gradient(145deg,#fff3e8,#ffe3cc);border-color:#e87722;box-shadow:0 0 0 2px rgba(232,119,34,.35),0 8px 18px rgba(232,119,34,.22)}
-.msg{text-align:center;font-size:21px;font-weight:700;color:#0b5563;min-height:32px;margin:14px auto;max-width:520px}
-.msg.win{background:linear-gradient(135deg,#0b5563,#0e6b7a);color:#fff;border-radius:18px;padding:18px 16px;box-shadow:0 12px 26px rgba(11,85,99,.25);animation:pop .45s ease}
+.msg{text-align:center;font-size:21px;font-weight:700;color:#082a4d;min-height:32px;margin:14px auto;max-width:520px}
+.msg.win{background:linear-gradient(135deg,#082a4d,#0e6b7a);color:#fff;border-radius:18px;padding:18px 16px;box-shadow:0 12px 26px rgba(11,85,99,.25);animation:pop .45s ease}
 @keyframes pop{0%{transform:scale(.92);opacity:0}100%{transform:scale(1);opacity:1}}
 .hint2{text-align:center;color:#555;font-size:16px;line-height:1.9}
-.lock-box{display:none;text-align:center;background:linear-gradient(145deg,#0b5563,#083f4a);color:#fff;border-radius:20px;padding:30px 18px;margin:18px auto;max-width:520px;box-shadow:0 14px 30px rgba(8,63,74,.28)}
+.lock-box{display:none;text-align:center;background:linear-gradient(145deg,#082a4d,#083f4a);color:#fff;border-radius:20px;padding:30px 18px;margin:18px auto;max-width:520px;box-shadow:0 14px 30px rgba(8,63,74,.28)}
 .lock-box h2{margin:0 0 10px;font-size:26px}
 .lock-box .count{font-size:36px;font-weight:700;color:#ffb26b;direction:ltr}
 @media (max-width:480px){.game-wrap{padding:16px 10px 22px;border-radius:18px}.controls button{font-size:15px;padding:8px 13px}.stats{font-size:15.5px}.mem-face{border-radius:9px}.controls button{font-size:14px;padding:7px 11px}}
 </style></style>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "Person",
-  "@id": "https://mrhazemelfahd.github.io/#person",
-  "name": "مستر حازم الفهد",
-  "alternateName": [
-    "حازم الفهد",
-    "Mr Hazem Elfahd",
-    "Hazem Elfahd",
-    "Hazem Fahd"
-  ],
-  "jobTitle": "مدرس دراسات اجتماعية وتاريخ",
-  "description": "مستر حازم الفهد، مدرس دراسات اجتماعية للمرحلة الإعدادية وتاريخ للمرحلة الثانوية، وصاحب منصة الفهد.",
-  "url": "https://mrhazemelfahd.github.io/",
-  "image": "https://mrhazemelfahd.github.io/files/hazem-elfahd.jpg",
-  "sameAs": [
-    "https://www.tiktok.com/@mrhazemelfahd",
-    "https://github.com/MrHazemElfahd",
-    "https://www.youtube.com/@mrhazemelfahd6602",
-    "https://www.facebook.com/mrhazem.elfahd"
-  ]
-}
-</script>
 <!-- Google Analytics -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-DK5MCGM2L4"></script>
 <script>
@@ -84,25 +59,14 @@
 </script>
 </head>
 <body>
-<header class="fh-bar">
-  <div class="fh-inner">
-    <a class="fh-brand" href="index.html" aria-label="منصة الفهد — مستر حازم الفهد">
-      <span class="fh-mark" aria-hidden="true">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
-      </span>
-      <span class="fh-name">منصة الفهد<small>مستر حازم الفهد</small></span>
+<header class="topbar">
+  <div class="inner">
+    <a class="brand" href="index.html">
+      <div class="mark">الفهد</div>
+      <div class="brand-txt"><b>مستر حازم الفهد</b><span>منصة الفهد</span></div>
     </a>
-    <div class="fh-search">
-      <svg class="fh-sicon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
-      <input id="fh-search-input" type="search" placeholder="ابحث في الموقع" aria-label="ابحث في الموقع" autocomplete="off" />
-      <div class="fh-results" id="fh-results" role="listbox" aria-label="نتائج البحث"></div>
-    </div>
-    <div class="fh-actions">
-      <a class="fh-btn fh-dark" href="apps.html">دخول المنصة</a>
-      <a class="fh-btn fh-green" href="index.html#grades">اختار صفك</a>
-    </div>
+    <nav><a href="index.html">الرئيسية</a><a href="notes.html">المذكرات والملفات</a><a href="apps.html">التطبيقات</a><a href="exams.html">مواعيد الامتحانات</a><a href="atlas.html">أطلس الخرائط</a><a href="game.html" class="active">لعبة الذاكرة</a><a href="contact.html">تواصل</a></nav>
   </div>
-  <nav class="fh-nav" aria-label="أقسام الموقع"><a href="index.html">الرئيسية</a><a href="notes.html">المذكرات والملفات</a><a href="apps.html">التطبيقات</a><a href="exams.html">مواعيد الامتحانات</a><a href="atlas.html">أطلس الخرائط</a><a href="news.html">الأخبار</a><a href="videos.html">الفيديوهات</a><a href="game.html" aria-current="page">لعبة الذاكرة</a><a href="contact.html">تواصل</a></nav>
 </header>
 <section class="page-head">
   <div class="inner">
@@ -151,7 +115,7 @@
       <p class="copy">© ٢٠٢٦ مستر حازم الفهد — جميع الحقوق محفوظة</p>
     </div>
     <div class="flinks">
-      <a href="index.html">الرئيسية</a><a href="notes.html">المذكرات والملفات</a><a href="apps.html">التطبيقات</a><a href="exams.html">مواعيد الامتحانات</a><a href="atlas.html">أطلس الخرائط</a><a href="news.html">الأخبار</a><a href="game.html">لعبة الذاكرة</a><a href="videos.html">الفيديوهات</a><a href="contact.html">تواصل</a><a href="about.html">عن الموقع</a>
+      <a href="index.html">الرئيسية</a><a href="notes.html">المذكرات والملفات</a><a href="apps.html">التطبيقات</a><a href="exams.html">مواعيد الامتحانات</a><a href="atlas.html">أطلس الخرائط</a><a href="game.html">لعبة الذاكرة</a><a href="contact.html">تواصل</a>
     </div>
   </div>
 </footer>
@@ -322,6 +286,5 @@ renderLevels();
 updDaily();
 if(dailyUsed>=DAILY_LIMIT)lockDaily();else start();
 </script>
-<script src="site-header.js" defer></script>
 </body>
 </html>
