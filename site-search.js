@@ -165,6 +165,7 @@
     { label:"أطلس الفهد للخرائط", hint:"خرائط", target:"atlas.html" },
     { label:"لعبة الذاكرة", hint:"تدريب", target:"game.html" },
     { label:"اختبر نفسك", hint:"أسئلة على المنهج", target:"quiz.html" },
+    { label:"بكالوريا — التاريخ", hint:"مذكرة من كتاب الوزارة", target:"baccalaureate.html" },
     { label:"تطبيق منصة الفهد", hint:"المنصة", target:"apps.html" },
     { label:"من هو مستر حازم الفهد؟", hint:"تعريف", target:"about.html" }
   ];
