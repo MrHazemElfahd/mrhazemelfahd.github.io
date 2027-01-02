@@ -27,6 +27,7 @@
     { label:"الأخبار", hint:"آخر الأخبار", target:"news.html" },
     { label:"الفيديوهات", hint:"قصص تاريخية", target:"videos.html" },
     { label:"لعبة الذاكرة", hint:"تدريب", target:"game.html" },
+    { label:"اختبر نفسك", hint:"أسئلة على المنهج", target:"quiz.html" },
     { label:"التطبيقات", hint:"منصة الفهد", target:"apps.html" },
     { label:"تواصل", hint:"كلم المستر", target:"contact.html" },
     { label:"عن الموقع", hint:"تعريف", target:"about.html" }

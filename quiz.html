@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: https://i.ytimg.com https://www.google-analytics.com https://www.googletagmanager.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com; connect-src 'self' https://www.google-analytics.com https://region1.google-analytics.com https://www.googletagmanager.com; frame-src https://www.youtube.com https://www.youtube-nocookie.com https://www.tiktok.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>اختبر نفسك | مستر حازم الفهد — منصة الفهد</title>
+<meta name="description" content="اختبر نفسك في منهجك: ٥ أسئلة اختيار من متعدد لكل صف من أولى إعدادي للبكالوريا، من المذكرات والمراجعات الموجودة على منصة الفهد، بإجابة فورية ونتيجة من ٥.">
+<meta name="keywords" content="اختبر نفسك, أسئلة اختيار من متعدد, مراجعة دراسات اجتماعية, مراجعة تاريخ, منصة الفهد, مستر حازم الفهد">
+<meta name="author" content="مستر حازم الفهد">
+<link rel="canonical" href="https://mrhazemelfahd.github.io/quiz.html">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ar_EG">
+<meta property="og:site_name" content="منصة الفهد — مستر حازم الفهد">
+<meta property="og:title" content="اختبر نفسك | مستر حازم الفهد — منصة الفهد">
+<meta property="og:description" content="٥ أسئلة لكل صف من منهجك، بإجابة فورية ونتيجة من ٥.">
+<meta property="og:image" content="https://mrhazemelfahd.github.io/files/hazem-elfahd.jpg">
+<meta property="og:url" content="https://mrhazemelfahd.github.io/quiz.html">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="اختبر نفسك | مستر حازم الفهد — منصة الفهد">
+<meta name="twitter:description" content="٥ أسئلة لكل صف من منهجك، بإجابة فورية ونتيجة من ٥.">
+<meta name="theme-color" content="#0b5563">
+
+<link rel="icon" href="favicon.png" type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="site-header.css">
+<link rel="stylesheet" href="site-theme.css">
+<style>
+/* صفحة اختبر نفسك */
+.quizwrap{padding:34px 0 0}
+.qcard{background:var(--white);border:1px solid var(--line);border-radius:26px;padding:30px;box-shadow:var(--shadow-sm)}
+.qcard + .qcard{margin-top:22px}
+#quiz-card,#result-card{scroll-margin-top:120px}
+.q-head{text-align:center;max-width:760px;margin:0 auto 26px}
+.q-head h2{margin:0;color:var(--teal);font-weight:900;font-size:clamp(27px,4.6vw,38px);line-height:1.4}
+.q-head p{margin:10px 0 0;color:var(--muted);font-size:17px;line-height:1.9}
+.grades{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px}
+.g-btn{background:var(--white);border:1.5px solid var(--line);border-radius:16px;padding:15px 16px;text-align:center;font-weight:800;font-size:16.5px;color:var(--teal);font-family:inherit;transition:border-color .15s,background .15s,box-shadow .15s,transform .15s}
+.g-btn:hover{border-color:var(--gold);background:var(--teal-tint);box-shadow:var(--shadow-sm);transform:translateY(-2px)}
+.g-btn small{display:block;font-weight:500;font-size:13px;color:var(--muted);margin-top:4px}
+.g-btn[aria-pressed="true"]{border-color:var(--gold);background:var(--gold-soft)}
+.q-top{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;font-size:14.5px;color:var(--muted);font-weight:600}
+.q-top .q-grade{color:var(--teal);font-weight:800}
+.q-bar{height:8px;border-radius:999px;background:var(--teal-soft);margin:14px 0 22px;overflow:hidden}
+.q-bar span{display:block;height:100%;width:0;background:var(--orange);border-radius:999px;transition:width .3s ease}
+.q-text{margin:0 0 18px;font-size:21.5px;line-height:1.75;color:var(--teal);font-weight:800}
+.q-opts{display:grid;gap:11px}
+.q-opt{display:flex;align-items:center;gap:12px;width:100%;background:var(--white);border:1.5px solid var(--line);border-radius:15px;padding:14px 16px;text-align:start;font-family:inherit;font-size:16.8px;color:var(--ink);line-height:1.7;transition:border-color .15s,background .15s}
+.q-opt:hover:not([disabled]){border-color:var(--gold);background:var(--teal-tint)}
+.q-opt .k{flex:0 0 auto;width:30px;height:30px;border-radius:50%;background:var(--teal-soft);color:var(--teal);display:grid;place-items:center;font-weight:800;font-size:14.5px}
+.q-opt[disabled]{cursor:default;opacity:1}
+.q-opt.ok{border-color:#2fa84f;background:var(--orange-soft)}
+.q-opt.ok .k{background:#2fa84f;color:#fff}
+.q-opt.no{border-color:#d64545;background:#fdecec}
+.q-opt.no .k{background:#d64545;color:#fff}
+.q-feed{margin-top:18px;border-radius:16px;padding:15px 18px;font-size:16px;line-height:1.95}
+.q-feed.ok{background:var(--orange-soft);border:1px solid #b7e3c5;color:#146c33}
+.q-feed.no{background:#fdecec;border:1px solid #f3c2c2;color:#8f1f1f}
+.q-feed b{display:block;margin-bottom:5px;font-size:16.5px}
+.q-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:20px;align-items:center}
+.q-actions .btn{min-height:52px}
+#result-card{text-align:center}
+.res-score{font-size:34px;font-weight:900;color:var(--orange);margin:8px 0 4px;font-family:"Rubik",sans-serif}
+.res-msg{color:var(--muted);font-size:17px;max-width:580px;margin:0 auto 20px;line-height:1.95}
+.res-actions{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.res-actions .btn{min-height:52px}
+.q-note{color:var(--muted);font-size:14px;margin:22px auto 0;text-align:center;line-height:1.95;max-width:700px}
+@media (max-width:620px){
+  .quizwrap{padding:22px 0 0}
+  .qcard{padding:20px 16px;border-radius:22px}
+  .grades{grid-template-columns:1fr 1fr;gap:9px}
+  .g-btn{padding:12px 8px;font-size:14.6px;border-radius:14px}
+  .g-btn small{font-size:11.6px}
+  .q-text{font-size:18.6px;line-height:1.8}
+  .q-opt{padding:12px 13px;font-size:15.4px;gap:10px}
+  .q-opt .k{width:26px;height:26px;font-size:13px}
+  .q-actions .btn,.res-actions .btn{flex:1 1 100%;justify-content:center;min-height:50px}
+  .res-score{font-size:29px}
+  .q-head p{font-size:16px}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "@id": "https://mrhazemelfahd.github.io/#person",
+  "name": "مستر حازم الفهد",
+  "alternateName": [
+    "حازم الفهد",
+    "Mr Hazem Elfahd",
+    "Hazem Elfahd",
+    "Hazem Fahd"
+  ],
+  "jobTitle": "مدرس دراسات اجتماعية وتاريخ",
+  "description": "مستر حازم الفهد، مدرس دراسات اجتماعية للمرحلة الإعدادية وتاريخ للمرحلة الثانوية، وصاحب منصة الفهد.",
+  "url": "https://mrhazemelfahd.github.io/",
+  "image": "https://mrhazemelfahd.github.io/files/hazem-elfahd.jpg",
+  "sameAs": [
+    "https://www.tiktok.com/@mrhazemelfahd",
+    "https://github.com/MrHazemElfahd",
+    "https://www.youtube.com/@mrhazemelfahd6602",
+    "https://www.facebook.com/mrhazem.elfahd"
+  ]
+}
+</script>
+<!-- Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-DK5MCGM2L4"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {ad_storage:'denied', ad_user_data:'denied', ad_personalization:'denied', analytics_storage:'denied'});
+  gtag('js', new Date());
+  gtag('config', 'G-DK5MCGM2L4', {client_storage:'none', anonymize_ip:true});
+</script>
+<link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<div class="site-head-sticky">
+<header class="topbar">
+  <a class="brand" href="index.html" aria-label="منصة الفهد — مستر حازم الفهد">
+    <span class="brand-mark" aria-hidden="true">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+    </span>
+    <span class="brand-name">منصة الفهد<small>مستر حازم الفهد</small></span>
+  </a>
+
+  <div class="search">
+    <svg class="s-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+    <input id="site-search" type="search" placeholder="ابحث في الموقع" aria-label="ابحث في الموقع" autocomplete="off" />
+    <div class="search-results" id="search-results" role="listbox" aria-label="نتائج البحث"></div>
+  </div>
+
+  <div class="top-btns">
+    <a class="btn btn-dark" href="apps.html">دخول المنصة</a>
+    <a class="btn btn-orange" href="index.html#grades">اختار صفك</a>
+  </div>
+  <nav class="quick-nav" aria-label="أقسام الموقع">
+  <a href="news.html">الأخبار</a><a href="videos.html">الفيديوهات</a><a href="quiz.html" aria-current="page">اختبر نفسك</a>
+  <a href="notes.html">المذكرات والملفات</a><a href="atlas.html">أطلس الخرائط</a>
+  <a href="exams.html">مواعيد الامتحانات</a><a href="apps.html">التطبيقات</a><a href="contact.html">تواصل</a>
+</nav>
+</header>
+</div>
+
+<section class="page-head">
+  <div class="inner">
+    <div class="crumbs"><a href="index.html">الرئيسية</a> / اختبر نفسك</div>
+    <h1>اختبر نفسك</h1>
+    <p>اختار صفك، وجاوب ٥ أسئلة من منهجك نفسه — الأسئلة متخرجة من المذكرات والمراجعات اللي على المنصة. كل سؤال بيقولك صح ولا غلط على طول مع الإجابة الصح، وفي الآخر نتيجتك من ٥.</p>
+  </div>
+</section>
+
+<main class="container wrap quizwrap">
+
+  <div class="qcard">
+    <div class="q-head">
+      <h2>اختار صفك الأول</h2>
+      <p>٥ أسئلة اختيار من متعدد لكل صف، وإجابة فورية مع تصحيح، ونتيجة من ٥ في الآخر.</p>
+    </div>
+    <div class="grades" id="grades" role="group" aria-label="اختار صفك">
+      <button type="button" class="g-btn" data-grade="prep1">أولى إعدادي<small>دراسات اجتماعية</small></button>
+      <button type="button" class="g-btn" data-grade="prep2">تانية إعدادي<small>دراسات اجتماعية</small></button>
+      <button type="button" class="g-btn" data-grade="prep3">تالتة إعدادي<small>دراسات اجتماعية</small></button>
+      <button type="button" class="g-btn" data-grade="sec1">أولى ثانوي<small>تاريخ</small></button>
+      <button type="button" class="g-btn" data-grade="sec2">تانية ثانوي<small>تاريخ</small></button>
+      <button type="button" class="g-btn" data-grade="bac">بكالوريا أولى وتانية<small>تاريخ</small></button>
+    </div>
+  </div>
+
+  <div class="qcard" id="quiz-card" hidden>
+    <div class="q-top">
+      <span class="q-grade" id="q-grade"></span>
+      <span class="q-count" id="q-count"></span>
+    </div>
+    <div class="q-bar" aria-hidden="true"><span id="q-bar-fill"></span></div>
+    <h2 class="q-text" id="q-text"></h2>
+    <div class="q-opts" id="q-opts" role="group" aria-label="الاختيارات"></div>
+    <div class="q-feed" id="q-feed" aria-live="polite" hidden></div>
+    <div class="q-actions">
+      <button type="button" class="btn btn-orange" id="q-next" hidden>السؤال اللي بعده ←</button>
+      <button type="button" class="btn btn-dark" id="q-restart" hidden>شوف نتيجتك</button>
+      <button type="button" class="btn btn-ghost" id="q-change" style="color:var(--teal);border-color:var(--line)">اختار صف تاني</button>
+    </div>
+  </div>
+
+  <div class="qcard" id="result-card" hidden>
+    <h2 class="q-head" id="res-title" style="font-size:clamp(24px,4.2vw,32px)"></h2>
+    <div class="res-score" id="res-score"></div>
+    <p class="res-msg" id="res-msg"></p>
+    <div class="res-actions">
+      <button type="button" class="btn btn-orange" id="res-retry">جرّب تاني</button>
+      <a class="btn btn-dark" id="res-notes" href="notes.html">مذكرات الصف</a>
+      <button type="button" class="btn btn-ghost" id="res-other" style="color:var(--teal);border-color:var(--line)">اختار صف تاني</button>
+    </div>
+  </div>
+
+  <p class="q-note">الأسئلة كلها من المذكرات والمراجعات الموجودة على المنصة، ومفيش سؤال من برّه المنهج. أسئلة البكالوريا هنا من مادة التاريخ لأولى وتانية ثانوي اللي على المنصة، ولحد ما مذكرات البكالوريا تنزل هتلاقيها هنا برضه.</p>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="f-brand">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+          </span>
+          <span class="f-name">منصة الفهد</span>
+        </div>
+        <p>مستر حازم الفهد — دراسات اجتماعية للمرحلة الإعدادية، وتاريخ للمرحلة الثانوية والبكالوريا. شرح ومذكرات ومراجعات وأسئلة، كل صفك في مكان واحد.</p>
+      </div>
+
+      <nav aria-label="صفحات الموقع">
+        <h3>الصفحات</h3>
+        <ul>
+          <li><a href="index.html">الرئيسية</a></li>
+          <li><a href="index.html#news">أخبار منصة الفهد</a></li>
+          <li><a href="index.html#grades">اختار صفك</a></li>
+          <li><a href="index.html#reviews">المراجعات وزتونة الفهد</a></li>
+          <li><a href="index.html#quiz">سؤال اليوم</a></li>
+          <li><a href="index.html#faq">أسئلة بتتكرر</a></li>
+          <li><a href="notes.html">المذكرات والمراجعات</a></li>
+          <li><a href="exams.html">جداول الامتحانات</a></li>
+          <li><a href="atlas.html">أطلس الفهد للخرائط</a></li>
+          <li><a href="game.html">لعبة الذاكرة</a></li>
+          <li><a href="quiz.html">اختبر نفسك</a></li>
+          <li><a href="apps.html">تطبيق منصة الفهد</a></li>
+          <li><a href="about.html">من هو مستر حازم الفهد؟</a></li>
+        </ul>
+      </nav>
+
+      <nav aria-label="روابط التواصل">
+        <h3>التواصل</h3>
+        <ul>
+          <li><a href="https://wa.me/201023819558" target="_blank" rel="noopener">واتساب — مستر حازم الفهد</a></li>
+          <li><a href="contact.html">صفحة التواصل</a></li>
+          <li><a href="https://www.facebook.com/mrhazem.elfahd" target="_blank" rel="noopener">فيسبوك — مستر حازم الفهد</a></li>
+          <li><a href="exams.html">جداول الامتحانات</a></li>
+        </ul>
+      </nav>
+    </div>
+
+    <div class="footer-bottom">
+      <span>منصة الفهد — مستر حازم الفهد · دراسات اجتماعية إعدادي · تاريخ ثانوي وبكالوريا</span>
+      <span>الموقع الرسمي لمنصة الفهد</span>
+    </div>
+  </div>
+</footer>
+
+<script src="site-header.js" defer></script>
+<script src="analytics.js" defer></script>
+<script src="site-search.js" defer></script>
+<script src="site-sticky.js" defer></script>
+<script>
+(function(){
+  "use strict";
+  var DATA = {"prep1": {"name": "أولى إعدادي", "subject": "دراسات اجتماعية", "notes": "notes.html#prep1", "qs": [{"q": "قارة إفريقيا بتشكل حوالي كام من مساحة قارات العالم كلها؟", "o": ["٪١٠", "٪٢٠", "٪٣٥", "٪٥٠"], "a": 1, "why": "إفريقيا مساحتها نحو ٣٠٫٤ مليون كم²، وده حوالي ٪٢٠ من مساحة قارات العالم (مش من مساحة سطح الأرض كلها)."}, {"q": "إيه أعلى هضاب قارة إفريقيا؟", "o": ["هضبة البحيرات الاستوائية", "الهضبة الإثيوبية (الحبشة)", "الهضبة الجنوبية", "هضبة الشمال"], "a": 1, "why": "الهضبة الإثيوبية (الحبشة) أعلى هضاب القارة، ومنها تنبع مياه النيل الأزرق."}, {"q": "أعلى قمة جبلية في قارة إفريقيا هي…", "o": ["توبقال", "شايب البنات", "كلمنجارو", "كينيا"], "a": 2, "why": "كلمنجارو جبل بركاني في شرق القارة، وهو أعلى قمة فيها وتعلوه الثلوج رغم موقعه الحار."}, {"q": "الهرم المدرج بناه الملك زوسر بتصميم المهندس…", "o": ["إيمحتب", "خوفو", "سنفرو", "خفرع"], "a": 0, "why": "إيمحتب صمّم لزوسر الهرم المدرج، وبعده جه الهرم الكامل (خوفو) في الدولة القديمة."}, {"q": "إيه المنابع الدائمة لنهر النيل؟", "o": ["هضبة الحبشة والنيل الأزرق وعطبرة", "هضبة البحيرات الاستوائية وبحيرة فيكتوريا ونهر كاجيرا", "نهر السوباط وبحيرة فيكتوريا", "هضبة الحبشة وبحرية فيكتوريا"], "a": 1, "why": "المنابع الدائمة هي هضبة البحيرات الاستوائية وبحيرة فيكتوريا ونهر كاجيرا، ومياهها طول العام. أما هضبة الحبشة فهي منابع موسمية بترفع الفيضان."}]}, "prep2": {"name": "تانية إعدادي", "subject": "دراسات اجتماعية", "notes": "notes.html#prep2", "qs": [{"q": "أكبر قارات العالم مساحةً هي…", "o": ["إفريقيا", "آسيا", "أوروبا", "أمريكا الشمالية"], "a": 1, "why": "آسيا نحو ٤٤٫٢ مليون كم²، يعني حوالي ٪٣٠ من اليابس، وأوروبا أصغر القارات مساحة."}, {"q": "بماذا تُعرف هضبة التبت؟", "o": ["سقف العالم", "قلب آسيا", "سلة غذاء آسيا", "بوابة الشرق"], "a": 0, "why": "لأنها أعلى هضاب العالم، وتقع وسط قارة آسيا."}, {"q": "الفينيقيون اخترعوا…", "o": ["الكتابة المسمارية", "الأبجدية", "الهيروغليفية", "الخط المسند"], "a": 1, "why": "الفينيقيون برعوا في الأرجوان والزجاج والسفن، واخترعوا الأبجدية وأسسوا قرطاج."}, {"q": "سد مأرب من أعظم إنجازات مملكة…", "o": ["معين", "سبأ", "حمير", "كوش"], "a": 1, "why": "سبأ عاصمتها مأرب وصاحبة سد مأرب وملكة بلقيس، وضعفت بعد انهيار السد."}, {"q": "أول حكومة مركزية في بلاد الرافدين قامت على يد…", "o": ["حمورابي", "سرجون الأكادي", "آشور بانيبال", "نبوخذ نصر"], "a": 1, "why": "سرجون الأكادي وحّد المدن فقامت أول حكومة مركزية، أما حمورابي فملك بابل صاحب أشهر تشريع."}]}, "prep3": {"name": "تالتة إعدادي", "subject": "دراسات اجتماعية", "notes": "notes.html#prep3", "qs": [{"q": "أطول سلسلة جبلية في العالم هي…", "o": ["الهيمالايا", "الإنديز", "روكي", "الألب"], "a": 1, "why": "الإنديز في غرب أمريكا الجنوبية أطول سلسلة جبلية في العالم."}, {"q": "قناة بنما تربط بين…", "o": ["المتوسط والأحمر", "الأطلنطي والهادي", "الشمالي والبلطيق", "الأحمر والهندي"], "a": 1, "why": "بنما تربط الأطلنطي بالهادي وتختصر آلاف الكيلومترات، وهي مع السويس أهم ممرين اصطناعيين في العالم."}, {"q": "الإبنكا وثّقوا معلوماتهم بنظام…", "o": ["الكيبو (الحبال المعقودة)", "الكتابة التصويرية", "الخط المسند", "الكتابة المسمارية"], "a": 0, "why": "الإبنكا ما عرفوش الكتابة التقليدية، ووثقوا معلوماتهم بنظام الكيبو، أما المايا فعرفوا الكتابة التصويرية بالرموز."}, {"q": "القوات الإنجليزية انسحبت من الإسكندرية سنة ١٨٠٢ بعد توقيع صلح…", "o": ["لندن", "أميان", "باريس", "كوتاهية"], "a": 1, "why": "صلح أميان ١٨٠٢ بين إنجلترا وفرنسا وقوى أوروبية تانية، وبعده انسحبت القوات الإنجليزية من الإسكندرية."}, {"q": "محمد علي جنّد المصريين في الجيش بعد فشل تجنيد…", "o": ["المماليك والفرس", "الألبان والسودانيين", "البدو والشوام", "الأتراك والمغاربة"], "a": 1, "why": "بعد فشل تجنيد الألبان والسودانيين جنّد المصريين، وأنشأ مدارس عسكرية وترسانة القلعة وديوان الجهادية."}]}, "sec1": {"name": "أولى ثانوي", "subject": "تاريخ", "notes": "notes.html#sec1", "qs": [{"q": "الوحدة التاريخية لمصر قامت سنة ٣٢٠٠ ق.م على يد…", "o": ["أحمس", "نعرمر (مينا)", "منتوحتب الثاني", "خوفو"], "a": 1, "why": "الملك نعرمر (مينا) وحّد الشمال والجنوب سنة ٣٢٠٠ ق.م وأسس منف عاصمة."}, {"q": "مانيتون السمنودي قسّم تاريخ مصر الفرعونية إلى…", "o": ["١٨ أسرة", "٣٠ أسرة", "٤٠ أسرة", "٥٠ أسرة"], "a": 1, "why": "قسّمه إلى ٣٠ أسرة، والمؤرخون قسموها بعد كده إلى ثلاث دول يفصل بينها عصور اضمحلال."}, {"q": "صالية الملك نعرمر مثال على النقوش…", "o": ["الغائرة", "البارزة", "المسمارية", "الجنائزية"], "a": 1, "why": "البارزة مرتفعة عن سطح الحجر زي صالية نعرمر، أما الغائرة فمحفورة جوّه الحجر زي حجر بالرمو."}, {"q": "أركان الحياة الاقتصادية في مصر القديمة هي…", "o": ["الزراعة والصناعة والتجارة", "الصيد والرعي والتعدين", "الزراعة والحرب والتجارة", "التجارة والملاحة والصناعة"], "a": 0, "why": "الأركان التلاتة: الزراعة والصناعة والتجارة، والزراعة كانت أساس رخاء البلد."}, {"q": "أطول فترة حكم في التاريخ كانت للملك…", "o": ["رمسيس الثاني", "بيبي الثاني", "تحتمس الثالث", "أمنحتب الثالث"], "a": 1, "why": "الملك بيبي الثاني من الدولة القديمة، وعهده أطول فترة حكم في التاريخ."}]}, "sec2": {"name": "تانية ثانوي", "subject": "تاريخ", "notes": "notes.html#sec2", "qs": [{"q": "أركان الدولة الأربعة هي…", "o": ["الشعب والإقليم الجغرافي والسلطة والسيادة", "الشعب والجيش والدستور والحكومة", "الإقليم والسلطة والاقتصاد والسيادة", "الشعب والحكومة والقضاء والدستور"], "a": 0, "why": "الشعب، والإقليم الجغرافي (اليابس والمياه الإقليمية والمجال الجوي)، والسلطة (تشريعية وتنفيذية وقضائية)، والسيادة."}, {"q": "الفتح الإسلامي لمصر كان سنة…", "o": ["٦٤١م", "٦٣٩م", "٦٦٩م", "٧٥٠م"], "a": 0, "why": "سنة ٦٤١م، وانتقلت تبعية مصر من الإمبراطورية البيزنطية للدولة الإسلامية."}, {"q": "أول مظاهر تشكّل الوعي القومي المصري الحديث كان…", "o": ["ثورة ١٩١٩", "احتجاج علماء الأزهر بقيادة الشيخ عبد الله الشراقاوي سنة ١٧٩٥", "الحملة الفرنسية", "ثورة ٢٣ يوليو ١٩٥٢"], "a": 1, "why": "احتجاج علماء الأزهر سنة ١٧٩٥ بقيادة الشيخ عبد الله الشراقاوي ضد ضرائب المماليك المجحفة ومطالبتهم بإلغاء المظالم."}, {"q": "الحملة الفرنسية على مصر كانت في الفترة…", "o": ["١٧٩٨–١٨٠١", "١٨٠١–١٨٠٥", "١٧٩٠–١٧٩٥", "١٨٠٥–١٨١١"], "a": 0, "why": "من ١٧٩٨ لـ١٨٠١، وكانت صدمة حضارية كشفت للمصريين الفجوة بينهم وبين أوروبا."}, {"q": "الدولة اللي استقلت تمامًا واتخذت القاهرة مقرًا للخلافة هي…", "o": ["الطولونية", "الإخشيدية", "الفاطمية", "المملوكية"], "a": 2, "why": "الفاطمية استقلت تمامًا واتخذت القاهرة مقر خلافتها، فبلغت مكانة مصر السياسية ذروتها."}]}, "bac": {"name": "بكالوريا أولى وتانية", "subject": "تاريخ", "notes": "notes.html#baccalaureate", "qs": [{"q": "إيه أهم عامل طبيعي قامت عليه الحضارات القديمة؟", "o": ["الجبال العالية", "الأنهار والمياه العذبة", "الصحاري الواسعة", "السواحل الصخرية"], "a": 1, "why": "وجود الأنهار (النيل في مصر ودجلة والفرات في العراق) ساعد على الزراعة والاستقرار."}, {"q": "المجتمع المصري القديم كان كالهرم — مين كان في القاعدة؟", "o": ["الفرعون وأسرته", "الوزير وكبار الكهنة", "الموظفون والفنانون والحرفيون", "عمال الزراعة والصناعة والرعاة والخدم"], "a": 3, "why": "الفرعون وأسرته في القمة، وبعده الوزير وكبار الكهنة وحكام الأقاليم، وبعدهم الموظفون والفنانون والحرفيون، وفي القاعدة عمال الزراعة والصناعة والرعاة والخدم."}, {"q": "قوانين الملك حور محب اشتهرت بأنها…", "o": ["عاقبت من يظلم الفلاحين ويتلاعب في الضرائب", "منعت التجارة الخارجية", "ألغت الملكية الخاصة للأرض", "فرضت العمل الإجباري"], "a": 0, "why": "قوانين حور محب عاقبت من يظلم الفلاحين ومن يتلاعب في الضرائب ومنعت القسوة على الأرقاء — «العدل أساس الملك»."}, {"q": "الهكسوس تسللوا لمصر من…", "o": ["بوابة الدلتا الشمالية", "سيناء من الشرق", "الصعيد من الجنوب", "الساحل الغربي"], "a": 0, "why": "في فترات ضعف السلطة المركزية (كأواخر الدولة الوسطى) تسلل الغزاة كالهكسوس من بوابة الدلتا الشمالية."}, {"q": "ثورة ٢٣ يوليو ١٩٥٢ أسقطت…", "o": ["الاحتلال البريطاني", "النظام الملكي", "الدولة العثمانية", "الحكم الفاطمي"], "a": 1, "why": "الثورة كانت نقطة فاصلة: تراكمت الأزمات السياسية والاجتماعية والاقتصادية وأسقطت النظام الملكي وحوّلت بنية الدولة."}]}};
+  var GRADE_ORDER = ["prep1","prep2","prep3","sec1","sec2","bac"];
+  var el = function(id){ return document.getElementById(id); };
+  var AR = "٠١٢٣٤٥٦٧٨٩";
+  function ar(n){ return String(n).replace(/[0-9]/g, function(d){ return AR[+d]; }); }
+  var KEYS = ["أ","ب","ج","د"];
+
+  var state = { grade: null, i: 0, score: 0, answered: false, done: false };
+
+  function hideAll(){
+    el("quiz-card").hidden = true;
+    el("result-card").hidden = true;
+  }
+
+  function start(grade){
+    state = { grade: grade, i: 0, score: 0, answered: false, done: false };
+    document.querySelectorAll(".g-btn").forEach(function(b){
+      b.setAttribute("aria-pressed", b.getAttribute("data-grade") === grade ? "true" : "false");
+    });
+    hideAll();
+    el("quiz-card").hidden = false;
+    render();
+    try{ el("quiz-card").scrollIntoView({behavior:"smooth", block:"start"}); }catch(e){}
+  }
+
+  function render(){
+    var g = DATA[state.grade];
+    var q = g.qs[state.i];
+    state.answered = false;
+    el("q-grade").textContent = g.name + " — " + g.subject;
+    el("q-count").textContent = "سؤال " + ar(state.i + 1) + " من " + ar(g.qs.length);
+    el("q-bar-fill").style.width = ((state.i) / g.qs.length * 100) + "%";
+    el("q-text").textContent = q.q;
+    var feed = el("q-feed");
+    feed.hidden = true; feed.className = "q-feed"; feed.textContent = "";
+    el("q-next").hidden = true;
+    el("q-restart").hidden = true;
+
+    var box = el("q-opts");
+    box.innerHTML = "";
+    q.o.forEach(function(text, idx){
+      var b = document.createElement("button");
+      b.type = "button";
+      b.className = "q-opt";
+      var k = document.createElement("span");
+      k.className = "k"; k.textContent = KEYS[idx];
+      var s = document.createElement("span");
+      s.className = "q-txt"; s.textContent = text;
+      b.appendChild(k); b.appendChild(s);
+      b.addEventListener("click", function(){ answer(idx); });
+      box.appendChild(b);
+    });
+  }
+
+  function answer(idx){
+    if (state.answered) return;
+    state.answered = true;
+    var g = DATA[state.grade];
+    var q = g.qs[state.i];
+    var opts = el("q-opts").children;
+    var right = idx === q.a;
+    if (right) state.score++;
+
+    for (var n = 0; n < opts.length; n++){
+      opts[n].setAttribute("disabled", "disabled");
+      if (n === q.a) opts[n].classList.add("ok");
+      else if (n === idx) opts[n].classList.add("no");
+    }
+
+    var feed = el("q-feed");
+    feed.className = "q-feed " + (right ? "ok" : "no");
+    feed.innerHTML = "";
+    var head = document.createElement("b");
+    head.textContent = right ? "صح ✔" : "غلط ✘ — الإجابة الصح: " + q.o[q.a];
+    var body = document.createElement("span");
+    body.textContent = q.why;
+    feed.appendChild(head); feed.appendChild(body);
+    feed.hidden = false;
+
+    el("q-bar-fill").style.width = ((state.i + 1) / g.qs.length * 100) + "%";
+    if (state.i < g.qs.length - 1) el("q-next").hidden = false;
+    else el("q-restart").hidden = false;
+  }
+
+  function next(){
+    var g = DATA[state.grade];
+    if (state.i < g.qs.length - 1){ state.i++; render(); }
+  }
+
+  function finish(){
+    var g = DATA[state.grade];
+    var total = g.qs.length;
+    var sc = state.score;
+    hideAll();
+    var card = el("result-card");
+    card.hidden = false;
+    var pct = sc / total;
+    el("res-title").textContent = pct === 1 ? "كلهم صح! جاهز للامتحان" : pct >= 0.6 ? "نتيجة حلوة، باقي شوية" : "محتاج مراجعة سريعة";
+    el("res-score").textContent = ar(sc) + " من " + ar(total);
+    el("res-msg").textContent = pct === 1
+      ? "جاوبت كل الأسئلة صح. جرّب صف تاني أو ارجع للمذاكرة، بس متسيبش المراجعة قبل الامتحان."
+      : pct >= 0.6
+        ? "غلطت في " + ar(total - sc) + " من " + ar(total) + ". افتح مذكرات صفك، راجع الدرس اللي غلطت فيه، وارجع جرّب تاني."
+        : "غلطت في " + ar(total - sc) + " من " + ar(total) + ". ابدأ بمذكرات ومراجعات صفك، وبعدين ارجع جرّب تاني — الأسئلة دي من نفس المنهج.";
+    el("res-notes").setAttribute("href", g.notes);
+    try{ card.scrollIntoView({behavior:"smooth", block:"start"}); }catch(e){}
+  }
+
+  document.querySelectorAll(".g-btn").forEach(function(b){
+    b.setAttribute("aria-pressed", "false");
+    b.addEventListener("click", function(){ start(b.getAttribute("data-grade")); });
+  });
+  el("q-next").addEventListener("click", next);
+  el("q-restart").addEventListener("click", finish);
+  el("q-change").addEventListener("click", function(){ hideAll(); window.scrollTo({top:0, behavior:"smooth"}); });
+  el("res-retry").addEventListener("click", function(){ start(state.grade); });
+  el("res-other").addEventListener("click", function(){ hideAll(); window.scrollTo({top:0, behavior:"smooth"}); });
+})();
+</script>
+</body>
+</html>
